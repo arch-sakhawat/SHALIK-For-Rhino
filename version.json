@@ -7,8 +7,8 @@
   "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
   "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
   "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "installer_sha256": "CC12F0E5DAE0883322B60D0DB6209D9707D9FDCA0EF14C0593B511B99E3E0C6C",
-  "installer_sig": "sJ6xnIq90tHWT3fRYMuS6bPmSnMymlGQKLIGD179Oj/y1ZaMGz85yQnb9iR8cDjLCT0aE+r/L9MDcvJ2//8duDZuCQz2JYOTy+E5xvfNCRySzrIlIllX6rgTZBVoIZbZGU0Xz2oaGce5u4Fxwf320q/Peq57W4d1R9ci8piKxak7fMxkdn5GGmmq2Hg6be0wJokxbpvUgDcKb7eC21dL6IuHrF2wMdQEzeFxvkz9iCp7XKIG8eT3aKtwUkqkIxseP1kokBGTEUa6Q+xkMU++7WbyX2p+fP0Pdm1Nw3WHDYUeAptlktoUe31syHhC8xJZwJkqkM3q+Yn2cWEalFBUvg==",
+  "installer_sha256": "BB98AEC92607E87C1B06537A9D14724E523170319EE1733F536CC7AE749CCB9D",
+  "installer_sig": "tXtgczRgTIpJZeDw4NMvonMCUplMn1Lg8cgZQf1FQhwN+SZZP9C2lrZQYVO4oUefTYiHfQ0MVYNvPguyZw+hdY+Dtn1aOXZXjGvY768prcm0jpb3NJbSSX5M58thZOyJggC3N7qU+9eV1Db8jciEYmNuHe6mOERArNMt5RqoJ90KoXa395raonslZb6xlSVaiPkLzcn5sSNaMmUAueec1sCx/FCpimx8P+I7becmV4mrm+gWLSUddK32P3SVOT52Qq3vPhcU9fkVJJ9dgylpQ2guxlNxTho4FXmu9GMAkYfET268SlSL75KauugO2cV8WIUgqytpadlN9AJNXwG0cw==",
   "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
   "changelog": [
     "Added Edit This / Apply This & Apply For All (N) batch editing for Doors, Windows, and Railings with smart style/type scoping, mirror/sill/path preservation, native Extrusion panels & handrails, and instant orphaned block/sub-block purging for minimal .3dm size",
