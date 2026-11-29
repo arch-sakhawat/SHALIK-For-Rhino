@@ -1,0 +1,27 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*\\.html|/|/tools|/buy)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/SHALIK-For-Rhino",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/SHALIK-For-Rhino/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ]
+}

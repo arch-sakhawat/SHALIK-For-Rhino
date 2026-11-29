@@ -1,0 +1,20 @@
+{
+  "latest_version": "1.1.1",
+  "update_type": "installer",
+  "min_rhino_version": "8.0",
+  "release_date": "2026-11-29",
+  "file_size_mb": 9.11,
+  "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+  "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
+  "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+  "installer_sha256": "BB83D26E62736D571223A83FF505B25349C9BE1207C8A677DDF72BAD271C9BF3",
+  "installer_sig": "YSmmZAYibJJSy9NEUH6FXIPI93sIVVwGyUIfj9qpDYOA7LJxXsYNUSmzauGvExX/esUQWQ6AjCro5OgmL6/Tvqwqt5Bq8jOHTFgxhbIb/uJizgfm5gc3MjFnL26Ohb0eZB/qdq3pwCu7ToWUByfDxISx1aJyUDkVq2bgKiSZovMsVMHT+IcDhr3o4aMSB0mmUP5eYpaMY92TkjA2NivGKsig2Vb6A7Cm9TJzwit/blLu3ZOtMT60rbN9TjwEL3bOSYAgFCl0yI6DJPgIMylkiwyMLGteLvuBbPLXi0si79+6SpmHhVWXXLMs+WkLeQGCIdTrfFOLXoIoQGeE2ebrLQ==",
+  "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
+  "changelog": [
+    "Native VisualARQ-style Smart Wall creation in ArchWall and ArchWallDetail with live length & height arrows",
+    "Material- and unit-scale-aware architectural Layer Section Styles across all generated layers",
+    "Unified Rhino 8 & Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection",
+    "Improved Rhino 8 & 9 license activation and IronPython/CPython compatibility across all 43 tools",
+    "Dynamic hole, door, and window preservation during wall edits with automatic miter & T-butt joins"
+  ]
+}

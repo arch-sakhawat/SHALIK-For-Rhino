@@ -1,0 +1,14 @@
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.~*
+
+# Installer alias (only versioned setup is tracked)
+Shalik-Setup.exe

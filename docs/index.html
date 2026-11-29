@@ -1,0 +1,2433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+/* Custom Text Selection Highlight (Vibrant Orange #ff8400 with Crisp Black Text) */
+::selection { background: #ff8400; background-color: #ff8400; color: #000000; }
+::-moz-selection { background: #ff8400; background-color: #ff8400; color: #000000; }
+*::selection { background: #ff8400; background-color: #ff8400; color: #000000; }
+*::-moz-selection { background: #ff8400; background-color: #ff8400; color: #000000; }
+html::selection, body::selection, div::selection, span::selection, p::selection,
+h1::selection, h2::selection, h3::selection, h4::selection, h5::selection, h6::selection,
+a::selection, b::selection, strong::selection, i::selection, em::selection,
+li::selection, code::selection, pre::selection, input::selection, textarea::selection {
+    background: #ff8400; background-color: #ff8400; color: #000000;
+}
+html::-moz-selection, body::-moz-selection, div::-moz-selection, span::-moz-selection, p::-moz-selection,
+h1::-moz-selection, h2::-moz-selection, h3::-moz-selection, h4::-moz-selection, h5::-moz-selection, h6::-moz-selection,
+a::-moz-selection, b::-moz-selection, strong::-moz-selection, i::-moz-selection, em::-moz-selection,
+li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selection, textarea::-moz-selection {
+    background: #ff8400; background-color: #ff8400; color: #000000;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architectural Modeling Suite & BIM Tools</title>
+    
+    <!-- Canonical Script Redirect for Trailing Slash -->
+    <script>
+        if (location.pathname === "/SHALIK-For-Rhino") {
+            location.replace("/SHALIK-For-Rhino/");
+        }
+    </script>
+
+    <!-- SEO Meta Tags -->
+    <meta name="title" content="Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architectural Modeling Suite & BIM Tools">
+    <meta name="description" content="Download Shalik for Rhino 8 &amp; 9: High-performance parametric architectural suite by Architect Sakhawat Hosen Sumon. Create parametric doors, windows, stairs, railings, walls, curtain walls, and space trusses in Rhinoceros 8 &amp; 9 with live viewport preview, double-click editing, and auto wall cuts.">
+    <meta name="keywords" content="Shalik, Rhino 8, Rhino 9, Rhino 8 and 9 plugin, Rhino architecture, Rhino door generator, Rhino window generator, Rhino stair generator, Rhino railing generator, Rhino parametric wall, Rhino curtain wall, Rhino space truss, Rhinoceros 8 BIM, Rhinoceros 9 BIM, architectural modeling, Sakhawat Hosen Sumon, Rhino parametric architecture tools, Grasshopper alternative, architectural software">
+    <meta name="author" content="Sakhawat Hosen Sumon">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://shalik-rhino.vercel.app/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shalik-rhino.vercel.app/">
+    <meta property="og:title" content="Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architectural Suite & BIM Generator">
+    <meta property="og:description" content="Generate parametric doors, windows, stairs, railings, and structural frames in Rhino 8 &amp; 9 in seconds with real-time viewport feedback. Created by Sakhawat Hosen Sumon.">
+    <meta property="og:image" content="https://shalik-rhino.vercel.app/assets/icon.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://shalik-rhino.vercel.app/">
+    <meta name="twitter:title" content="Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architecture Generator">
+    <meta name="twitter:description" content="Parametric Architectural Modeling Suite for McNeel Rhinoceros 8 &amp; 9. Interactive live preview, IBC/EN code compliance, and instant wall cuts.">
+    <meta name="twitter:image" content="https://shalik-rhino.vercel.app/assets/icon.png">
+
+    <link rel="icon" type="image/x-icon" href="assets/setup.ico">
+
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD Structured Data for Google Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Shalik for Rhino 8 & 9",
+      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "CAD Architectural 3D Modeling Plug-in",
+      "softwareVersion": "1.1.1",
+      "datePublished": "2026-11-23",
+      "downloadUrl": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+      "fileSize": "8.91MB",
+      "author": {
+        "@type": "Person",
+        "name": "Sakhawat Hosen Sumon",
+        "jobTitle": "Architect & Computational Software Developer",
+        "email": "arch.sakhawat@gmail.com",
+        "url": "https://www.facebook.com/sakhawat.sumon2"
+      },
+      "description": "Professional parametric architectural modeling suite built natively for McNeel Rhinoceros 8 & 9. Generates seamless VisualARQ-style Smart Walls with interactive drag arrows & 45° auto-miter joins, doors, windows, stairs, railings, curtain walls, and space trusses with live viewport display conduit previews and double-click editing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BDT",
+        "lowPrice": "500",
+        "highPrice": "1500",
+        "offerCount": "3"
+      }
+    }
+    </script>
+
+    <!-- Shared External Obsidian Stylesheet (Cache-Busted) -->
+    <link rel="stylesheet" href="assets/style.css?v=20261129-3d-shalik-canvas-v2">
+    <style>
+        /* Permanently remove "Move mouse to inspect" floating pill */
+        .zoom-indicator-pill {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+        /* Hide default browser scrollbar completely - only custom ArtCraft ruler HUD acts as sidebar */
+        html {
+            overflow-y: scroll !important;
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+        }
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            background: transparent !important;
+        }
+        body {
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+        }
+        /* Force-disable any background grid or pseudo-element overlays */
+        body::before, body::after, html::before, html::after {
+            display: none !important;
+            content: none !important;
+            background: none !important;
+            background-image: none !important;
+        }
+        body, html {
+            background-color: #ffffff !important;
+            background-image: none !important;
+        }
+        /* Remove divider line under hero section */
+        header.hero-section {
+            border-bottom: none !important;
+        }
+        /* Remove shadow from under the logo & resize logo per specification */
+        .shalik-brand-logo {
+            filter: none !important;
+            box-shadow: none !important;
+            margin: 0 auto 18px !important;
+            width: clamp(160px, 20vw, 210px) !important;
+            height: auto !important;
+            display: block !important;
+        }
+        /* Ensure Ruler & Kinetic Navigation HUD sits clear below sticky navbar */
+        nav.site-nav {
+            padding: 14px 64px 14px 32px !important;
+        }
+        .ruler-ticks-track {
+            top: 85px !important;
+            bottom: 40px !important;
+        }
+        .ruler-kinetic-stage {
+            top: 85px !important;
+            bottom: 40px !important;
+            right: 48px !important;
+            width: 170px !important;
+        }
+        /* Ensure Slider Tabs & Caption Text have sharp, clear contrast */
+        .slider-tab-btn {
+            background: #ffffff !important;
+            color: #52525b !important;
+            border: 1px solid #e4e4e7 !important;
+            font-weight: 600 !important;
+        }
+        .slider-tab-btn:hover {
+            color: #09090b !important;
+            border-color: #09090b !important;
+            background: #f4f4f5 !important;
+        }
+        .slider-tab-btn.active {
+            color: #e53935 !important;
+            background: rgba(229, 57, 53, 0.08) !important;
+            border-color: #e53935 !important;
+            font-weight: 700 !important;
+            box-shadow: 0 0 10px rgba(229, 57, 53, 0.18) !important;
+        }
+        .slider-caption-text {
+            color: #52525b !important;
+        }
+        .slider-caption-text b {
+            color: #09090b !important;
+            font-weight: 700 !important;
+        }
+        .slider-btn-nav {
+            background: #ffffff !important;
+            border: 1px solid #d4d4d8 !important;
+            color: #09090b !important;
+            font-weight: 600 !important;
+        }
+        .slider-btn-nav:hover {
+            border-color: #09090b !important;
+            background: #09090b !important;
+            color: #ffffff !important;
+        }
+        .matrix-tab-btn.active {
+            color: #e53935 !important;
+            background: rgba(229, 57, 53, 0.08) !important;
+            border-color: #e53935 !important;
+            font-weight: 700 !important;
+        }
+        /* Desktop PC View: Open White Sky in Top, Content Shifted Down, Aligned From Bottom */
+        @media (min-width: 769px) {
+            header.hero-section {
+                min-height: clamp(620px, calc(100vh - 65px), 920px) !important;
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: flex-end !important;
+                align-items: center !important;
+                padding-top: 80px !important;
+                padding-bottom: 60px !important;
+                box-sizing: border-box !important;
+            }
+        }
+        /* ArtCraft Elevation Section Navigation Items */
+        .ruler-nav-item {
+            position: absolute;
+            right: 8px;
+            top: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            justify-content: flex-end;
+            cursor: pointer;
+            pointer-events: auto;
+            white-space: nowrap;
+            user-select: none;
+            font-family: var(--font-mono);
+            text-transform: uppercase;
+            letter-spacing: 0.11em;
+            transform-origin: right center;
+            will-change: transform, font-size, color, opacity;
+            transition: color 0.18s ease, opacity 0.18s ease;
+        }
+        .ruler-item-dot {
+            display: inline-block;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #e53935;
+            opacity: 0;
+            transform: scale(0);
+            transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+            box-shadow: 0 0 6px #e53935;
+            flex-shrink: 0;
+        }
+        .ruler-nav-item.is-active .ruler-item-dot {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .ruler-item-label {
+            display: inline-block;
+        }
+        .ruler-nav-item:hover {
+            color: #e53935 !important;
+            opacity: 1 !important;
+            transform: translate3d(-3px, var(--cur-y, 0px), 0) !important;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+<!-- Elevation Side Ruler Navigation HUD (ArtCraft Style) -->
+<aside class="side-ruler-hud" id="side-ruler-hud" aria-label="Elevation Side Ruler Navigation">
+    <div class="ruler-kinetic-stage" id="ruler-kinetic-stage"></div>
+    <div class="ruler-rail" id="ruler-rail" title="Click or drag to scrub scroll position">
+        <div class="ruler-needle-bar" id="ruler-needle-bar">
+            <span class="ruler-needle-readout" id="ruler-needle-readout">000%</span>
+        </div>
+        <div class="ruler-ticks-track" id="ruler-ticks-track"></div>
+    </div>
+</aside>
+
+<!-- Navigation Bar with Top-Right "BUY IT NOW" CTA Button -->
+<nav class="site-nav">
+    <a href="index.html" class="nav-brand">
+        <img src="assets/icon.png" alt="Shalik Logo">
+        <span>SHALIK FOR RHINO</span>
+    </a>
+    <div class="nav-links">
+        <a href="tools.html">Tools Catalog</a>
+        <a href="#pricing">Pricing</a>
+    </div>
+    <div class="nav-actions">
+        <div class="nav-social-group" title="Connect on Social Media">
+            <a href="https://wa.me/8801521776439?text=Hello%20Sakhawat,%20I%20want%20to%20activate%20Shalik%20for%20Rhino%208%20%26%209." target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Chat on WhatsApp">
+                <img src="assets/social-whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://www.facebook.com/sakhawat.sumon2" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Facebook Profile">
+                <img src="assets/social-facebook.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Instagram">
+                <img src="assets/social-instagram.png" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="LinkedIn">
+                <img src="assets/social-linkedin.png" alt="LinkedIn">
+            </a>
+        </div>
+        <a href="buy.html" class="nav-btn-buy">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            <span>Buy It Now</span>
+        </a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="hero-section" id="top">
+    <!-- Flying Shalik Bird Sky Stage (Restricted to Hero Area) -->
+    <div class="shalik-sky-stage" id="shalik-sky-stage"></div>
+        
+    <!-- Software Branding & Title -->
+    <div>
+        <img src="assets/icon.png" alt="Shalik Logo" class="shalik-brand-logo">
+        <div class="hud-label" style="margin-bottom: 12px;"><span class="status-pulse-dot"></span>RHINO 8 &amp; 9 NATIVE ENGINE // ONLINE &bull; 44.6 FPS VIEWPORT</div>
+        <h1 class="hero-main-title">Shalik for Rhino 8 &amp; 9</h1>
+    </div>
+
+    <div class="cta-container">
+        <a href="https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe" class="btn-hero-download" title="Download Shalik for Rhino 8 & 9 Installer">
+            <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Download Installer (v1.1.1)</span>
+        </a>
+        <a href="https://www.youtube.com/@archsakhawat" target="_blank" rel="noopener noreferrer" class="btn-hero-tutorial" title="Watch Video Tutorials on YouTube">
+            <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            <span>Watch Video Tutorials</span>
+        </a>
+    </div>
+
+    <div class="meta-strip">
+        <span class="meta-pill">VERSION // <b>1.1.1 STABLE</b></span>
+        <span class="meta-pill">DATE // <b>NOVEMBER 23, 2026</b></span>
+        <span class="meta-pill">PLATFORM // <b>RHINO 8 &amp; 9 (WIN x64)</b></span>
+        <span class="meta-pill">SECURITY // <b>AES-256 PROTECTED</b></span>
+    </div>
+
+</header>
+
+<!-- ========================================================================
+     CONTINUOUS INFINITE MARQUEE TICKER (ArtCraft Signature Component)
+     ======================================================================== -->
+
+
+
+<div class="wrapper">
+
+    <!-- ========================================================================
+         SECTION 01: 3D Render Gallery (ArtCraft Style Studio View)
+         ======================================================================== -->
+        <!-- SECTION 01: TOOLS PREVIEW & INTERACTIVE GALLERY -->
+        <!-- SECTION 01: TOOLS PREVIEW & INTERACTIVE GALLERY -->
+    <section id="showcase" data-reveal>
+        <div class="section-header">
+            <div class="hud-label">01 // TOOLS PREVIEW &amp; INTERACTIVE GALLERY</div>
+            <h2>Live 3D Geometry Studio Gallery</h2>
+            <p>Turn hours of manual modeling into seconds. Generate complex, code-compliant architectural geometry natively in Rhino 8 &amp; 9 with zero Grasshopper scripting &mdash; explore the live models below.</p>
+        </div>
+
+        <!-- Single Featured 3D Showcase Display (Comprehensive Scene) -->
+        <div class="showcase-slider-wrapper" style="margin-bottom: 24px;">
+            <span class="tick tick-tl"></span>
+            <span class="tick tick-tr"></span>
+            <span class="tick tick-bl"></span>
+            <span class="tick tick-br"></span>
+
+            <div class="slider-header-bar" style="display: flex; justify-content: space-between; align-items: center;">
+                <div class="hud-label">
+                    <span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-crimson-bright);box-shadow:0 0 8px var(--accent-crimson-glow);margin-right:4px;"></span>
+                    <span>RHINO 8 &amp; 9 VIEWPORT CONDUIT</span>
+                    <span style="color: var(--accent-red-bright); margin-left: 10px;">COMPLETE ARCHITECTURAL COMPOSITION // NATIVE PARAMETRIC SUITE</span>
+                </div>
+                <button type="button" class="btn-artcraft-outline" onclick="openLightbox('assets/demo/demo_suite_overview.png')" style="padding: 5px 14px; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
+                    <span>Full-Screen Lightbox</span>
+                </button>
+            </div>
+
+            <div class="slider-viewport" style="background: #ffffff; padding: 20px 24px; display: flex; align-items: center; justify-content: center; min-height: 520px;">
+                <img src="assets/demo/demo_suite_overview.png" alt="Shalik for Rhino 8 &amp; 9 Comprehensive Parametric Architectural Suite" class="showcase-featured-img" style="max-width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 8px; cursor: zoom-in; box-shadow: 0 4px 24px rgba(0,0,0,0.03);" onclick="openLightbox(this.src)" title="Click to enlarge in full-screen Lightbox">
+            </div>
+
+            <div class="slider-footer-bar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                <div class="slider-caption-text" style="font-size: 0.88rem; color: var(--ink-secondary); line-height: 1.5; flex: 1; min-width: 280px;">
+                    <b>Comprehensive Parametric Composition:</b> Modeled entirely in Rhino 8 &amp; 9 using the Shalik suite &mdash; featuring Parametric Pitched Roof, Walls, Openings, Trees, Asphalt Road &amp; Curbs, Utility Poles, and Cable Railings with live DisplayConduit viewport feedback.
+                </div>
+                <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-faint); white-space: nowrap;">
+                    RHINO 8 &amp; 9 NATIVE // 44.6 FPS
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 3-Column Visual Showcase Cards Grid for Direct Reference -->
+        <div class="showcase-grid" style="grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); margin-bottom: 20px;">
+            
+            <!-- Card 1: Glazed Door -->
+            <article class="showcase-card interactive-tilt" data-reveal>
+                <span class="tick tick-tl"></span>
+                <span class="tick tick-tr"></span>
+                <span class="tick tick-bl"></span>
+                <span class="tick tick-br"></span>
+                <div class="showcase-header">
+                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
+                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 01</span>
+                </div>
+                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
+                    <img src="assets/demo/demo_door_glass.png?v=original" alt="6-Lite Glazed Parametric Door" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                </div>
+                <div class="showcase-footer">
+                    <h3>Door Generator</h3>
+                    <p>Generate custom parametric doors with live swing angles, frame trims, and automatic wall cuts in seconds.</p>
+                </div>
+            </article>
+
+            <!-- Card 2: Stair with Cable Railing -->
+            <article class="showcase-card interactive-tilt" data-reveal>
+                <span class="tick tick-tl"></span>
+                <span class="tick tick-tr"></span>
+                <span class="tick tick-bl"></span>
+                <span class="tick tick-br"></span>
+                <div class="showcase-header">
+                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
+                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 02</span>
+                </div>
+                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
+                    <img src="assets/demo/demo_stair_cable_railing.png?v=original" alt="Parametric Quarter-Turn Stair with Horizontal Cable Railing" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                </div>
+                <div class="showcase-footer">
+                    <h3>Stair &amp; Railing Generator</h3>
+                    <p>Create code-compliant straight, L-turn, and spiral stairs with parametric railings and landings instantly.</p>
+                </div>
+            </article>
+
+            <!-- Card 3: Commercial Escalator Suite -->
+            <article class="showcase-card interactive-tilt" data-reveal>
+                <span class="tick tick-tl"></span>
+                <span class="tick tick-tr"></span>
+                <span class="tick tick-bl"></span>
+                <span class="tick tick-br"></span>
+                <div class="showcase-header">
+                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
+                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 03</span>
+                </div>
+                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
+                    <img src="assets/demo/demo_escalator.png?v=original" alt="Commercial Crisscross Escalator Suite" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                </div>
+                <div class="showcase-footer">
+                    <h3>Escalator Generator</h3>
+                    <p>Model commercial escalators and moving walkways with custom floor heights and glass balustrades in seconds.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 02: Core Engine Capabilities (Bento Grid)
+         ======================================================================== -->
+    <section id="features" data-reveal>
+        <div class="section-header">
+            <div class="hud-label">02 // ARCHITECTURAL ENGINE</div>
+            <h2>Next-Gen Architectural Engine</h2>
+            <p>Built for architectural studios that demand speed, IBC/EN code compliance, and parametric freedom &mdash; with zero Grasshopper complexity.</p>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+                <h3>Live Real-Time Viewport Preview</h3>
+                <p>See shaded 3D geometry update instantly as you adjust sliders. Zero test baking, zero lag, and full visual control before committing.</p>
+            </div>
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"></path><path d="m13 13 6 6"></path></svg></div>
+                <h3>Double-Click to Edit</h3>
+                <p>Revise designs anytime. Simply double-click any placed door, window, stair, or railing in your viewport to adjust its parameters instantly.</p>
+            </div>
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><path d="M14 9h3v6h-3z"></path></svg></div>
+                <h3>Zero-Failure Wall Cut Automation</h3>
+                <p>Insert doors and windows into any wall with perfect solid cuts. No manual booleans, no naked edges, and zero split failures.</p>
+            </div>
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg></div>
+                <h3>One-Click Studio Presets</h3>
+                <p>Save custom frame profiles, stair materials, and railing styles as studio presets. Maintain consistent design standards across all client projects.</p>
+            </div>
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg></div>
+                <h3>Smart Automatic Layering</h3>
+                <p>Every model bakes cleanly onto organized sub-layers (Frame, Glass, Hardware, Panels) for instant V-Ray, Enscape, or Lumion material setup.</p>
+            </div>
+            <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path><line x1="14.5" y1="9.5" x2="16.5" y2="7.5"></line><line x1="11.5" y1="12.5" x2="14.5" y2="9.5"></line><line x1="8.5" y1="15.5" x2="10.5" y2="13.5"></line></svg></div>
+                <h3>Metric &amp; Imperial Intelligence</h3>
+                <p>Works natively in Millimeters, Centimeters, Meters, Inches, or Feet. Geometry dynamically scales to match your active Rhino document.</p>
+            </div>
+        </div>
+
+        
+        <!-- Simple B&W Architectural Computational Infograph (100% Faithful to Reference) -->
+        <div class="ref-benchmark-wrap" data-reveal id="benchmark-section">
+            <div class="section-header">
+                <div class="hud-label">03 // COMPUTATIONAL BENCHMARK</div>
+                <h2>Native C# Kernel vs Grasshopper vs Manual CAD</h2>
+                <p>Monochrome architectural performance benchmark comparing modeling velocity, geometric stability, and viewport efficiency.</p>
+            </div>
+
+            <!-- Reference Card Architecture (Obsidian Dark Theme) -->
+            <div class="ref-benchmark-card">
+                <div class="ref-bench-header">
+                    <h3 class="ref-bench-title">Modeling Speed</h3>
+                    <p class="ref-bench-subtitle">Time to create a solid</p>
+                </div>
+
+                <div class="ref-bench-rows">
+                    <!-- Option 1: Manual Rhino (Lowest Superiority -> scale(1.02)) -->
+                    <div class="ref-bench-row tier-low" title="Manual Rhino 3D: 45–60 min">
+                        <div class="ref-bench-labels">
+                            <span class="ref-bench-name">Manual Rhino</span>
+                            <span class="ref-bench-val">45–60 min</span>
+                        </div>
+                        <div class="ref-bench-track">
+                            <div class="ref-bench-fill fill-manual" data-target="8%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Option 2: Grasshopper (Mid Superiority -> scale(1.045)) -->
+                    <div class="ref-bench-row tier-mid" title="Grasshopper: 15–20 min">
+                        <div class="ref-bench-labels">
+                            <span class="ref-bench-name">Grasshopper</span>
+                            <span class="ref-bench-val">15–20 min</span>
+                        </div>
+                        <div class="ref-bench-track">
+                            <div class="ref-bench-fill fill-gh" data-target="32%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Option 3: Shalik Suite (Maximum Superiority -> scale(1.075)) -->
+                    <div class="ref-bench-row tier-high" title="Shalik Suite: 5–10 sec">
+                        <div class="ref-bench-labels">
+                            <span class="ref-bench-name highlight">Shalik Suite</span>
+                            <span class="ref-bench-val highlight">5–10 sec</span>
+                        </div>
+                        <div class="ref-bench-track">
+                            <div class="ref-bench-fill fill-shalik" data-target="100%" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reference Takeaway Block -->
+                <div class="ref-bench-takeaway">
+                    <div class="ref-bench-takeaway-head">What this means</div>
+                    <p class="ref-bench-takeaway-desc">See how much manual work or setup is required before the geometry is ready.</p>
+                    <p class="ref-bench-takeaway-note">Illustrative interface preview. Replace the example scores and claims with verified benchmark results before publishing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="pricing-deck" id="pricing" data-reveal>
+        <div class="section-header center">
+            <div class="hud-label">04 // SUBSCRIPTION &amp; LICENSES</div>
+            <h2>Pricing &amp; License Plans</h2>
+            <p>Subsidized academic rates for students and professional commercial licensing for architectural practices.</p>
+        </div>
+
+        <!-- Minimal Audience Switcher -->
+        <div class="pricing-audience-switcher" role="tablist">
+            <button type="button" class="pricing-switch-btn active" data-tab="student" onclick="setPricingTab('student')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                <span>Student &amp; Academic</span>
+            </button>
+            <button type="button" class="pricing-switch-btn" data-tab="commercial" onclick="setPricingTab('commercial')">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="9" y1="6" x2="9" y2="6.01"></line><line x1="15" y1="6" x2="15" y2="6.01"></line><line x1="9" y1="10" x2="9" y2="10.01"></line><line x1="15" y1="10" x2="15" y2="10.01"></line><line x1="9" y1="14" x2="9" y2="14.01"></line><line x1="15" y1="14" x2="15" y2="14.01"></line><path d="M9 18h6v4H9z"></path></svg>
+                <span>Commercial Studio (5,000 &#2547; / Yr)</span>
+            </button>
+        </div>
+
+        <!-- VIEW 1: STUDENT & ACADEMIC -->
+        <div id="pricing-view-student">
+            <div class="tier-cards-grid">
+                
+                <!-- 1 Month -->
+                <div class="tier-card interactive-tilt" data-reveal>
+                    <span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                    <h4>1 Month</h4>
+                    <div class="tier-price-amount">500 <span class="tier-currency">&#2547;</span></div>
+                    <div class="tier-period">30 DAYS STUDENT ACCESS</div>
+                    <ul class="tier-features">
+                        <li>Full access to all 15 generators</li>
+                        <li>Live viewport preview &amp; double-click edit</li>
+                        <li>Automatic wall opening cuts</li>
+                        <li>Imperial &amp; Metric unit scaling</li>
+                        <li>Email &amp; WhatsApp activation support</li>
+                    </ul>
+                    <a href="buy.html?plan=1month" class="btn-artcraft-outline" style="width: 100%; justify-content: center;">Select 1 Month</a>
+                </div>
+
+                <!-- 6 Months -->
+                <div class="tier-card interactive-tilt" data-reveal>
+                    <span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                    <h4>6 Months</h4>
+                    <div class="tier-price-amount">800 <span class="tier-currency">&#2547;</span></div>
+                    <div class="tier-period">180 DAYS SEMESTER ACCESS</div>
+                    <ul class="tier-features">
+                        <li>Full access to all 15 generators</li>
+                        <li>Full semester design studio coverage</li>
+                        <li>Double-click editing &amp; wall cuts</li>
+                        <li>Free updates within license period</li>
+                        <li>Priority WhatsApp activation support</li>
+                    </ul>
+                    <a href="buy.html?plan=6months" class="btn-artcraft-outline" style="width: 100%; justify-content: center;">Select 6 Months</a>
+                </div>
+
+                <!-- 12 Months -->
+                <div class="tier-card featured interactive-tilt" data-reveal>
+                    <span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                    <span class="featured-tag">BEST VALUE</span>
+                    <h4>12 Months (1 Year)</h4>
+                    <div class="tier-price-amount">1,500 <span class="tier-currency">&#2547;</span></div>
+                    <div class="tier-period">365 DAYS FULL YEAR ACCESS (~125 &#2547; / MO)</div>
+                    <ul class="tier-features">
+                        <li>Full access to all 15 generators</li>
+                        <li>Best value for thesis &amp; studio projects</li>
+                        <li>All feature releases &amp; updates included</li>
+                        <li>Direct priority support from the author</li>
+                        <li>Instant 24-hour key delivery</li>
+                    </ul>
+                    <a href="buy.html?plan=1year" class="btn-artcraft-solid" style="width: 100%; justify-content: center;">Select 1 Year (Best Value)</a>
+                </div>
+
+            </div>
+
+            <div class="academic-minimal-notice">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                <span>Academic status verification (Student ID card photo) is required during license activation.</span>
+            </div>
+
+            <!-- Commercial Callout under student cards -->
+            <div class="pricing-commercial-callout">
+                <div>
+                    <span class="hud-label" style="color: var(--accent-red);">FOR PROFESSIONAL PRACTICES</span>
+                    <h4>Need Commercial Rights for Client Projects?</h4>
+                    <p>Commercial architectural practices, visualization firms, and studios can get full client usage rights with the <b>Commercial Studio License at 5,000 &#2547; / Year</b>.</p>
+                </div>
+                <button type="button" class="btn-artcraft-solid" onclick="setPricingTab('commercial')" style="white-space: nowrap;">
+                    View Commercial Plan (5,000 &#2547;) &rarr;
+                </button>
+            </div>
+        </div>
+
+        <!-- VIEW 2: COMMERCIAL STUDIO -->
+        <div id="pricing-view-commercial" style="display: none;">
+            <div class="commercial-tier-showcase">
+                <div class="commercial-card-inner interactive-tilt" data-reveal>
+                    <span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
+                    <div class="commercial-badge-bar">
+                        <span class="featured-tag commercial">COMMERCIAL STUDIO EDITION</span>
+                        <span class="hud-label" style="color: var(--accent-red-bright);">FULL CLIENT &amp; PRACTICE RIGHTS</span>
+                    </div>
+                    <div class="commercial-header-flex">
+                        <div>
+                            <h3>Commercial Studio License</h3>
+                            <p>Built for architectural practices, visualization studios, and freelance professionals requiring unconstrained commercial usage rights and priority developer support.</p>
+                        </div>
+                        <div class="commercial-price-lockup">
+                            <div class="tier-price-amount">5,000 <span class="tier-currency">&#2547;</span></div>
+                            <div class="tier-period">365 DAYS FULL COMMERCIAL ACCESS (~416 &#2547; / MO)</div>
+                        </div>
+                    </div>
+                    <div class="commercial-features-grid">
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>Full Commercial Usage Rights</b>
+                                <p>Unrestricted use on all paid client commissions, design competitions, and constructed architectural projects.</p>
+                            </div>
+                        </div>
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>Complete 15-Tool Parametric Engine</b>
+                                <p>Generate custom parametric Doors, Windows, Stairs, Railings, Louvers, Escalators, Curtain Walls, Roofs, and Trees in seconds.</p>
+                            </div>
+                        </div>
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>100% Watertight Solid Polysurfaces</b>
+                                <p>Native C# Rhino kernel produces clean manifold geometry with automatic wall opening cuts, ready for Revit, IFC &amp; 3ds Max export.</p>
+                            </div>
+                        </div>
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>Double-Click Viewport Editing</b>
+                                <p>Modify swing angles, tread depths, riser counts, and framing dimensions directly in the viewport anytime without remodeling.</p>
+                            </div>
+                        </div>
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>1 Full Year of Updates &amp; Feature Releases</b>
+                                <p>Includes all upcoming v1.x feature releases, new parametric tool additions, and performance enhancements at no extra cost.</p>
+                            </div>
+                        </div>
+                        <div class="comm-feature-item">
+                            <span class="comm-check">&check;</span>
+                            <div>
+                                <b>Priority 1-on-1 Author Direct Support</b>
+                                <p>Direct technical guidance and troubleshooting via dedicated WhatsApp and email channel directly from Architect Sakhawat.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="commercial-action-row">
+                        <a href="buy.html?plan=commercial" class="btn-artcraft-solid" style="padding: 14px 34px; font-size: 0.95rem;">
+                            Select Commercial License (5,000 &#2547; / Year)
+                        </a>
+                        <a href="https://wa.me/8801521776439?text=Hello%20Architect%20Sakhawat%2C%20I%20am%20interested%20in%20a%20Commercial%20Studio%20license%20for%20Shalik%20Rhino%208%20%26%209." class="btn-artcraft-outline" target="_blank" rel="noopener">
+                            Inquire on WhatsApp (+8801521776439)
+                        </a>
+                    </div>
+                    <div class="commercial-guarantee-note">
+                        <span>&#9889; Fast 24-hour node-locked machine key delivery</span>
+                        <span>&bull;</span>
+                        <span>&#128196; Official commercial invoice / tax receipt provided</span>
+                        <span>&bull;</span>
+                        <span>&#128274; Valid for Rhino 8 &amp; 9 on Windows</span>
+                    </div>
+                </div>
+
+                <div class="academic-minimal-notice" style="margin-top: 24px;">
+                    <span>Are you currently a university student?</span>
+                    <button type="button" onclick="setPricingTab('student')" style="background:none; border:none; color: var(--accent-red); font-weight: 700; cursor: pointer; text-decoration: underline; font-size: 0.85rem;">
+                        Switch to Subsidized Academic Pricing (from 500 &#2547;) &rarr;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========================================================================
+         SECTION 05: bKash Payment & Instant Activation
+         ======================================================================== -->
+    
+    <!-- ========================================================================
+         SECTION 05: About the Author & Developer (Bottom of Home Page)
+         ======================================================================== -->
+    <section class="author-section-bottom" id="author" data-reveal style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+        <div class="hud-label" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 auto 24px; text-align: center;">// ARCHITECT &amp; COMPUTATIONAL DEVELOPER</div>
+
+        <!-- Author Profile Card (Pure reference layout: no background, no border on photo) -->
+        <div class="author-card-hero">
+            <div class="author-photo-wrapper">
+                <img src="assets/author.png?v=20261026-center-align" alt="Sakhawat Hosen Sumon" class="author-photo">
+            </div>
+            <div class="author-name">Sakhawat Hosen Sumon</div>
+            <div class="author-title">7th Floor, Venus Complex, Dhaka 1217</div>
+            
+            <div class="author-links-bar">
+                <a href="https://www.facebook.com/sakhawat.sumon2" target="_blank" rel="noopener">
+                    <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    <span>Facebook Profile</span>
+                </a>
+                <a href="https://www.youtube.com/@archsakhawat" target="_blank" rel="noopener">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><polygon points="10 8 15 11 10 14 10 8" fill="currentColor"></polygon><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    <span>YouTube Channel</span>
+                </a>
+                <a href="mailto:arch.sakhawat@gmail.com">
+                    <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    <span>arch.sakhawat@gmail.com</span>
+                </a>
+                <a href="https://wa.me/8801521776439" target="_blank" rel="noopener">
+                    <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span>WhatsApp: +8801521776439</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <img src="assets/icon.png" alt="Shalik for Rhino Logo" class="footer-logo">
+        <h3 style="color: var(--ink-primary); font-size: 1.2rem; font-weight: 700; margin-bottom: 6px;">Shalik for Rhino</h3>
+        <p style="font-size: 0.95rem;">Created &amp; Developed by Sakhawat Hosen Sumon &bull; Architect &amp; Computational Software Developer</p>
+        
+        <div class="footer-nav">
+            <a href="https://github.com/arch-sakhawat/SHALIK-For-Rhino" target="_blank" rel="noopener">GitHub Repository</a>
+            <a href="https://www.facebook.com/sakhawat.sumon2" target="_blank" rel="noopener">Facebook Profile</a>
+            <a href="https://www.youtube.com/@archsakhawat" target="_blank" rel="noopener">YouTube Channel</a>
+            <a href="https://wa.me/8801521776439" target="_blank" rel="noopener">WhatsApp: +8801521776439</a>
+            <a href="mailto:arch.sakhawat@gmail.com">arch.sakhawat@gmail.com</a>
+        </div>
+
+        <p style="font-size: 0.8rem; margin-top: 15px; color: var(--ink-faint);">
+            &copy; 2026 Sakhawat Hosen Sumon. All Rights Reserved Worldwide.<br>
+            Rhino&reg; is a registered trademark of Robert McNeel &amp; Associates. Shalik is an independently developed commercial plug-in.
+        </p>
+    </footer>
+
+
+<!-- Lightbox Fullscreen Modal -->
+<div class="lightbox-modal" id="lightbox-modal" onclick="closeLightbox(event)">
+    <button class="lightbox-close-btn" onclick="closeLightbox(event)">CLOSE [ESC]</button>
+    <img id="lightbox-img" src="" alt="Zoomed Architectural Render">
+</div>
+
+<!-- ========================================================================
+     Interactive Engine: Slider, Split Comparison, Reveal & Filter Scripts
+     ======================================================================== -->
+<script>
+    // --- Slide State & Content ---
+    var currentSlide = 0;
+    var totalSlides = 4;
+    var slideLabels = [
+        "SLIDE 01 // PARAMETRIC DOOR GENERATOR",
+        "SLIDE 02 // STAIR & RAILING GENERATOR",
+        "SLIDE 03 // COMMERCIAL ESCALATOR GENERATOR",
+        "SLIDE 04 // INTERACTIVE GEOMETRY COMPARISON"
+    ];
+    var slideCaptions = [
+        "<b>Door Generator:</b> Generate custom parametric doors with live swing angles, frame trims, and automatic wall cuts in seconds.",
+        "<b>Stair & Railing Generator:</b> Create code-compliant straight, L-turn, and spiral stairs with parametric railings and landings instantly.",
+        "<b>Escalator Generator:</b> Model commercial escalators and moving walkways with custom floor heights and glass balustrades in seconds.",
+        "<b>Interactive Split Slider:</b> Drag the center hairline divider to compare vertical circulation geometry variations between stair and escalator in real time."
+    ];
+
+    function switchSlide(index) {
+        currentSlide = (index + totalSlides) % totalSlides;
+        
+        // Update slides
+        for (var i = 0; i < totalSlides; i++) {
+            var el = document.getElementById("slide-" + i);
+            if (el) {
+                if (i === currentSlide) {
+                    el.classList.add("active");
+                } else {
+                    el.classList.remove("active");
+                }
+            }
+        }
+        
+        // Update tab buttons
+        var tabBtns = document.querySelectorAll(".slider-tab-btn");
+        tabBtns.forEach(function(btn, idx) {
+            if (idx === currentSlide) btn.classList.add("active");
+            else btn.classList.remove("active");
+        });
+
+        // Update labels and counter
+        document.getElementById("current-slide-label").innerText = slideLabels[currentSlide];
+        document.getElementById("slider-caption").innerHTML = slideCaptions[currentSlide];
+        document.getElementById("slider-counter").innerText = "0" + (currentSlide + 1) + " / 0" + totalSlides;
+    }
+
+    function nextSlide() { switchSlide(currentSlide + 1); }
+    function prevSlide() { switchSlide(currentSlide - 1); }
+
+    // Auto rotate slides every 7s unless user interacts
+    var autoSlideTimer = setInterval(nextSlide, 7000);
+    var sliderBox = document.querySelector(".showcase-slider-wrapper");
+    if (sliderBox) {
+        sliderBox.addEventListener("mouseenter", function() { clearInterval(autoSlideTimer); });
+        sliderBox.addEventListener("mouseleave", function() { autoSlideTimer = setInterval(nextSlide, 7000); });
+    }
+
+    // --- Interactive Split-Screen Comparison Drag Logic ---
+    (function initSplitSlider() {
+        var container = document.getElementById("split-compare-box");
+        var overlay = document.getElementById("split-overlay");
+        var divider = document.getElementById("split-divider");
+        if (!container || !overlay || !divider) return;
+
+        var isDragging = false;
+
+        function updateSplit(clientX) {
+            var rect = container.getBoundingClientRect();
+            var x = clientX - rect.left;
+            var pct = Math.max(0, Math.min(100, (x / rect.width) * 100));
+            overlay.style.clipPath = "inset(0 " + (100 - pct) + "% 0 0)";
+            divider.style.left = pct + "%";
+        }
+
+        container.addEventListener("mousedown", function(e) {
+            isDragging = true;
+            updateSplit(e.clientX);
+        });
+        window.addEventListener("mousemove", function(e) {
+            if (!isDragging) return;
+            updateSplit(e.clientX);
+        });
+        window.addEventListener("mouseup", function() { isDragging = false; });
+
+        // Touch support for mobile
+        container.addEventListener("touchstart", function(e) {
+            isDragging = true;
+            if (e.touches && e.touches[0]) updateSplit(e.touches[0].clientX);
+        }, { passive: true });
+        window.addEventListener("touchmove", function(e) {
+            if (!isDragging) return;
+            if (e.touches && e.touches[0]) updateSplit(e.touches[0].clientX);
+        }, { passive: true });
+        window.addEventListener("touchend", function() { isDragging = false; });
+    })();
+
+    // --- Lightbox Modal ---
+    function openLightbox(src) {
+        var modal = document.getElementById("lightbox-modal");
+        var img = document.getElementById("lightbox-img");
+        if (!modal || !img) return;
+        img.src = src;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+    }
+    function closeLightbox(e) {
+        var modal = document.getElementById("lightbox-modal");
+        if (modal) {
+            modal.classList.remove("open");
+            document.body.style.overflow = "";
+        }
+    }
+    window.addEventListener("keydown", function(e) {
+        if (e.key === "Escape") closeLightbox();
+    });
+
+    // --- Scroll-Triggered Reveal Animations ---
+    (function initScrollReveal() {
+        if (!('IntersectionObserver' in window)) {
+            document.querySelectorAll('[data-reveal]').forEach(function(el) {
+                el.classList.add('is-revealed');
+            });
+            return;
+        }
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        document.querySelectorAll('[data-reveal]').forEach(function(el, idx) {
+            observer.observe(el);
+        });
+    })();
+
+    // --- Tool Catalog Category Filter ---
+    function filterTools(category, btn) {
+        var buttons = document.querySelectorAll('.filter-chip-btn');
+        buttons.forEach(function(b) { b.classList.remove('active'); });
+        if (btn) btn.classList.add('active');
+
+        var cards = document.querySelectorAll('.tool-row-card');
+        cards.forEach(function(card) {
+            var cat = card.getAttribute('data-category');
+            if (category === 'all' || cat === category || !cat) {
+                card.style.display = 'grid';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    
+    // --- Lenis Smooth Momentum Scrolling Engine ---
+    (function initLenis() {
+        if (typeof Lenis !== "undefined") {
+            var lenis = new Lenis({
+                duration: 1.15,
+                easing: function(t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
+                smoothWheel: true,
+                wheelMultiplier: 1.0,
+                touchMultiplier: 1.4
+            });
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
+            requestAnimationFrame(raf);
+            window.__lenis = lenis;
+        }
+    })();
+
+    // --- Architectural Precision CAD Cursor with Zoom Pulse ---
+    (function initCadCursor() {
+        var ring = document.getElementById("cad-cursor-ring");
+        var dot = document.getElementById("cad-cursor-dot");
+        if (!ring || !dot) return;
+
+        var mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
+        var ringX = mouseX, ringY = mouseY;
+        var isVisible = false;
+
+        window.addEventListener("mousemove", function(e) {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            dot.style.transform = "translate(" + mouseX + "px, " + mouseY + "px) translate(-50%, -50%)";
+            if (!isVisible) {
+                ring.style.opacity = "1";
+                dot.style.opacity = "1";
+                isVisible = true;
+            }
+        });
+
+        // Spring animation loop for cursor ring
+        function updateCursor() {
+            ringX += (mouseX - ringX) * 0.22;
+            ringY += (mouseY - ringY) * 0.22;
+            ring.style.transform = "translate(" + ringX.toFixed(1) + "px, " + ringY.toFixed(1) + "px) translate(-50%, -50%)";
+            requestAnimationFrame(updateCursor);
+        }
+        requestAnimationFrame(updateCursor);
+
+        // Hover expand on interactive elements
+        document.querySelectorAll("a, button, input, .slider-tab-btn, .ruler-rail, .matrix-row-clickable").forEach(function(el) {
+            el.addEventListener("mouseenter", function() { ring.classList.add("cursor-hover"); });
+            el.addEventListener("mouseleave", function() { ring.classList.remove("cursor-hover"); });
+        });
+
+        // Zoom expand on viewport inspection areas
+        document.querySelectorAll(".zoom-magnifier-viewport, .showcase-card img").forEach(function(el) {
+            el.addEventListener("mouseenter", function() { ring.classList.add("cursor-zoom"); });
+            el.addEventListener("mouseleave", function() { ring.classList.remove("cursor-zoom"); });
+        });
+    })();
+
+    // --- Interactive Mouse Pan & Zoom Viewport Magnifier ---
+    (function initImageZoomMagnifier() {
+        document.querySelectorAll(".zoom-magnifier-viewport").forEach(function(viewport) {
+            var img = viewport.querySelector("img");
+            if (!img) return;
+
+            viewport.addEventListener("mousemove", function(e) {
+                var rect = viewport.getBoundingClientRect();
+                var x = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+                var y = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+                img.style.transformOrigin = x.toFixed(1) + "% " + y.toFixed(1) + "%";
+                img.style.transform = "scale(1.18)";
+            });
+
+            viewport.addEventListener("mouseleave", function() {
+                img.style.transformOrigin = "center center";
+                img.style.transform = "";
+            });
+        });
+    })();
+
+    // --- Interactive 3D Card Perspective Tilt & Spotlight ---
+    (function init3DCardTilt() {
+        document.querySelectorAll(".interactive-tilt").forEach(function(card) {
+            card.addEventListener("mousemove", function(e) {
+                var r = card.getBoundingClientRect();
+                var x = (e.clientX - r.left) / r.width - 0.5;
+                var y = (e.clientY - r.top) / r.height - 0.5;
+                card.style.transform = "perspective(900px) rotateY(" + (x * 7).toFixed(1) + "deg) rotateX(" + (-y * 7).toFixed(1) + "deg) translateY(-3px) scale(1.015)";
+                card.style.setProperty("--mouse-x", (e.clientX - r.left) + "px");
+                card.style.setProperty("--mouse-y", (e.clientY - r.top) + "px");
+            });
+
+            card.addEventListener("mouseleave", function() {
+                card.style.transform = "";
+            });
+        });
+    })();
+
+    // --- Animated KPI Number Counters ---
+    (function initKpiCounters() {
+        var counters = document.querySelectorAll(".kpi-counter");
+        if (!counters.length) return;
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    var el = entry.target;
+                    var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+                    var suffix = el.getAttribute("data-suffix") || "";
+                    var start = 0;
+                    var duration = 1200;
+                    var startTime = null;
+
+                    function animateCount(timestamp) {
+                        if (!startTime) startTime = timestamp;
+                        var progress = Math.min((timestamp - startTime) / duration, 1);
+                        var ease = 1 - Math.pow(1 - progress, 3);
+                        var current = Math.round(start + (target - start) * ease);
+                        el.innerText = current + suffix;
+                        if (progress < 1) {
+                            requestAnimationFrame(animateCount);
+                        }
+                    }
+                    requestAnimationFrame(animateCount);
+                    observer.unobserve(el);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        counters.forEach(function(c) { observer.observe(c); });
+    })();
+
+    // --- Benchmark Matrix Filter & Technical Drawer Logic ---
+    function filterMatrix(category, btn) {
+        var buttons = document.querySelectorAll(".matrix-tab-btn");
+        buttons.forEach(function(b) { b.classList.remove("active"); });
+        if (btn) btn.classList.add("active");
+
+        var rows = document.querySelectorAll("#benchmark-matrix-table tbody tr.matrix-row-clickable");
+        rows.forEach(function(row) {
+            var cat = row.getAttribute("data-category");
+            if (category === "all" || cat === category) {
+                row.style.display = "table-row";
+            } else {
+                row.style.display = "none";
+                // Close any open drawer for hidden rows
+                var nextDrawer = row.nextElementSibling;
+                if (nextDrawer && nextDrawer.classList.contains("matrix-drawer-row")) {
+                    nextDrawer.classList.remove("open");
+                }
+            }
+        });
+    }
+
+    function toggleDrawer(id) {
+        var drawer = document.getElementById("drawer-" + id);
+        if (drawer) {
+            drawer.classList.toggle("open");
+        }
+    }
+
+    // --- Architectural HUD Side Ruler & Kinetic Arc Letter Suite (ArtCraft Style) ---
+    (function initArtCraftRuler() {
+        var rail = document.getElementById("ruler-rail");
+        var ticksTrack = document.getElementById("ruler-ticks-track");
+        var needleBar = document.getElementById("ruler-needle-bar");
+        var needleReadout = document.getElementById("ruler-needle-readout");
+        var kineticStage = document.getElementById("ruler-kinetic-stage");
+        if (!rail || !ticksTrack || !needleBar || !needleReadout || !kineticStage) return;
+
+        // 1. Build 0 to 100 Ticks
+        var ticksHtml = "";
+        for (var i = 0; i <= 100; i++) {
+            var topPct = i + "%";
+            if (i % 5 === 0) {
+                var numStr = i < 10 ? "0" + i : "" + i;
+                ticksHtml += '<div class="ruler-tick-mark" style="top: ' + topPct + ';">' +
+                             '<span class="ruler-tick-num" id="ruler-num-' + i + '">' + numStr + '</span>' +
+                             '<span class="ruler-line-major"></span>' +
+                             '</div>';
+            } else {
+                ticksHtml += '<div class="ruler-tick-mark" style="top: ' + topPct + ';">' +
+                             '<span class="ruler-line-minor"></span>' +
+                             '</div>';
+            }
+        }
+        ticksTrack.innerHTML = ticksHtml;
+
+        // 2. Section Definitions for Elevation Navigation (ArtCraft Style)
+        var sections = [
+            { id: "top", label: "INTRODUCTION" },
+            { id: "showcase", label: "TOOLS PREVIEW" },
+            { id: "features", label: "ENGINE" },
+            { id: "benchmark-section", label: "BENCHMARK" },
+            { id: "pricing", label: "PRICING" },
+            { id: "author", label: "AUTHOR" }
+        ];
+
+        // Create DOM nodes for each section inside kineticStage (Letter-by-Letter Kinetic Assembly)
+        kineticStage.innerHTML = "";
+        var itemNodes = [];
+        sections.forEach(function(sec, sIdx) {
+            var item = document.createElement("div");
+            item.className = "ruler-nav-item";
+            item.setAttribute("data-target", sec.id);
+            item.title = "Jump to " + sec.label;
+
+            var dot = document.createElement("span");
+            dot.className = "ruler-item-dot";
+
+            var label = document.createElement("span");
+            label.className = "ruler-item-label";
+
+            // Split label into individual character spans for letter-by-letter kinetic ascent
+            var charNodes = [];
+            for (var c = 0; c < sec.label.length; c++) {
+                var ch = sec.label[c];
+                var chSpan = document.createElement("span");
+                chSpan.className = "ruler-char";
+                chSpan.style.display = "inline-block";
+                chSpan.style.willChange = "transform, font-size, font-weight";
+                chSpan.style.transformOrigin = "center bottom";
+                if (ch === " ") {
+                    chSpan.innerHTML = "&nbsp;";
+                    chSpan.style.width = "0.32em";
+                } else {
+                    chSpan.textContent = ch;
+                }
+                label.appendChild(chSpan);
+                charNodes.push(chSpan);
+            }
+
+            item.appendChild(dot);
+            item.appendChild(label);
+            kineticStage.appendChild(item);
+
+            // Smooth Scroll on Click
+            item.addEventListener("click", function(e) {
+                e.preventDefault();
+                var targetEl = document.getElementById(sec.id);
+                if (!targetEl) return;
+                var navOffset = sec.id === "top" ? 0 : 65;
+                var targetY = targetEl.getBoundingClientRect().top + window.pageYOffset - navOffset;
+                window.scrollTo({
+                    top: Math.max(0, targetY),
+                    behavior: "smooth"
+                });
+            });
+
+            itemNodes.push({
+                sec: sec,
+                el: item,
+                dot: dot,
+                label: label,
+                charNodes: charNodes,
+                charCount: sec.label.length,
+                index: sIdx
+            });
+        });
+
+        var lastActive5 = null;
+
+        // 3. Cache Anchors for High-Performance Animation (Zero layout thrashing on scroll)
+        var cachedAnchors = [];
+        var totalDocHeight = 0;
+        function updateCachedAnchors() {
+            totalDocHeight = document.documentElement.scrollHeight - window.innerHeight;
+            cachedAnchors = sections.map(function(sec) {
+                var el = document.getElementById(sec.id);
+                if (!el) return 0;
+                var top = 0, cur = el;
+                while (cur) {
+                    top += cur.offsetTop;
+                    cur = cur.offsetParent;
+                }
+                return top;
+            });
+        }
+        window.addEventListener("resize", function() {
+            updateCachedAnchors();
+            queueRulerFrame();
+        });
+        window.addEventListener("load", function() {
+            updateCachedAnchors();
+            queueRulerFrame();
+        });
+        setTimeout(updateCachedAnchors, 300);
+        updateCachedAnchors();
+
+        // 4. Smooth Render Frame with Kinetic Letter-by-Letter Assembly
+        function renderRulerFrame() {
+            var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+            var viewH = window.innerHeight;
+            var docH = totalDocHeight || (document.documentElement.scrollHeight - viewH);
+            var scrollPct = docH > 0 ? (scrollY / docH) : 0;
+            scrollPct = Math.max(0, Math.min(1, scrollPct));
+
+            // Needle Bar Position & Readout (Aligned with Ticks Track)
+            var needleTopPx = ticksTrack.offsetTop + (scrollPct * ticksTrack.offsetHeight);
+            needleBar.style.top = needleTopPx.toFixed(1) + "px";
+
+            var pctInt = Math.round(scrollPct * 100);
+            var pctPadded = (pctInt < 10 ? "00" : pctInt < 100 ? "0" : "") + pctInt + "%";
+            needleReadout.innerText = pctPadded;
+
+            // Nearest 5-unit tick mark active highlight
+            var nearest5 = Math.round((scrollPct * 100) / 5) * 5;
+            if (nearest5 !== lastActive5) {
+                if (lastActive5 !== null) {
+                    var prevEl = document.getElementById("ruler-num-" + lastActive5);
+                    if (prevEl) prevEl.classList.remove("active");
+                }
+                var curEl = document.getElementById("ruler-num-" + nearest5);
+                if (curEl) curEl.classList.add("active");
+                lastActive5 = nearest5;
+            }
+
+            // Determine Active Section
+            var centerDocY = scrollY + viewH * 0.40;
+            var activeIdx = 0;
+            if (scrollY + viewH >= document.documentElement.scrollHeight - 60) {
+                activeIdx = sections.length - 1;
+            } else {
+                for (var s = sections.length - 1; s >= 0; s--) {
+                    if (centerDocY >= (cachedAnchors[s] || 0) - 50) {
+                        activeIdx = s;
+                        break;
+                    }
+                }
+            }
+
+            // ArtCraft Geometry: Stored at Top vs Queued at Bottom
+            var stageH = kineticStage.offsetHeight || (viewH - 125);
+            var topBase = 14;
+            var topSpacing = 26;
+            var bottomBase = stageH - 24;
+            var bottomSpacing = 20;
+
+            for (var i = 0; i < itemNodes.length; i++) {
+                var node = itemNodes[i];
+                var el = node.el;
+                var dot = node.dot;
+                var charNodes = node.charNodes;
+                var N = node.charCount;
+
+                var slotTop = topBase + i * topSpacing;
+                var slotBottom = bottomBase - (itemNodes.length - 1 - i) * bottomSpacing;
+                var travelVector = slotTop - slotBottom; // negative distance going upward
+
+                // Overall section scroll progress (0 = at bottom queue, 1 = docked at top)
+                var progress = 0;
+                if (i === 0) {
+                    progress = 1; // INTRODUCTION is permanently docked at top
+                } else {
+                    var targetTop = cachedAnchors[i] || 0;
+                    var travelStart = Math.max(0, targetTop - viewH * 0.85);
+                    var travelEnd = Math.max(travelStart + 50, targetTop - viewH * 0.18);
+
+                    if (scrollY <= travelStart) {
+                        progress = 0;
+                    } else if (scrollY >= travelEnd) {
+                        progress = 1;
+                    } else {
+                        var p = (scrollY - travelStart) / (travelEnd - travelStart);
+                        progress = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+                    }
+                }
+
+                // Smoothly position the container element along the elevation track
+                var curY = slotBottom + travelVector * progress;
+                el.style.setProperty("--cur-y", curY.toFixed(1) + "px");
+                el.style.transform = "translate3d(0, " + curY.toFixed(1) + "px, 0)";
+
+                // Kinetic Typography: Staggered Letter-by-Letter Ascent
+                // Each letter lifts off sequentially, ascends upward, and snaps into place to form the word at the top
+                var staggerWindow = 0.38; // Flight window for each character
+                var delayStep = N > 1 ? (1.0 - staggerWindow) / (N - 1) : 0;
+
+                for (var k = 0; k < N; k++) {
+                    var charSpan = charNodes[k];
+                    var pK = progress;
+                    if (i !== 0 && N > 1) {
+                        var startK = k * delayStep;
+                        var endK = startK + staggerWindow;
+                        if (progress <= startK) {
+                            pK = 0;
+                        } else if (progress >= endK) {
+                            pK = 1;
+                        } else {
+                            var u = (progress - startK) / staggerWindow;
+                            // Smoothstep easing for silky-smooth acceleration and landing
+                            pK = u * u * (3 - 2 * u);
+                        }
+                    }
+
+                    // Delta displacement relative to the container element
+                    var charDeltaY = travelVector * (pK - progress);
+                    charSpan.style.transform = "translate3d(0, " + charDeltaY.toFixed(1) + "px, 0)";
+
+                    // Letter size scales from 10px (bottom) to 13px (top)
+                    var charFontSize = 10 + (13 - 10) * pK;
+                    charSpan.style.fontSize = charFontSize.toFixed(1) + "px";
+                    charSpan.style.fontWeight = String(Math.round(600 + 100 * pK));
+                }
+
+                // Dot travels alongside the first letter
+                if (dot) {
+                    var pDot = progress;
+                    if (i !== 0 && N > 0) {
+                        if (progress <= 0) {
+                            pDot = 0;
+                        } else if (progress >= staggerWindow) {
+                            pDot = 1;
+                        } else {
+                            var uDot = progress / staggerWindow;
+                            pDot = uDot * uDot * (3 - 2 * uDot);
+                        }
+                    }
+                    var dotDeltaY = travelVector * (pDot - progress);
+                    dot.style.transform = "translate3d(0, " + dotDeltaY.toFixed(1) + "px, 0)";
+                }
+
+                // Visual color & opacity states
+                if (i === activeIdx) {
+                    el.classList.add("is-active");
+                    el.style.color = "#e53935";
+                    el.style.opacity = "1";
+                } else {
+                    el.classList.remove("is-active");
+                    if (progress >= 0.95) {
+                        // Docked at top
+                        el.style.color = "#09090b";
+                        el.style.opacity = "0.9";
+                    } else if (progress <= 0.05) {
+                        // Queued at bottom
+                        el.style.color = "#71717a";
+                        el.style.opacity = "0.75";
+                    } else {
+                        // In kinetic transit
+                        el.style.color = "#27272a";
+                        el.style.opacity = "0.95";
+                    }
+                }
+            }
+        }
+
+        var rulerTicking = false;
+        function queueRulerFrame() {
+            if (!rulerTicking) {
+                requestAnimationFrame(function() {
+                    renderRulerFrame();
+                    rulerTicking = false;
+                });
+                rulerTicking = true;
+            }
+        }
+
+        window.addEventListener("scroll", queueRulerFrame, { passive: true });
+        queueRulerFrame();
+
+        // 5. Scrubbing by clicking or dragging on the ruler rail
+        var isScrubbing = false;
+        function scrubTo(clientY) {
+            var rect = ticksTrack.getBoundingClientRect();
+            var y = clientY - rect.top;
+            var pct = Math.max(0, Math.min(1, y / rect.height));
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            window.scrollTo({
+                top: pct * docH,
+                behavior: "auto"
+            });
+        }
+
+        rail.addEventListener("mousedown", function(e) {
+            isScrubbing = true;
+            scrubTo(e.clientY);
+        });
+        window.addEventListener("mousemove", function(e) {
+            if (isScrubbing) scrubTo(e.clientY);
+        });
+        window.addEventListener("mouseup", function() {
+            isScrubbing = false;
+        });
+    })();</script>
+<!-- Architectural Precision CAD Cursor -->
+<div class="cad-cursor-ring" id="cad-cursor-ring"></div>
+<div class="cad-cursor-dot" id="cad-cursor-dot"></div>
+
+
+<!-- ========================================================================
+     Interactive Live Shalik Bird Flocking & B&W Infograph Scripts
+     ======================================================================== -->
+<script>
+// --- High-Detail 3D Procedural Canvas Shalik (Common Myna) Flock Engine v4 (Authentic Roaming, No Mouse Attraction) ---
+(function initShalikBirdFlock() {
+    var stage = document.getElementById("shalik-sky-stage");
+    if (!stage) return;
+
+    stage.innerHTML = "";
+    var canvas = document.createElement("canvas");
+    canvas.className = "shalik-sky-canvas";
+    canvas.setAttribute("aria-hidden", "true");
+    stage.appendChild(canvas);
+
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    var W = 1000, H = 560, DPR = 1;
+
+    function resizeCanvas() {
+        W = stage.clientWidth || window.innerWidth || 1000;
+        H = stage.clientHeight || 560;
+        DPR = Math.min(window.devicePixelRatio || 1, 2.5);
+        canvas.width = Math.round(W * DPR);
+        canvas.height = Math.round(H * DPR);
+        canvas.style.width = W + "px";
+        canvas.style.height = H + "px";
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    }
+
+    function lerp(a, b, t) { return a + (b - a) * t; }
+    function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
+
+    function rgb(r, g, b, mult, a) {
+        var m = mult === undefined ? 1 : mult;
+        var R = clamp(Math.round(r * m), 0, 255);
+        var G = clamp(Math.round(g * m), 0, 255);
+        var B = clamp(Math.round(b * m), 0, 255);
+        if (a !== undefined && a < 1) {
+            return "rgba(" + R + "," + G + "," + B + "," + a.toFixed(3) + ")";
+        }
+        return "rgb(" + R + "," + G + "," + B + ")";
+    }
+
+    // 3D rotation (Roll around X, Yaw around Y, Pitch around Z)
+    function rot3D(x, y, z, roll, yaw, pitch) {
+        var cr = Math.cos(roll), sr = Math.sin(roll);
+        var y1 = y * cr - z * sr;
+        var z1 = y * sr + z * cr;
+        var x1 = x;
+
+        var cy = Math.cos(yaw), sy = Math.sin(yaw);
+        var x2 = x1 * cy + z1 * sy;
+        var z2 = -x1 * sy + z1 * cy;
+        var y2 = y1;
+
+        var cp = Math.cos(pitch), sp = Math.sin(pitch);
+        var x3 = x2 * cp - y2 * sp;
+        var y3 = x2 * sp + y2 * cp;
+        var z3 = z2;
+
+        return { x: x3, y: y3, z: z3 };
+    }
+
+    function proj3D(x, y, z, roll, yaw, pitch) {
+        var r = rot3D(x, y, z, roll, yaw, pitch);
+        var persp = 360 / (360 - r.z);
+        return {
+            x: r.x * persp,
+            y: -r.y * persp,
+            z: r.z,
+            p: persp
+        };
+    }
+
+    // True 3D surface normal & Lambertian daylight shading
+    var LX = 0.28, LY = 0.84, LZ = 0.46;
+    function wingSurfaceLight(pA, pB, pC, side, roll, yaw, pitch) {
+        var ux = pB.x - pA.x, uy = pB.y - pA.y, uz = pB.z - pA.z;
+        var vx = pC.x - pA.x, vy = pC.y - pA.y, vz = pC.z - pA.z;
+        var nx = (uy * vz - uz * vy) * (-side);
+        var ny = (uz * vx - ux * vz) * (-side);
+        var nz = (ux * vy - uy * vx) * (-side);
+        var len = Math.sqrt(nx * nx + ny * ny + nz * nz) || 1;
+        nx /= len; ny /= len; nz /= len;
+
+        var nr = rot3D(nx, ny, nz, roll, yaw, pitch);
+        var isDorsal = nr.z >= -0.04;
+        var vnx = isDorsal ? nr.x : -nr.x;
+        var vny = isDorsal ? nr.y : -nr.y;
+        var vnz = isDorsal ? nr.z : -nr.z;
+        var dot = vnx * LX + vny * LY + vnz * LZ;
+        var shade = isDorsal
+            ? clamp(0.50 + 0.60 * dot, 0.38, 1.16)
+            : clamp(0.60 + 0.38 * dot + 0.16, 0.48, 1.06);
+        return { isDorsal: isDorsal, shade: shade, nz: nr.z };
+    }
+
+    // Draw one smooth, organically tapered curved flight feather
+    function drawFeather(x0, y0, x1, y1, widthBase, widthTip, curveOffset, fillStyle, edgeStyle, shaftColor, whiteBand) {
+        var dx = x1 - x0, dy = y1 - y0;
+        var len = Math.sqrt(dx * dx + dy * dy);
+        if (len < 1.8) return;
+        var ux = dx / len, uy = dy / len;
+        var px = -uy, py = ux;
+
+        var mx = (x0 + x1) * 0.5 + px * curveOffset;
+        var my = (y0 + y1) * 0.5 + py * curveOffset;
+
+        var bLx = x0 + px * widthBase * 0.50, bLy = y0 + py * widthBase * 0.50;
+        var bRx = x0 - px * widthBase * 0.50, bRy = y0 - py * widthBase * 0.50;
+        var mLx = mx + px * (widthBase * 0.46), mLy = my + py * (widthBase * 0.46);
+        var mRx = mx - px * (widthBase * 0.46), mRy = my - py * (widthBase * 0.46);
+        var tLx = x1 - ux * (widthTip * 1.15) + px * widthTip * 0.42;
+        var tLy = y1 - uy * (widthTip * 1.15) + py * widthTip * 0.42;
+        var tRx = x1 - ux * (widthTip * 1.15) - px * widthTip * 0.42;
+        var tRy = y1 - uy * (widthTip * 1.15) - py * widthTip * 0.42;
+
+        ctx.beginPath();
+        ctx.moveTo(bLx, bLy);
+        ctx.quadraticCurveTo(mLx, mLy, tLx, tLy);
+        ctx.quadraticCurveTo(x1 + ux * 1.0, y1 + uy * 1.0, tRx, tRy);
+        ctx.quadraticCurveTo(mRx, mRy, bRx, bRy);
+        ctx.closePath();
+
+        ctx.fillStyle = fillStyle;
+        ctx.fill();
+
+        if (whiteBand) {
+            ctx.save();
+            ctx.clip();
+            var wx0 = lerp(x0, x1, whiteBand[0]), wy0 = lerp(y0, y1, whiteBand[0]);
+            var wx1 = lerp(x0, x1, whiteBand[1]), wy1 = lerp(y0, y1, whiteBand[1]);
+            var wGrad = ctx.createLinearGradient(wx0, wy0, wx1, wy1);
+            wGrad.addColorStop(0, whiteBand[2]);
+            wGrad.addColorStop(0.76, whiteBand[2]);
+            wGrad.addColorStop(1, "rgba(255,255,255,0)");
+            ctx.strokeStyle = wGrad;
+            ctx.lineWidth = Math.max(widthBase * 1.5, 5.5);
+            ctx.lineCap = "round";
+            ctx.beginPath();
+            ctx.moveTo(wx0, wy0);
+            ctx.lineTo(wx1, wy1);
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        if (edgeStyle) {
+            ctx.strokeStyle = edgeStyle;
+            ctx.lineWidth = 0.48;
+            ctx.stroke();
+        }
+
+        if (shaftColor) {
+            ctx.beginPath();
+            ctx.moveTo(x0, y0);
+            ctx.quadraticCurveTo(mx, my, x1 - ux * 1.5, y1 - uy * 1.5);
+            ctx.strokeStyle = shaftColor;
+            ctx.lineWidth = 0.42;
+            ctx.stroke();
+        }
+    }
+
+    // Render one full-span, majestic 3D articulated Shalik wing (side: +1 near, -1 far)
+    function drawWing3D(b, side, roll, yaw, pitch, depthDim) {
+        var phi = b.wingPhase;
+        var g = b.glideBlend;
+
+        // Sweeping, deep, expressive avian wingstroke + soaring dihedral arch when gliding
+        var activeA1 = Math.sin(phi) * 0.86 - Math.cos(2 * phi) * 0.08 + 0.14;
+        var activeA2 = Math.sin(phi - 0.56) * 1.06 + 0.02;
+        var a1 = lerp(activeA1, 0.44, g);
+        var a2 = lerp(activeA2, 0.06, g);
+
+        var downVel = -Math.cos(phi);
+        var sweep1 = lerp(downVel * 3.8, 2.2, g);
+        var sweep2 = lerp(downVel * 4.2, -3.5, g);
+        var tipSpread = lerp(0.86 + 0.18 * Math.max(0, downVel), 0.96, g);
+
+        var shLead = { x: 8.5, y: 3.4, z: side * 4.2 };
+        var shTrail = { x: -13.5, y: 0.2, z: side * 3.8 };
+
+        var L1 = 25.5;
+        var wrLead = {
+            x: shLead.x + 2.5 + sweep1,
+            y: shLead.y + L1 * Math.sin(a1),
+            z: shLead.z + side * L1 * Math.cos(a1)
+        };
+        var wrTrail = {
+            x: wrLead.x - 19.5,
+            y: wrLead.y - 1.5 - 2.6 * Math.sin(a1),
+            z: wrLead.z - side * 1.4
+        };
+
+        var L2 = 32.5;
+        var tipLead = {
+            x: wrLead.x - 13.5 + sweep2,
+            y: wrLead.y + L2 * Math.sin(a2),
+            z: wrLead.z + side * L2 * Math.cos(a2)
+        };
+        var outMidTrail = {
+            x: lerp(wrTrail.x, tipLead.x, 0.54) - 5.5,
+            y: lerp(wrTrail.y, tipLead.y, 0.52) - 0.8,
+            z: lerp(wrTrail.z, tipLead.z, 0.56)
+        };
+
+        var litIn = wingSurfaceLight(shLead, wrLead, shTrail, side, roll, yaw, pitch);
+        var litOut = wingSurfaceLight(wrLead, tipLead, wrTrail, side, roll, yaw, pitch);
+
+        var dim = depthDim * (side === -1 ? 0.85 : 1.0);
+        var sIn = litIn.shade * dim;
+        var sOut = litOut.shade * dim;
+
+        var pShL = proj3D(shLead.x, shLead.y, shLead.z, roll, yaw, pitch);
+        var pShT = proj3D(shTrail.x, shTrail.y, shTrail.z, roll, yaw, pitch);
+        var pWrL = proj3D(wrLead.x, wrLead.y, wrLead.z, roll, yaw, pitch);
+        var pWrT = proj3D(wrTrail.x, wrTrail.y, wrTrail.z, roll, yaw, pitch);
+        var pOutMT = proj3D(outMidTrail.x, outMidTrail.y, outMidTrail.z, roll, yaw, pitch);
+        var pTip = proj3D(tipLead.x, tipLead.y, tipLead.z, roll, yaw, pitch);
+
+        // --- 1. Continuous Sleek Elliptical Wing Airfoil Base ---
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(pShL.x, pShL.y);
+        ctx.quadraticCurveTo((pShL.x + pWrL.x) * 0.5 + 1.4, (pShL.y + pWrL.y) * 0.5 - 1.8, pWrL.x, pWrL.y);
+        ctx.quadraticCurveTo(lerp(pWrL.x, pTip.x, 0.50), lerp(pWrL.y, pTip.y, 0.46) - 1.4, lerp(pWrL.x, pTip.x, 0.86), lerp(pWrL.y, pTip.y, 0.86));
+        ctx.quadraticCurveTo(pOutMT.x + 1.2, pOutMT.y, pWrT.x, pWrT.y);
+        ctx.quadraticCurveTo((pWrT.x + pShT.x) * 0.5, (pWrT.y + pShT.y) * 0.5 + 1.5, pShT.x, pShT.y);
+        ctx.closePath();
+
+        var baseGrad = ctx.createLinearGradient(pShL.x, pShL.y, pTip.x, pTip.y);
+        if (litOut.isDorsal) {
+            baseGrad.addColorStop(0, rgb(42, 28, 26, sIn));
+            baseGrad.addColorStop(0.55, rgb(26, 20, 24, sOut));
+            baseGrad.addColorStop(1, rgb(16, 14, 18, sOut));
+        } else {
+            baseGrad.addColorStop(0, rgb(88, 76, 74, sIn));
+            baseGrad.addColorStop(0.55, rgb(64, 56, 60, sOut));
+            baseGrad.addColorStop(1, rgb(44, 38, 44, sOut));
+        }
+        ctx.fillStyle = baseGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // --- 2. Seven Broad Overlapping Secondary Flight Feathers ---
+        var secCount = 7;
+        for (var i = 0; i < secCount; i++) {
+            var t = (i + 0.42) / secCount;
+            var root3 = {
+                x: lerp(shLead.x, wrLead.x, t) - 4.0,
+                y: lerp(shLead.y, wrLead.y, t) - 0.3,
+                z: lerp(shLead.z, wrLead.z, t)
+            };
+            var tip3 = {
+                x: lerp(shTrail.x, wrTrail.x, t) - Math.sin(t * Math.PI) * 2.5,
+                y: lerp(shTrail.y, wrTrail.y, t) - 0.3,
+                z: lerp(shTrail.z, wrTrail.z, t)
+            };
+            var pr0 = proj3D(root3.x, root3.y, root3.z, roll, yaw, pitch);
+            var pr1 = proj3D(tip3.x, tip3.y, tip3.z, roll, yaw, pitch);
+
+            var secFill = litIn.isDorsal
+                ? rgb(36, 26, 28, sIn * (0.94 + i * 0.018))
+                : rgb(76, 66, 68, sIn * (0.94 + i * 0.018));
+            var secEdge = litIn.isDorsal
+                ? rgb(14, 10, 12, sIn, 0.46)
+                : rgb(42, 34, 38, sIn, 0.38);
+            var secShaft = litIn.isDorsal
+                ? rgb(106, 86, 78, sIn, 0.36)
+                : rgb(174, 162, 154, sIn, 0.34);
+
+            drawFeather(pr0.x, pr0.y, pr1.x, pr1.y, 5.6 * pr0.p, 3.8 * pr1.p, side * 0.7, secFill, secEdge, secShaft, null);
+        }
+
+        // --- 3. Seven Swept Primary Feathers with Graceful Slotted Wingtips ---
+        var priCount = 7;
+        for (var k = 0; k < priCount; k++) {
+            var u = k / (priCount - 1);
+            var baseFrac = u * 0.42;
+            var pRoot3 = {
+                x: lerp(wrLead.x, tipLead.x, baseFrac) - (1 - u) * 2.5,
+                y: lerp(wrLead.y, tipLead.y, baseFrac),
+                z: lerp(wrLead.z, tipLead.z, baseFrac)
+            };
+
+            var arcT = Math.pow(u, 0.74);
+            var tipBack = (1 - u) * 15.5 * tipSpread;
+            var curlUp = u > 0.5 ? (u - 0.5) * 4.4 * Math.max(0.25, 0.5 + downVel * 0.45) : 0;
+
+            var pTip3 = {
+                x: lerp(wrTrail.x, tipLead.x, arcT) - tipBack * 0.45,
+                y: lerp(wrTrail.y, tipLead.y, Math.pow(u, 0.78)) + curlUp,
+                z: lerp(wrTrail.z, tipLead.z, Math.pow(u, 0.84)) + side * (u * 2.8)
+            };
+
+            var q0 = proj3D(pRoot3.x, pRoot3.y, pRoot3.z, roll, yaw, pitch);
+            var q1 = proj3D(pTip3.x, pTip3.y, pTip3.z, roll, yaw, pitch);
+
+            var priFill = litOut.isDorsal
+                ? rgb(24, 19, 24, sOut * (0.94 + u * 0.08))
+                : rgb(56, 48, 54, sOut * (0.94 + u * 0.08));
+            var priEdge = rgb(8, 7, 10, sOut, 0.52);
+            var priShaft = litOut.isDorsal
+                ? rgb(112, 98, 90, sOut, 0.40)
+                : rgb(190, 180, 170, sOut, 0.36);
+
+            var wBase = lerp(5.6, 3.2, u) * q0.p;
+            var wTip = lerp(2.8, 1.15, u) * q1.p;
+            drawFeather(q0.x, q0.y, q1.x, q1.y, wBase, wTip, side * lerp(1.0, 1.7, u), priFill, priEdge, priShaft, null);
+        }
+
+        // --- 4. Signature Curved Pure-White Shalik Primary Wing Patch ---
+        var wpA = proj3D(lerp(wrLead.x, tipLead.x, 0.05) - 4.0, lerp(wrLead.y, tipLead.y, 0.05), lerp(wrLead.z, tipLead.z, 0.05), roll, yaw, pitch);
+        var wpB = proj3D(lerp(wrLead.x, tipLead.x, 0.50) - 2.2, lerp(wrLead.y, tipLead.y, 0.50), lerp(wrLead.z, tipLead.z, 0.50), roll, yaw, pitch);
+        var wpC = proj3D(lerp(wrTrail.x, tipLead.x, 0.48) - 2.6, lerp(wrTrail.y, tipLead.y, 0.48), lerp(wrTrail.z, tipLead.z, 0.48), roll, yaw, pitch);
+        var wpD = proj3D(lerp(wrTrail.x, wrLead.x, 0.32), lerp(wrTrail.y, wrLead.y, 0.32), lerp(wrTrail.z, wrLead.z, 0.32), roll, yaw, pitch);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(wpA.x, wpA.y);
+        ctx.quadraticCurveTo((wpA.x + wpB.x) * 0.5, (wpA.y + wpB.y) * 0.5 - 1.0, wpB.x, wpB.y);
+        ctx.quadraticCurveTo((wpB.x + wpC.x) * 0.5 + 1.4, (wpB.y + wpC.y) * 0.5 + 1.0, wpC.x, wpC.y);
+        ctx.quadraticCurveTo((wpC.x + wpD.x) * 0.5, (wpC.y + wpD.y) * 0.5 + 1.4, wpD.x, wpD.y);
+        ctx.closePath();
+
+        var wpGrad = ctx.createLinearGradient(wpA.x, wpA.y, wpC.x, wpC.y);
+        if (litOut.isDorsal) {
+            var wm = clamp(sOut * 1.12, 0.80, 1.0);
+            wpGrad.addColorStop(0, rgb(255, 254, 250, wm, 0.96));
+            wpGrad.addColorStop(0.72, rgb(246, 244, 238, wm, 0.92));
+            wpGrad.addColorStop(1, rgb(225, 222, 218, wm, 0.40));
+        } else {
+            var wmV = clamp(sOut * 1.06, 0.76, 1.0);
+            wpGrad.addColorStop(0, rgb(250, 246, 238, wmV, 0.94));
+            wpGrad.addColorStop(0.78, rgb(235, 228, 218, wmV, 0.84));
+            wpGrad.addColorStop(1, rgb(210, 202, 192, wmV, 0.30));
+        }
+        ctx.fillStyle = wpGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // --- 5. Layered Sculpted Wing Coverts (Rich Sunlit Chestnut Dorsal / Warm Buff Ventral) ---
+        var midCovIn = proj3D(
+            lerp(shLead.x, shTrail.x, 0.55),
+            lerp(shLead.y, shTrail.y, 0.55),
+            lerp(shLead.z, shTrail.z, 0.55),
+            roll, yaw, pitch
+        );
+        var midCovWr = proj3D(
+            lerp(wrLead.x, wrTrail.x, 0.46),
+            lerp(wrLead.y, wrTrail.y, 0.46),
+            lerp(wrLead.z, wrTrail.z, 0.46),
+            roll, yaw, pitch
+        );
+        var midCovOut = proj3D(
+            lerp(wrLead.x, tipLead.x, 0.38),
+            lerp(wrLead.y, tipLead.y, 0.38),
+            lerp(wrLead.z, tipLead.z, 0.38),
+            roll, yaw, pitch
+        );
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(pShL.x, pShL.y);
+        ctx.quadraticCurveTo((pShL.x + pWrL.x) * 0.5 + 1.2, (pShL.y + pWrL.y) * 0.5 - 1.8, pWrL.x, pWrL.y);
+        ctx.quadraticCurveTo((pWrL.x + midCovOut.x) * 0.5, (pWrL.y + midCovOut.y) * 0.5 - 0.8, midCovOut.x, midCovOut.y);
+        ctx.quadraticCurveTo((midCovOut.x + midCovWr.x) * 0.5, (midCovOut.y + midCovWr.y) * 0.5 + 1.4, midCovWr.x, midCovWr.y);
+        ctx.quadraticCurveTo((midCovWr.x + midCovIn.x) * 0.5, (midCovWr.y + midCovIn.y) * 0.5 + 1.2, midCovIn.x, midCovIn.y);
+        ctx.closePath();
+
+        var covGrad = ctx.createLinearGradient(pShL.x, pShL.y, midCovWr.x, midCovWr.y);
+        if (litIn.isDorsal) {
+            covGrad.addColorStop(0.0, rgb(162, 96, 58, sIn));
+            covGrad.addColorStop(0.45, rgb(120, 68, 40, sIn));
+            covGrad.addColorStop(1.0, rgb(68, 36, 22, sIn));
+        } else {
+            covGrad.addColorStop(0.0, rgb(244, 236, 224, sIn));
+            covGrad.addColorStop(0.6, rgb(216, 202, 186, sIn));
+            covGrad.addColorStop(1.0, rgb(172, 156, 142, sIn));
+        }
+        ctx.fillStyle = covGrad;
+        ctx.fill();
+
+        ctx.clip();
+        ctx.strokeStyle = litIn.isDorsal ? rgb(46, 22, 14, sIn, 0.34) : rgb(146, 130, 114, sIn, 0.30);
+        ctx.lineWidth = 0.72;
+        for (var r = 0; r < 2; r++) {
+            var rf = 0.48 + r * 0.25;
+            ctx.beginPath();
+            for (var s = 0; s <= 6; s++) {
+                var st = s / 6;
+                var ax = lerp(lerp(pShL.x, midCovIn.x, rf), lerp(pWrL.x, midCovWr.x, rf), st);
+                var ay = lerp(lerp(pShL.y, midCovIn.y, rf), lerp(pWrL.y, midCovWr.y, rf), st);
+                if (s === 0) ctx.moveTo(ax, ay);
+                else ctx.quadraticCurveTo(ax - 1.6, ay + 1.5, ax, ay);
+            }
+            ctx.stroke();
+        }
+        ctx.restore();
+
+        // Crisp 3D sunlit rim highlight along curved leading aerodynamic spar
+        if (litIn.isDorsal && sIn > 0.50) {
+            ctx.beginPath();
+            ctx.moveTo(pShL.x, pShL.y);
+            ctx.quadraticCurveTo((pShL.x + pWrL.x) * 0.5 + 1.2, (pShL.y + pWrL.y) * 0.5 - 1.6, pWrL.x, pWrL.y);
+            ctx.lineTo(lerp(pWrL.x, pTip.x, 0.58), lerp(pWrL.y, pTip.y, 0.58));
+            ctx.strokeStyle = rgb(255, 242, 224, 1, clamp((sIn - 0.42) * 0.58, 0.10, 0.48));
+            ctx.lineWidth = 1.2;
+            ctx.lineCap = "round";
+            ctx.stroke();
+        }
+    }
+
+    // Render one complete 3D Shalik Bird at (b.x, b.y)
+    function drawShalik3D(b) {
+        var sc = b.scale;
+        // Smooth 3D turning & banking perspective: leans naturally into curved turns!
+        var facingSign = b.facing >= 0 ? 1 : -1;
+        var turnShrink = clamp(Math.abs(b.facing), 0.34, 1.0);
+        var turnLean = (1 - turnShrink) * 0.55; // banks deeper into the turn as it sweeps around!
+        var roll = b.baseRoll + b.bankAngle + turnLean + Math.sin(b.bankPhase) * 0.10;
+        var yaw = -0.32 - turnLean * 0.45 + Math.sin(b.bankPhase * 0.7) * 0.05;
+        var pitch = b.pitch;
+        var depthDim = 1.0;
+
+        ctx.save();
+        ctx.translate(b.x, b.y);
+        ctx.globalAlpha = b.opacity;
+
+        // --- 0. Delicate Ambient 3D Depth Shadow ---
+        ctx.save();
+        var shOffX = 5 * sc;
+        var shOffY = 38 * sc;
+        var shW = 34 * sc * (0.7 + 0.3 * turnShrink);
+        var shH = 5.5 * sc;
+        var shGrad = ctx.createRadialGradient(shOffX, shOffY, 1, shOffX, shOffY, shW);
+        shGrad.addColorStop(0, "rgba(18, 22, 30, " + (0.040 * b.opacity).toFixed(3) + ")");
+        shGrad.addColorStop(0.55, "rgba(18, 22, 30, " + (0.014 * b.opacity).toFixed(3) + ")");
+        shGrad.addColorStop(1, "rgba(18, 22, 30, 0)");
+        ctx.fillStyle = shGrad;
+        ctx.beginPath();
+        ctx.ellipse(shOffX, shOffY, shW, shH, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.scale(facingSign * turnShrink * sc, sc);
+
+        // --- 1. Far Wing (Rising Cleanly Behind Torso in 3D Depth) ---
+        drawWing3D(b, -1, roll, yaw, pitch, depthDim);
+
+        // --- 2. Gracefully Fanned 3D Tail (7 Overlapping Rounded Rectrices + Signature White Tips) ---
+        var tailSpread = 0.30 + b.glideBlend * 0.14 + turnLean * 0.12;
+        var tailBase3 = { x: -18.5, y: -0.6, z: 0 };
+        var tailLen = 26.0;
+        for (var tf = -3; tf <= 3; tf++) {
+            var ang = tf * (tailSpread / 3);
+            var tLen = tailLen * (1 - Math.abs(tf) * 0.028);
+            var tTip3 = {
+                x: tailBase3.x - tLen * Math.cos(ang),
+                y: tailBase3.y - 2.4 + Math.abs(tf) * 0.45 - b.pitch * 4.5,
+                z: tLen * Math.sin(ang)
+            };
+            var tb = proj3D(tailBase3.x, tailBase3.y, tailBase3.z + tf * 0.8, roll, yaw, pitch);
+            var tt = proj3D(tTip3.x, tTip3.y, tTip3.z, roll, yaw, pitch);
+
+            var tFill = rgb(24, 19, 24, depthDim * (0.86 + (tf + 3) * 0.036));
+            var tEdge = rgb(10, 8, 12, depthDim, 0.52);
+            var tShaft = rgb(94, 80, 76, depthDim, 0.40);
+            var whiteTip = [0.76, 1.0, rgb(252, 250, 246, depthDim)];
+            drawFeather(tb.x, tb.y, tt.x, tt.y, 4.9 * tb.p, 3.8 * tt.p, tf * 0.35, tFill, tEdge, tShaft, whiteTip);
+        }
+
+        // Fluffy pure-white undertail coverts
+        var ut0 = proj3D(-13.5, -5.0, 1.1, roll, yaw, pitch);
+        var ut1 = proj3D(-26.0, -4.0, 0.5, roll, yaw, pitch);
+        var ut2 = proj3D(-20.5, -1.4, 0.9, roll, yaw, pitch);
+        ctx.beginPath();
+        ctx.moveTo(ut0.x, ut0.y);
+        ctx.quadraticCurveTo(ut1.x, ut1.y + 1.6, ut1.x, ut1.y);
+        ctx.lineTo(ut2.x, ut2.y);
+        ctx.closePath();
+        ctx.fillStyle = rgb(248, 245, 240, depthDim);
+        ctx.fill();
+
+        // --- 3. Tucked Golden-Yellow Feet/Claws Underneath Rear Belly ---
+        var fA = proj3D(-11.5, -6.8, 1.5, roll, yaw, pitch);
+        var fB = proj3D(-18.2, -6.2, 1.3, roll, yaw, pitch);
+        ctx.strokeStyle = rgb(232, 156, 24, depthDim);
+        ctx.lineWidth = 1.45;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(fA.x, fA.y);
+        ctx.lineTo(fB.x, fB.y);
+        ctx.lineTo(fB.x - 2.4, fB.y + 1.2);
+        ctx.moveTo(fB.x, fB.y);
+        ctx.lineTo(fB.x - 2.5, fB.y - 0.5);
+        ctx.stroke();
+
+        // --- 4. Sleek Aerodynamic 3D Shalik Torso ---
+        var pNeckTop = proj3D(17.5, 5.4, 0.4, roll, yaw, pitch);
+        var pBackTop = proj3D(2.8, 7.6, 0.3, roll, yaw, pitch);
+        var pRump = proj3D(-16.5, 3.0, 0.2, roll, yaw, pitch);
+        var pTailTop = proj3D(-22.0, 0.8, 0, roll, yaw, pitch);
+        var pTailBot = proj3D(-20.5, -4.2, 0.4, roll, yaw, pitch);
+        var pBelly = proj3D(-2.0, -7.8, 1.2, roll, yaw, pitch);
+        var pChest = proj3D(14.5, -5.2, 1.3, roll, yaw, pitch);
+        var pThroat = proj3D(20.5, -0.4, 0.9, roll, yaw, pitch);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(pNeckTop.x, pNeckTop.y);
+        ctx.bezierCurveTo(pBackTop.x + 5, pBackTop.y - 1.0, pBackTop.x - 6, pBackTop.y - 0.6, pRump.x, pRump.y);
+        ctx.lineTo(pTailTop.x, pTailTop.y);
+        ctx.lineTo(pTailBot.x, pTailBot.y);
+        ctx.bezierCurveTo(pBelly.x - 8, pBelly.y + 1.0, pBelly.x + 6, pBelly.y + 1.2, pChest.x, pChest.y);
+        ctx.quadraticCurveTo(pThroat.x - 1, pThroat.y + 2.0, pThroat.x, pThroat.y);
+        ctx.closePath();
+
+        var bodyGrad = ctx.createLinearGradient(pBackTop.x, pBackTop.y, pBelly.x, pBelly.y);
+        bodyGrad.addColorStop(0.0, rgb(166, 102, 64, depthDim));
+        bodyGrad.addColorStop(0.32, rgb(122, 72, 44, depthDim));
+        bodyGrad.addColorStop(0.72, rgb(78, 44, 28, depthDim));
+        bodyGrad.addColorStop(1.0, rgb(48, 28, 18, depthDim));
+        ctx.fillStyle = bodyGrad;
+        ctx.fill();
+
+        ctx.clip();
+
+        var bellyGrad = ctx.createRadialGradient(pBelly.x - 3, pBelly.y - 0.5, 1, pBelly.x - 3, pBelly.y - 0.5, 12.5);
+        bellyGrad.addColorStop(0, rgb(252, 248, 242, depthDim, 0.96));
+        bellyGrad.addColorStop(0.65, rgb(230, 220, 208, depthDim, 0.72));
+        bellyGrad.addColorStop(1, "rgba(230, 220, 208, 0)");
+        ctx.fillStyle = bellyGrad;
+        ctx.beginPath();
+        ctx.ellipse(pBelly.x - 3.2, pBelly.y - 1.0, 13.0, 4.6, -0.14, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = rgb(52, 28, 18, depthDim, 0.24);
+        ctx.lineWidth = 0.58;
+        for (var br = 0; br < 4; br++) {
+            var bx = lerp(pChest.x - 2, pBelly.x - 6, br / 3);
+            var by = lerp(pChest.y - 1.5, pBelly.y - 2.5, br / 3);
+            ctx.beginPath();
+            ctx.arc(bx, by, 4.2, 0.4, 2.3);
+            ctx.stroke();
+        }
+
+        var wingElev = Math.sin(b.wingPhase) * (1 - b.glideBlend) + 0.44 * b.glideBlend;
+        var shadowAlpha = clamp(0.28 - wingElev * 0.16, 0.06, 0.36);
+        var shCenter = proj3D(1.5, -1.2 + wingElev * 2.8, 1.8, roll, yaw, pitch);
+        var torsoSh = ctx.createRadialGradient(shCenter.x, shCenter.y, 1, shCenter.x, shCenter.y, 11.5);
+        torsoSh.addColorStop(0, "rgba(12, 8, 10, " + shadowAlpha.toFixed(3) + ")");
+        torsoSh.addColorStop(1, "rgba(12, 8, 10, 0)");
+        ctx.fillStyle = torsoSh;
+        ctx.fillRect(pTailBot.x - 10, pBackTop.y - 10, 62, 40);
+
+        ctx.beginPath();
+        ctx.moveTo(pNeckTop.x, pNeckTop.y + 0.4);
+        ctx.quadraticCurveTo(pBackTop.x, pBackTop.y + 0.2, pRump.x, pRump.y + 0.4);
+        ctx.strokeStyle = "rgba(255, 232, 202, 0.42)";
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.restore();
+
+        // --- 5. Sleek 3D Glossy Obsidian Head & Hood, Golden Eye Patch, Glossy Eye & Beak ---
+        var pHeadC = proj3D(23.2, 4.8, 0.9, roll, yaw, pitch);
+        var pCrown = proj3D(23.4, 9.6, 0.7, roll, yaw, pitch);
+        var pBrow = proj3D(28.8, 7.8, 0.9, roll, yaw, pitch);
+        var pBeakTop = proj3D(30.4, 5.6, 0.9, roll, yaw, pitch);
+        var pBeakMid = proj3D(30.0, 3.8, 0.9, roll, yaw, pitch);
+        var pBeakBot = proj3D(29.6, 2.4, 0.9, roll, yaw, pitch);
+        var pBeakTip = proj3D(38.6, 3.4, 0.9, roll, yaw, pitch);
+        var pChin = proj3D(24.8, 0.2, 1.0, roll, yaw, pitch);
+        var pHoodBot = proj3D(14.0, -4.0, 1.3, roll, yaw, pitch);
+        var pHoodBack = proj3D(12.6, 6.8, 0.5, roll, yaw, pitch);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(pHoodBack.x, pHoodBack.y);
+        ctx.bezierCurveTo(pCrown.x - 4.0, pCrown.y - 1.0, pCrown.x + 3.4, pCrown.y - 0.8, pBrow.x, pBrow.y);
+        ctx.quadraticCurveTo(pBeakTop.x + 0.4, pBeakTop.y - 0.5, pBeakTop.x, pBeakTop.y);
+        ctx.lineTo(pBeakBot.x, pBeakBot.y);
+        ctx.quadraticCurveTo(pChin.x + 2, pChin.y + 0.4, pChin.x, pChin.y);
+        ctx.quadraticCurveTo(pHoodBot.x + 4, pHoodBot.y + 0.8, pHoodBot.x, pHoodBot.y);
+        ctx.quadraticCurveTo(pHoodBack.x + 3.2, (pHoodBack.y + pHoodBot.y) * 0.5, pHoodBack.x, pHoodBack.y);
+        ctx.closePath();
+
+        var headGrad = ctx.createRadialGradient(pCrown.x + 1, pCrown.y + 1.4, 0.8, pHeadC.x, pHeadC.y, 13.0);
+        headGrad.addColorStop(0.0, rgb(86, 94, 112, depthDim));
+        headGrad.addColorStop(0.28, rgb(32, 34, 40, depthDim));
+        headGrad.addColorStop(0.72, rgb(14, 14, 18, depthDim));
+        headGrad.addColorStop(1.0, rgb(6, 6, 9, depthDim));
+        ctx.fillStyle = headGrad;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(pCrown.x - 3.2, pCrown.y + 0.7);
+        ctx.quadraticCurveTo(pCrown.x + 1.4, pCrown.y + 0.1, pBrow.x - 1.2, pBrow.y + 0.5);
+        ctx.strokeStyle = "rgba(220, 232, 255, 0.36)";
+        ctx.lineWidth = 0.9;
+        ctx.lineCap = "round";
+        ctx.stroke();
+        ctx.restore();
+
+        // Sculpted Two-Part Golden-Yellow Beak
+        var pCulmenMid = proj3D(34.8, 5.2, 0.9, roll, yaw, pitch);
+        ctx.beginPath();
+        ctx.moveTo(pBeakTop.x - 0.5, pBeakTop.y);
+        ctx.quadraticCurveTo(pCulmenMid.x, pCulmenMid.y, pBeakTip.x, pBeakTip.y);
+        ctx.lineTo(pBeakMid.x - 0.5, pBeakMid.y);
+        ctx.closePath();
+        var beakTopGrad = ctx.createLinearGradient(pBeakTop.x, pBeakTop.y, pBeakMid.x, pBeakTip.y);
+        beakTopGrad.addColorStop(0, rgb(254, 242, 132, depthDim));
+        beakTopGrad.addColorStop(0.45, rgb(248, 190, 28, depthDim));
+        beakTopGrad.addColorStop(1, rgb(218, 130, 12, depthDim));
+        ctx.fillStyle = beakTopGrad;
+        ctx.fill();
+
+        var pLowMid = proj3D(34.2, 2.7, 0.9, roll, yaw, pitch);
+        ctx.beginPath();
+        ctx.moveTo(pBeakMid.x - 0.5, pBeakMid.y);
+        ctx.lineTo(pBeakTip.x - 0.4, pBeakTip.y + 0.1);
+        ctx.quadraticCurveTo(pLowMid.x, pLowMid.y, pBeakBot.x - 0.5, pBeakBot.y);
+        ctx.closePath();
+        ctx.fillStyle = rgb(198, 114, 10, depthDim);
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(pBeakMid.x, pBeakMid.y);
+        ctx.lineTo(pBeakTip.x - 0.5, pBeakTip.y);
+        ctx.strokeStyle = "rgba(92, 42, 4, 0.72)";
+        ctx.lineWidth = 0.52;
+        ctx.stroke();
+
+        var pNare = proj3D(31.8, 4.7, 1.0, roll, yaw, pitch);
+        ctx.fillStyle = "rgba(68, 32, 4, 0.75)";
+        ctx.beginPath();
+        ctx.ellipse(pNare.x, pNare.y, 0.78, 0.38, -0.15, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Signature Shalik Bare Golden-Yellow Eye Patch
+        var pEye = proj3D(26.0, 5.8, 1.3, roll, yaw, pitch);
+        var pPatchBack = proj3D(20.8, 4.9, 1.1, roll, yaw, pitch);
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(pEye.x + 2.0, pEye.y - 0.5);
+        ctx.quadraticCurveTo(pEye.x + 0.5, pEye.y - 2.2, pPatchBack.x, pPatchBack.y + 0.2);
+        ctx.quadraticCurveTo(pEye.x - 0.4, pEye.y + 2.3, pEye.x + 2.0, pEye.y + 1.0);
+        ctx.closePath();
+        var patchGrad = ctx.createLinearGradient(pEye.x, pEye.y - 2, pEye.x, pEye.y + 2.3);
+        patchGrad.addColorStop(0, rgb(254, 234, 92, depthDim));
+        patchGrad.addColorStop(0.65, rgb(245, 174, 18, depthDim));
+        patchGrad.addColorStop(1, rgb(206, 116, 10, depthDim));
+        ctx.fillStyle = patchGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // Lifelike 3D Glossy Eye with White Specular Catchlight
+        ctx.beginPath();
+        ctx.arc(pEye.x, pEye.y, 1.75 * pEye.p, 0, Math.PI * 2);
+        ctx.fillStyle = "#18100c";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(pEye.x, pEye.y, 1.12 * pEye.p, 0, Math.PI * 2);
+        ctx.fillStyle = "#040406";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(pEye.x + 0.48 * pEye.p, pEye.y - 0.50 * pEye.p, 0.48 * pEye.p, 0, Math.PI * 2);
+        ctx.fillStyle = "#ffffff";
+        ctx.fill();
+
+        // --- 6. Near Wing (Foreground Layer, Full 3D Detail & Dynamic Lighting) ---
+        drawWing3D(b, 1, roll, yaw, pitch, depthDim);
+
+        ctx.restore();
+    }
+
+    // --- Authentic Organic Wandering Flock Choreography (Slightly Smaller, Zero Mouse Attraction) ---
+    var birds = [];
+
+    function getTargetBirdCount() {
+        var vw = window.innerWidth || document.documentElement.clientWidth || 1200;
+        if (vw < 600) return 2;
+        if (vw < 960) return 3;
+        return 5;
+    }
+
+    // Pick a natural random roaming destination in the open hero sky (upper sky + wide left/right flanks)
+    function pickRandomWaypoint(b) {
+        var zone = Math.random();
+        var tx, ty;
+        var minY = Math.max(48, H * 0.09);
+
+        if (zone < 0.55) {
+            // Wide upper open sky above logo
+            tx = W * (0.08 + Math.random() * 0.84);
+            ty = minY + Math.random() * Math.max(60, H * 0.30);
+        } else if (zone < 0.78) {
+            // Open left sky flank beside the hero logo
+            tx = W * (0.06 + Math.random() * 0.28);
+            ty = minY + Math.random() * Math.max(90, H * 0.50);
+        } else {
+            // Open right sky flank beside the hero logo
+            tx = W * (0.66 + Math.random() * 0.28);
+            ty = minY + Math.random() * Math.max(90, H * 0.50);
+        }
+
+        // Encourage cross-sky sweeping paths rather than tiny loops in place
+        if (b && Math.abs(tx - b.x) < W * 0.20) {
+            tx = b.x < W * 0.5 ? W * (0.62 + Math.random() * 0.30) : W * (0.08 + Math.random() * 0.30);
+        }
+
+        return {
+            x: clamp(tx, 60, W - 60),
+            y: clamp(ty, minY, Math.min(H * 0.62, H - 220))
+        };
+    }
+
+    function createBird(index, total) {
+        // Uniform sleek small size across all birds (matching the smallest 0.54 scale)
+        var sc = 0.54;
+        var dir = (index % 2 === 0) ? 1 : -1;
+
+        var cruiseSpeed = 2.15 + Math.random() * 0.45;
+        var colW = (W * 0.84) / Math.max(1, total);
+        var startX = (W * 0.08) + index * colW + Math.random() * (colW * 0.35);
+
+        var skyBands = [0.11, 0.19, 0.27, 0.34, 0.42];
+        var startY = H * skyBands[index % skyBands.length] + (Math.random() * 20 - 10);
+
+        var bird = {
+            x: startX,
+            y: startY,
+            vx: dir * cruiseSpeed,
+            vy: (Math.random() - 0.5) * 0.55,
+            cruiseSpeed: cruiseSpeed,
+            scale: sc,
+            opacity: 0.96,
+            baseRoll: 0.52 + (Math.random() * 0.08 - 0.04),
+            bankAngle: 0,
+            facing: dir,
+            wingPhase: Math.random() * Math.PI * 2,
+            wingSpeed: 0.195 + Math.random() * 0.025,
+            wavePhase: Math.random() * Math.PI * 2,
+            waveFreq: 0.018 + Math.random() * 0.010,
+            bankPhase: Math.random() * Math.PI * 2,
+            pitch: 0,
+            glideTimer: Math.floor(Math.random() * 140),
+            glideDuration: 95 + Math.random() * 90,
+            isGliding: (index % 3 === 1),
+            glideBlend: (index % 3 === 1) ? 1 : 0,
+            targetX: 0,
+            targetY: 0,
+            retargetTimer: 120 + Math.random() * 170,
+            wanderPhase: Math.random() * Math.PI * 2
+        };
+
+        var wp = pickRandomWaypoint(bird);
+        bird.targetX = wp.x;
+        bird.targetY = wp.y;
+        return bird;
+    }
+
+    function setupFlock() {
+        resizeCanvas();
+        birds = [];
+        var count = getTargetBirdCount();
+        for (var i = 0; i < count; i++) {
+            birds.push(createBird(i, count));
+        }
+        birds.sort(function(a, b) { return a.scale - b.scale; });
+    }
+
+    var resizeTimer = null;
+    window.addEventListener("resize", function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() {
+            var oldCount = birds.length;
+            resizeCanvas();
+            var targetCount = getTargetBirdCount();
+            if (targetCount !== oldCount) {
+                setupFlock();
+            }
+        }, 180);
+    });
+
+    var lastTime = 0;
+    function animateFlock(now) {
+        if (!lastTime) lastTime = now;
+        var dt = Math.min((now - lastTime) / 16.6667, 2.2);
+        lastTime = now;
+
+        ctx.clearRect(0, 0, W, H);
+
+        var minSkyY = Math.max(46, H * 0.08);
+        var maxSkyY = Math.min(H * 0.60, H - 220);
+        if (maxSkyY < minSkyY + 60) maxSkyY = minSkyY + 90;
+
+        for (var i = 0; i < birds.length; i++) {
+            var b = birds[i];
+
+            // --- 1. Organic Roaming Waypoint Steering ---
+            b.retargetTimer -= dt;
+            var dxT = b.targetX - b.x;
+            var dyT = b.targetY - b.y;
+            var distT = Math.sqrt(dxT * dxT + dyT * dyT) || 1;
+
+            if (distT < 90 || b.retargetTimer <= 0) {
+                var nextWp = pickRandomWaypoint(b);
+                b.targetX = nextWp.x;
+                b.targetY = nextWp.y;
+                b.retargetTimer = 150 + Math.random() * 190;
+                dxT = b.targetX - b.x;
+                dyT = b.targetY - b.y;
+                distT = Math.sqrt(dxT * dxT + dyT * dyT) || 1;
+            }
+
+            // Gentle wandering curve perturbation (makes flight arcs organic, never robotic straight lines)
+            b.wanderPhase += 0.018 * dt;
+            var desiredVx = (dxT / distT) * b.cruiseSpeed;
+            var desiredVy = (dyT / distT) * (b.cruiseSpeed * 0.65) + Math.sin(b.wanderPhase) * 0.25;
+
+            // Soft flock separation so birds gracefully weave past each other without clumping
+            for (var j = 0; j < birds.length; j++) {
+                if (i === j) continue;
+                var o = birds[j];
+                var sdx = b.x - o.x;
+                var sdy = b.y - o.y;
+                var sDist = Math.sqrt(sdx * sdx + sdy * sdy);
+                if (sDist > 1 && sDist < 95) {
+                    var push = (95 - sDist) / 95;
+                    desiredVx += (sdx / sDist) * push * 1.15;
+                    desiredVy += (sdy / sDist) * push * 0.85;
+                }
+            }
+
+            // Softly steer around the central hero title/buttons area so text always stays clean
+            var avoidLeft = W * 0.25, avoidRight = W * 0.75, avoidTop = H * 0.44;
+            if (b.x > avoidLeft && b.x < avoidRight && b.y > avoidTop) {
+                desiredVy -= 1.25;
+            }
+
+            // Soft sky boundary margins (smooth wide arcs back inside hero sky)
+            if (b.x < 55) desiredVx += 1.45;
+            if (b.x > W - 55) desiredVx -= 1.45;
+            if (b.y < minSkyY) desiredVy += 0.95;
+            if (b.y > maxSkyY) desiredVy -= 1.05;
+
+            // Apply smooth aerodynamic turning inertia
+            var steerRate = Math.min(1, 0.032 * dt);
+            var prevVx = b.vx;
+            b.vx += (desiredVx - b.vx) * steerRate;
+            b.vy += (desiredVy - b.vy) * (steerRate * 1.15);
+
+            // Maintain natural avian cruise speed envelope
+            var curSpd = Math.sqrt(b.vx * b.vx + b.vy * b.vy) || 0.001;
+            var minSpd = b.cruiseSpeed * 0.72;
+            var maxSpd = b.cruiseSpeed * 1.28;
+            if (curSpd < minSpd) {
+                b.vx = (b.vx / curSpd) * minSpd;
+                b.vy = (b.vy / curSpd) * minSpd;
+            } else if (curSpd > maxSpd) {
+                b.vx = (b.vx / curSpd) * maxSpd;
+                b.vy = (b.vy / curSpd) * maxSpd;
+            }
+
+            // --- 2. Natural Flap-and-Soar Cadence (Climbs flap brisker, Swoops glide lazily!) ---
+            b.glideTimer += dt;
+            if (b.glideTimer > b.glideDuration) {
+                b.glideTimer = 0;
+                b.isGliding = !b.isGliding;
+                b.glideDuration = b.isGliding ? (85 + Math.random() * 85) : (105 + Math.random() * 90);
+            }
+            // Climbing birds naturally flap rather than stall-gliding
+            var climbing = b.vy < -0.35;
+            var targetGlide = (b.isGliding && !climbing) ? 1 : 0;
+            b.glideBlend += (targetGlide - b.glideBlend) * Math.min(1, 0.055 * dt);
+
+            var climbBoost = climbing ? 1.18 : 1.0;
+            b.wingPhase += b.wingSpeed * climbBoost * (1 - b.glideBlend * 0.84) * dt;
+            b.wavePhase += b.waveFreq * dt;
+            b.bankPhase += 0.016 * dt;
+
+            // --- 3. Smooth Position + Aerodynamic Lift Bob ---
+            var liftBob = -Math.sin(b.wingPhase) * 1.9 * (1 - b.glideBlend) * b.scale;
+            b.x += b.vx * dt;
+            b.y += b.vy * dt + liftBob * 0.12;
+
+            // --- 4. Smooth 3D Facing Turn, Banking Roll & Pitch ---
+            var targetFace = b.vx >= 0 ? 1 : -1;
+            b.facing += (targetFace - b.facing) * Math.min(1, 0.12 * dt);
+
+            // Bank naturally into turns proportional to lateral acceleration
+            var accelX = (b.vx - prevVx) / Math.max(0.4, dt);
+            var targetBank = clamp(accelX * 5.2 + b.vy * 0.14, -0.24, 0.28);
+            b.bankAngle += (targetBank - b.bankAngle) * Math.min(1, 0.08 * dt);
+
+            var targetPitch = clamp(-b.vy * 0.22, -0.24, 0.24);
+            b.pitch += (targetPitch - b.pitch) * Math.min(1, 0.10 * dt);
+
+            drawShalik3D(b);
+        }
+
+        requestAnimationFrame(animateFlock);
+    }
+
+    if (stage.clientHeight > 0) {
+        setupFlock();
+    } else {
+        setTimeout(setupFlock, 80);
+    }
+    requestAnimationFrame(animateFlock);
+})();
+
+// --- Live Animations for Reference Benchmark Card ---
+(function initRefBenchmarkLive() {
+    var wrap = document.getElementById("benchmark-section");
+    if (!wrap) return;
+
+    var hasAnimated = false;
+
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting && !hasAnimated) {
+                hasAnimated = true;
+
+                // Animate meter fills smoothly
+                var fills = wrap.querySelectorAll(".ref-bench-fill");
+                fills.forEach(function(fill, idx) {
+                    var target = fill.getAttribute("data-target") || "100%";
+                    setTimeout(function() {
+                        fill.style.width = target;
+                    }, idx * 100);
+                });
+            }
+        });
+    }, { threshold: 0.25 });
+
+    observer.observe(wrap);
+})();
+
+    // --- Pricing Audience Switcher (Student vs Commercial) ---
+    function setPricingTab(tab) {
+        var studentBtns = document.querySelectorAll('.pricing-switch-btn[data-tab="student"]');
+        var commBtns = document.querySelectorAll('.pricing-switch-btn[data-tab="commercial"]');
+        var studentView = document.getElementById('pricing-view-student');
+        var commView = document.getElementById('pricing-view-commercial');
+        
+        if (tab === 'commercial') {
+            studentBtns.forEach(function(b) { b.classList.remove('active'); });
+            commBtns.forEach(function(b) { b.classList.add('active'); });
+            if (studentView) studentView.style.display = 'none';
+            if (commView) commView.style.display = 'block';
+        } else {
+            commBtns.forEach(function(b) { b.classList.remove('active'); });
+            studentBtns.forEach(function(b) { b.classList.add('active'); });
+            if (commView) commView.style.display = 'none';
+            if (studentView) studentView.style.display = 'block';
+        }
+    }
+    if (window.location.hash === '#pricing-commercial' || window.location.search.indexOf('commercial') !== -1) {
+        setPricingTab('commercial');
+    }
+</script>
+</body>
+
+</html>
