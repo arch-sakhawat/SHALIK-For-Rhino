@@ -2,19 +2,19 @@
   "latest_version": "1.1.1",
   "update_type": "installer",
   "min_rhino_version": "8.0",
-  "release_date": "2026-11-29",
-  "file_size_mb": 9.11,
+  "release_date": "2026-11-30",
+  "file_size_mb": 9.12,
   "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
   "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
   "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "installer_sha256": "2AE2CCA598EB2CB473883B8CCE43D4FF17EB470E5CFFEB1291D2B0E2AEDEF3F5",
-  "installer_sig": "tMm31ex7V0OkxaQd4RICkn49syoW3mNS3qn1M9MZuSmsfSAc9B2VPqRltYNZi3QofXmwfStpQYcVp/v6VNZV16BdkbkZVMtvHN24rLTMazYnY3mS5D9AnaxECrWY95NSoUWAsInR4u6CSm8n1xKaQ13aiaJMsDKCBKZlf1+nM0vAyovWeQltiBAU23aOD++9dyFST49hzUE+rg1lZ2uBYJ1M3aA9OmGK70vmIKFA1Dll7ElTBhy9HWBq06ewtNtdXGASZCH0iV5p158pDjF7QcNodw05jVY82zMRazojSUGkOZiER8cUnLk0RjypVf4q14KnwKnHRZA4LvAexiJaBg==",
+  "installer_sha256": "F736243E56CF9C7C41FD4A5454FC9501F6D8C94C17322BB04688C2BF2036A102",
+  "installer_sig": "AYzvxQNuB5b1/zL1qR7T49ICsyREsC+OfGSjqKFwm+SskVpd0GEhwSmPWsd5kXa7S1wPnzRUa/NsE85GaipuIcvTZ2WXPU8Pu4bfbGJYcesxVaONHkdexDMPhGCh4OBOW8fcUHyPNtxkhtod9flZgU8FX4bFvEkCw20ZmLzgv757MMeswjgx5jhsTY6j10LAZJrywpgFqSpeSdg/xlaJ9XqqAQ/m/2uA5H2f7Lw+bvHbMaKThmCnVd9TY3dmZwHVlp2jyS5aWqG98a350iZ/b5YjIKHA+OpgBG7aWL4kZp8DrtSwCJxGX9L+K40HBhx0epUPzfCX63JvknTvqOvMrQ==",
   "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
   "changelog": [
+    "Fixed Dynamic Road T-junction curb/sidewalk partition artifacts, world bounding-box neighbor sync, and junction streetlight clearance",
+    "Upgraded ArchRoad dividers to true curvature-following 3D ribbons (Dashed, Double, Raised Concrete Median with bullnose ends, plus closed-outline & ring roads)",
     "Native VisualARQ-style Smart Wall creation in ArchWall and ArchWallDetail with live length & height arrows",
-    "Material- and unit-scale-aware architectural Layer Section Styles across all generated layers",
     "Unified Rhino 8 & Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection",
-    "Improved Rhino 8 & 9 license activation and IronPython/CPython compatibility across all 43 tools",
-    "Dynamic hole, door, and window preservation during wall edits with automatic miter & T-butt joins"
+    "Improved Rhino 8 & 9 license activation and IronPython/CPython compatibility across all 43 tools"
   ]
 }
