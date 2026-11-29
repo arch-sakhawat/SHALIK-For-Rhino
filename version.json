@@ -7,8 +7,8 @@
   "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
   "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
   "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "installer_sha256": "9A3E1BEFA93780B6C1921EED34C36865BF55040D9DF242B291F5EA5D54CBB761",
-  "installer_sig": "K+dCCoVocYBg1RQuVSUltv/LmBo+Wyh5YngLqhGujOT3MF8cMzbo1pF/QvhxA7LepgrV2kLtcnHbDcqXLyfpdedM3JW3OQP6XvNkJ9B0boRyrfgdywdH5VFDFvwRcO9z3xr/zkD/H/xBI2sRJJ/FrTCcoycip8UOlwMXUcBM5a1dCt5x1FnbMu1Vt5896CCX3N1TK1kmUbCLiBwsLICGZWsdyqiWfyqPDssOK1Ovvuz6NzqDs1gaC0zJS1lY/RGzSu0cm4kpDpLCx+Royb8uB1sRcReC+822cjGEpoML4Gonphvps4G/E97AfK1rPvmzqo9L77ejLQrT55RT+s/Ouw==",
+  "installer_sha256": "9F0256252346E98C0E1E292288CC36F43E4D246155330ED20C2C96204230B274",
+  "installer_sig": "M8vah7NnbaU8gBJULSXKNsAnzCdVzNQwJ/0BtbyT/2IAou9ZPdRxdwOmb9KZXRsqdcn+bSiPGqKP7tY+PuwJiXXZuGoCAshRoKC5QywVjpaePuHXDmvaB5J0EQXFRchHd9Pi9+x5P5zymhBkdApq2C8pHIjWo2dUpsA0vaoO+JuV46H0iqA50gy8k39WuOoRMFd2+RPFCFokcUN96uvqJkpWG87koLetsMeqPa5HhTM3yVER/S3JNNPT0cYymY/VjKjCmrEaXGP5DlJxZzbzeAdC1gKuhWnt9SaRcQjD9EOfmvnISzhuwAw9hW3ZJe/1a9IH2VthaupCqpgz/D3r2A==",
   "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
   "changelog": [
     "Fixed Dynamic Road T-junction curb/sidewalk partition artifacts, world bounding-box neighbor sync, and junction streetlight clearance",
