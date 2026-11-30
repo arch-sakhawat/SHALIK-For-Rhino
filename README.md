@@ -14,7 +14,7 @@
 <br />
 
 [![Version](https://img.shields.io/badge/Version-1.1.1-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)
-[![Release Date](https://img.shields.io/badge/Updated-November_23%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
+[![Release Date](https://img.shields.io/badge/Updated-November_30%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Rhino Compatibility](https://img.shields.io/badge/Rhino-8_%26_9-red?style=for-the-badge)](https://www.rhino3d.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_x64-lightgrey?style=for-the-badge&logo=windows)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Live Website](https://img.shields.io/badge/Official_Website-Live-orange?style=for-the-badge)](https://arch-sakhawat.github.io/SHALIK-For-Rhino/)
@@ -33,7 +33,7 @@
 <br />
 
 ### 📥 **[Download Official Installer: Shalik-1.1.1-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)**
-**Version:** `1.1.1` • **Update Date:** `November 23, 2026` • **File Size:** `8.91 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
+**Version:** `1.1.1` • **Update Date:** `November 30, 2026` • **File Size:** `9.16 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
 
 <br />
 
