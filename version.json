@@ -7,8 +7,8 @@
     "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
     "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-    "installer_sha256":  "FC3AB21A049341811E7C8E7454EB3E5F6FB859E39924A15B631292E74737BF86",
-    "installer_sig":  "HFQzmvp8fQStNCzq19q+CJNuvHp9JD/0vM5ECSS7fSEhSeHAcsY9PG6Dc9jB9m2igGAx+eeP9yOldBbXntLp6g8ndk7igTNCKR7wrNo9cgavCqqbBF/a6gBBDR/n1Z/b56dvTKnumJ0Al/0ivI3mvTrekgG7rv7RRM1qH/ddqloPdmGAdjjQPO/syRjMTyjPneNh2RIP+vKIUOHaDFYcJr3NuiqGj1IK3t6XNccsGtMMmletoSheqdViIaz+qydvTu5O/swoX093TjSliS/5Tia8GtLKfCQ6xFr506en/uw6PhhTcYpOzXwkwK5gjf3xyUqIcwXU0+pWW5KLihLVKw==",
+    "installer_sha256":  "54FE36FEF46F821EDD6CC351D933CA3A09E9F2B790908FFB0278D69679A27340",
+    "installer_sig":  "t1XP0h/Ds3TVjgC+ZhKHx46AXfdwHzs9XwzpPp2/mFYPTr/k5E2ypHvEJ09GyzxE76MdcqArackGtdIWSC754uf8OrqJ35DpL7ySfRDx5EOuXoTjqT8Y+63Z99essX/a3TdVT2UfjdrcCsRRYYyAbA/jFUkvEaE6A637qN1PSsEFrr9zyPAPnRA+k6b/i13xWr10phHWGKAHCUpwN0eCNZAs1f/FRzyuogZ28pcPIpxj/lXgUHwwd0R+0WLPPo64L1QRbVVwqYxWK2FfwYDmLF8ka3DpCm9s10oDOBb7LM20fV1THC6NhJqg43X8gsIyx2tdhju1DiuGXs42JsU9sA==",
     "title":  "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
                       "Hardened large-file stability \u0026 far-from-origin precision across C# SmartWall/DoorHost/Road/SectionStyle/Arrow managers and all Python parametric generators (eliminated open/delete freezes, UI/conduit leaks, O(N^2) bottlenecks, and extreme coordinate cancellation)",
