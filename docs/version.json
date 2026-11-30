@@ -7,14 +7,14 @@
   "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
   "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
   "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "installer_sha256": "BB98AEC92607E87C1B06537A9D14724E523170319EE1733F536CC7AE749CCB9D",
-  "installer_sig": "tXtgczRgTIpJZeDw4NMvonMCUplMn1Lg8cgZQf1FQhwN+SZZP9C2lrZQYVO4oUefTYiHfQ0MVYNvPguyZw+hdY+Dtn1aOXZXjGvY768prcm0jpb3NJbSSX5M58thZOyJggC3N7qU+9eV1Db8jciEYmNuHe6mOERArNMt5RqoJ90KoXa395raonslZb6xlSVaiPkLzcn5sSNaMmUAueec1sCx/FCpimx8P+I7becmV4mrm+gWLSUddK32P3SVOT52Qq3vPhcU9fkVJJ9dgylpQ2guxlNxTho4FXmu9GMAkYfET268SlSL75KauugO2cV8WIUgqytpadlN9AJNXwG0cw==",
+  "installer_sha256": "93126982DFF12313BBCA724CC47883C11580DD927E406429E9DF42FBB5C81C24",
+  "installer_sig": "e+uPMlGCCGZ2NQRWvHd4mj5paYuLPSqt74qAZXsm6lXLNWXUHCqWfGnaJPk3U9UKAj3lh/i+zdJdnkMI6Jz3497duoHeqrW1BfQFIr1IZwFo6ChtbfLUXKMuCoahP2tUaOc4s30j9qYkyl7B+bkjEp6aiub6/eO3SeIlh5GofztndSE94PaTnYlyPqoKCW/ESZ9Bc8tHRVWHqeioPNNUIWZ+btXkg9xIwWI+AZXPKQJx2nYAWJdKhYymVzZUwzo2k6m8Meu6+K0bgCeAa0fOdPntUrA/JhpTi4d2cmZDnGn027pFmKVXJdUgnG9yapPySKFsrz3EFtg41lPYtHEVTw==",
   "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
   "changelog": [
+    "Fixed Wall creation click-alignment to resolve Left/Right strictly against the nearest wall segment (with corner bisector tie-breaking and base-plane Perspective constraint)",
     "Added Edit This / Apply This & Apply For All (N) batch editing for Doors, Windows, and Railings with smart style/type scoping, mirror/sill/path preservation, native Extrusion panels & handrails, and instant orphaned block/sub-block purging for minimal .3dm size",
     "Optimized ArchRoad generation speed & .3dm file size with analytical Line+Arc ribbons, curvature-following dividers, and flush Z-elevation T-junctions",
     "Native VisualARQ-style Smart Wall creation in ArchWall and ArchWallDetail with live length & height arrows",
-    "Unified Rhino 8 & Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection",
-    "Improved Rhino 8 & 9 license activation and IronPython/CPython compatibility across all 43 tools"
+    "Unified Rhino 8 & Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection"
   ]
 }
