@@ -1,20 +1,21 @@
 {
-  "latest_version": "1.1.1",
-  "update_type": "installer",
-  "min_rhino_version": "8.0",
-  "release_date": "2026-11-30",
-  "file_size_mb": 9.14,
-  "download_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "bundle_url": "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
-  "installer_url": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-  "installer_sha256": "93126982DFF12313BBCA724CC47883C11580DD927E406429E9DF42FBB5C81C24",
-  "installer_sig": "e+uPMlGCCGZ2NQRWvHd4mj5paYuLPSqt74qAZXsm6lXLNWXUHCqWfGnaJPk3U9UKAj3lh/i+zdJdnkMI6Jz3497duoHeqrW1BfQFIr1IZwFo6ChtbfLUXKMuCoahP2tUaOc4s30j9qYkyl7B+bkjEp6aiub6/eO3SeIlh5GofztndSE94PaTnYlyPqoKCW/ESZ9Bc8tHRVWHqeioPNNUIWZ+btXkg9xIwWI+AZXPKQJx2nYAWJdKhYymVzZUwzo2k6m8Meu6+K0bgCeAa0fOdPntUrA/JhpTi4d2cmZDnGn027pFmKVXJdUgnG9yapPySKFsrz3EFtg41lPYtHEVTw==",
-  "title": "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 & 9",
-  "changelog": [
-    "Fixed Wall creation click-alignment to resolve Left/Right strictly against the nearest wall segment (with corner bisector tie-breaking and base-plane Perspective constraint)",
-    "Added Edit This / Apply This & Apply For All (N) batch editing for Doors, Windows, and Railings with smart style/type scoping, mirror/sill/path preservation, native Extrusion panels & handrails, and instant orphaned block/sub-block purging for minimal .3dm size",
-    "Optimized ArchRoad generation speed & .3dm file size with analytical Line+Arc ribbons, curvature-following dividers, and flush Z-elevation T-junctions",
-    "Native VisualARQ-style Smart Wall creation in ArchWall and ArchWallDetail with live length & height arrows",
-    "Unified Rhino 8 & Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection"
-  ]
+    "latest_version":  "1.1.1",
+    "update_type":  "installer",
+    "min_rhino_version":  "8.0",
+    "release_date":  "2026-11-30",
+    "file_size_mb":  9.16,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+    "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+    "installer_sha256":  "FC3AB21A049341811E7C8E7454EB3E5F6FB859E39924A15B631292E74737BF86",
+    "installer_sig":  "HFQzmvp8fQStNCzq19q+CJNuvHp9JD/0vM5ECSS7fSEhSeHAcsY9PG6Dc9jB9m2igGAx+eeP9yOldBbXntLp6g8ndk7igTNCKR7wrNo9cgavCqqbBF/a6gBBDR/n1Z/b56dvTKnumJ0Al/0ivI3mvTrekgG7rv7RRM1qH/ddqloPdmGAdjjQPO/syRjMTyjPneNh2RIP+vKIUOHaDFYcJr3NuiqGj1IK3t6XNccsGtMMmletoSheqdViIaz+qydvTu5O/swoX093TjSliS/5Tia8GtLKfCQ6xFr506en/uw6PhhTcYpOzXwkwK5gjf3xyUqIcwXU0+pWW5KLihLVKw==",
+    "title":  "Shalik 1.1.1 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "changelog":  [
+                      "Hardened large-file stability \u0026 far-from-origin precision across C# SmartWall/DoorHost/Road/SectionStyle/Arrow managers and all Python parametric generators (eliminated open/delete freezes, UI/conduit leaks, O(N^2) bottlenecks, and extreme coordinate cancellation)",
+                      "Fixed Wall creation click-alignment to resolve Left/Right strictly against the nearest wall segment (with corner bisector tie-breaking and base-plane Perspective constraint)",
+                      "Added Edit This / Apply This \u0026 Apply For All (N) batch editing for Doors, Windows, and Railings with smart style/type scoping, mirror/sill/path preservation, native Extrusion panels \u0026 handrails, and instant orphaned block/sub-block purging for minimal .3dm size",
+                      "Optimized ArchRoad generation speed \u0026 .3dm file size with analytical Line+Arc ribbons, curvature-following dividers, and flush Z-elevation T-junctions",
+                      "Native VisualARQ-style Smart Wall creation in ArchWall and ArchWallDetail with live length \u0026 height arrows",
+                      "Unified Rhino 8 \u0026 Rhino 9 installer with verified RSA-2048 signed scripts and hardened anti-tamper protection"
+                  ]
 }
