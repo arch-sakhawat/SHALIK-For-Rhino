@@ -1,4 +1,4 @@
-﻿# Shalik for Rhino 8 — Parametric Architectural Modeling Suite & BIM Generator
+# Shalik for Rhino 8 — Parametric Architectural Modeling Suite & BIM Generator
 
 <div align="center">
 
@@ -13,7 +13,7 @@
 
 <br />
 
-[![Version](https://img.shields.io/badge/Version-1.1.1-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)
+[![Version](https://img.shields.io/badge/Version-1.1.1.0-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)
 [![Release Date](https://img.shields.io/badge/Updated-November_30%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Rhino Compatibility](https://img.shields.io/badge/Rhino-8_%26_9-red?style=for-the-badge)](https://www.rhino3d.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_x64-lightgrey?style=for-the-badge&logo=windows)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
@@ -33,7 +33,7 @@
 <br />
 
 ### 📥 **[Download Official Installer: Shalik-1.1.1-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)**
-**Version:** `1.1.1` • **Update Date:** `November 30, 2026` • **File Size:** `9.16 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
+**Version:** `1.1.1.0` • **Update Date:** `December 01, 2026` • **File Size:** `9.55 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
 
 <br />
 
