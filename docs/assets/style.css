@@ -154,7 +154,7 @@ button::-moz-selection, label::-moz-selection {
             font-size: 1.15rem;
             letter-spacing: -0.01em;
         }
-        .nav-brand img { width: 32px; height: 32px; border-radius: 6px; }
+        .nav-brand img { width: 38px; height: auto; border-radius: 0; object-fit: contain; }
         .nav-links { display: flex; gap: 24px; align-items: center; }
         .nav-links a {
             color: var(--ink-secondary);
@@ -288,18 +288,18 @@ button::-moz-selection, label::-moz-selection {
         }
 
         .shalik-brand-logo {
-            width: clamp(160px, 20vw, 210px);
+            width: clamp(190px, 22vw, 240px);
             height: auto;
             max-width: 90vw;
-            margin: 0 auto 18px;
+            margin: 0 auto 20px;
             display: block;
+            border: none !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+            padding: 0 !important;
             filter: none !important;
             box-shadow: none !important;
             object-fit: contain;
-            border: 1px solid rgba(180, 40, 40, 0.16);
-            border-radius: 22px;
-            background: #ffffff;
-            padding: 6px;
             image-rendering: -webkit-optimize-contrast;
         }
         h1.hero-main-title {
@@ -1444,9 +1444,10 @@ button::-moz-selection, label::-moz-selection {
             color: var(--ink-faint);
         }
         .footer-logo {
-            width: 50px;
-            height: 50px;
-            margin-bottom: 16px;
+            width: 72px;
+            height: auto;
+            margin-bottom: 14px;
+            object-fit: contain;
         }
         .footer-nav {
             display: flex;
