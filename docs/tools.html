@@ -130,6 +130,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 
         /* Force Guaranteed Immediate Card Visibility & Crisp Theme */
         .tool-row-card {
+            scroll-margin-top: 96px;
             opacity: 1 !important;
             transform: none !important;
             display: grid !important;
@@ -149,6 +150,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         }
         @media (max-width: 768px) {
             .tool-row-card {
+            scroll-margin-top: 96px;
                 grid-template-columns: 1fr !important;
                 gap: 16px !important;
                 padding: 20px !important;
@@ -217,6 +219,9 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         .lightbox-close-btn:hover {
             background: var(--accent-red, #e53935) !important;
             border-color: var(--accent-red, #e53935) !important;
+        }
+        .tool-row-card.hidden-filtered {
+            display: none !important;
         }
         .lightbox-modal.active {
             display: flex !important;
@@ -438,7 +443,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 <div class="tools-deck">
 
             <!-- Tool 1: Door -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="openings" >
+            <div id="tool-archdoor" class="tool-row-card" style="opacity: 1;" data-category="openings" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchDoor_128.png" alt="ArchDoor">
                 </div>
@@ -584,7 +589,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 2: Window -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="openings" >
+            <div id="tool-archwindow" class="tool-row-card" style="opacity: 1;" data-category="openings" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchWindow_128.png" alt="ArchWindow">
                 </div>
@@ -596,6 +601,69 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Generates fixed picture, casement, horizontal sliding, awning, hopper, and bifold windows with customizable mullion grids, sill overhangs, glass panes, and transoms.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (All 8 Window Typologies)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_00_fixed_picture.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_00_fixed_picture.png" alt="01. Fixed Picture Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Fixed Picture Window</div>
+                                <div class="door-showcase-sub">Metal &bull; Minimalist Frame</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_01_casement_oak.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_01_casement_oak.png?v=2" alt="02. Single Casement Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Single Casement Window</div>
+                                <div class="door-showcase-sub">Wood &bull; Oak Finish &bull; 35% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_02_sliding_dark.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_02_sliding_dark.png?v=2" alt="03. Sliding Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Sliding Window</div>
+                                <div class="door-showcase-sub">Metal &bull; Dark Aluminum &bull; 45% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_03_awning_bronze.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_03_awning_bronze.png?v=2" alt="04. Awning Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Awning Window</div>
+                                <div class="door-showcase-sub">Metal &bull; Bronze Finish &bull; 40% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_04_louver_jalousie.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_04_louver_jalousie.png?v=2" alt="05. Louver / Jalousie Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Louver / Jalousie Window</div>
+                                <div class="door-showcase-sub">Wood &bull; Walnut Finish &bull; 50% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_05_double_hung.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_05_double_hung.png?v=2" alt="06. Double-Hung Sash Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Double-Hung Sash Window</div>
+                                <div class="door-showcase-sub">Wood &bull; White Paint &bull; 35% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_06_bifold_french.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_06_bifold_french.png?v=2" alt="07. Folding / Bi-Fold Window" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">07. Folding / Bi-Fold Window</div>
+                                <div class="door-showcase-sub">Metal &bull; Multi-Panel &bull; 45% Open</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/windows/win_07_double_casement.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/windows/win_07_double_casement.png" alt="08. Double Casement (French)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">08. Double Casement (French)</div>
+                                <div class="door-showcase-sub">Wood &bull; Oak Finish &bull; 35% Open</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -609,7 +677,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 3: Door & Window in Wall -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="openings" >
+            <div id="tool-wallcut" class="tool-row-card" style="opacity: 1;" data-category="openings" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchWall_128.png" alt="ArchDoorInWall">
                 </div>
@@ -635,22 +703,76 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 4: Stair -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="circulation" >
+            <div id="tool-archstair" class="tool-row-card" style="opacity: 1;" data-category="circulation" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchStair_128.png" alt="ArchStair">
                 </div>
                 <div class="tool-info">
                     <div class="tool-header-line">
                         <h3>Architectural Staircase Generator</h3>
-                        <span class="code-cmd-tag">ArchStair</span>
+                        <div class="tool-cmd-tags"><span class="code-cmd-tag">ArchStair</span><span class="code-cmd-tag">ArchStairWithRailing</span></div>
                     </div>
                     <p class="tool-description-text">
-                        Engineers 10 distinct staircase structural systems: Sawtooth, Closed Housed Stringer, Central Mono-Stringer, Cantilevered Floating Treads, Open Double-Stringer, Spiral, and Dogleg 180° stairs with automatic IBC/EN code riser-tread proportions.
+                        Engineers 14 staircase structural systems (Straight Monolithic, Mid-Landing, Dog-Leg 180&deg;, Open-Well U, Quarter-Turn 90&deg;, Steel C-Channel, Twin-Plate, Central Mono-Stringer, Open Sawtooth, Closed Housed, Cantilevered Floating, Winder, Folded Concrete, and Spiral/Helical) plus the <b>Integrated Railing Generator (ArchStairWithRailing)</b> &mdash; automatically attaching any of 12 balustrade systems along flights, landings, and curved spirals (Left, Right, or Both Sides).
+                    <div class="door-feature-chips" style="margin-top:10px;">
+                        <span class="door-feature-chip">14 Stair Typologies</span>
+                        <span class="door-feature-chip">Integrated 12-Type Railing (ArchStairWithRailing)</span>
+                        <span class="door-feature-chip">Wood Topper &amp; Closed/Open Risers</span>
+                        <span class="door-feature-chip">IBC / EN Code Check</span>
+                    </div>
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (6 Staircase Systems with Integrated Railings)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_01_straight_mono.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_01_straight_mono.png?v=4" alt="01. Straight Monolithic + Wood" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Straight Monolithic + Wood</div>
+                                <div class="door-showcase-sub">Post-and-Clamp Glass Railing</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_02_dog_leg.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_02_dog_leg.png?v=4" alt="02. Dog-Leg 180&deg; Half-Turn" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Dog-Leg 180&deg; Half-Turn</div>
+                                <div class="door-showcase-sub">Base Shoe Frameless Glass</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_03_quarter_turn_l.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_03_quarter_turn_l.png?v=4" alt="03. Quarter-Turn 90&deg; L-Stair" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Quarter-Turn 90&deg; L-Stair</div>
+                                <div class="door-showcase-sub">Stainless Cable Railing</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_04_mono_stringer.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_04_mono_stringer.png?v=4" alt="04. Central Mono-Stringer Spine" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Central Mono-Stringer Spine</div>
+                                <div class="door-showcase-sub">Standoff Pin Frameless Glass</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_05_cantilever_floating.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_05_cantilever_floating.png?v=4" alt="05. Cantilevered Floating Stair" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Cantilevered Floating Stair</div>
+                                <div class="door-showcase-sub">Concealed I-Beam &bull; Base Shoe Glass</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/stairs/stair_06_spiral_helical.png?v=4')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/stairs/stair_06_spiral_helical.png?v=4" alt="06. Spiral / Helical Steel Stair" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Spiral / Helical Steel Stair</div>
+                                <div class="door-showcase-sub">Center Column &bull; Vertical Pickets</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
-                            <li>Run <b>ArchStair</b>.</li>
+                            <li>Run <b>ArchStair</b> (stair only or toggle railing) or <b>ArchStairWithRailing</b> (Right-click icon for automatic integrated railings).</li>
                             <li>Input floor-to-floor total height (e.g. 10'-0" or 3000 mm).</li>
                             <li>Select structural typology (e.g. Central Mono-Stringer, Floating, or Dogleg).</li>
                             <li>Adjust riser height and tread run (the dialog warns if outside code compliance).</li>
@@ -661,7 +783,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 5: Railing -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="circulation" >
+            <div id="tool-archrailing" class="tool-row-card" style="opacity: 1;" data-category="circulation" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchRailing_128.png" alt="ArchRailing">
                 </div>
@@ -671,8 +793,107 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                         <span class="code-cmd-tag">ArchRailing</span>
                     </div>
                     <p class="tool-description-text">
-                        Generates 10 guardrail and balustrade types: Frameless glass shoe, glass standoff pins, post & clamp, multi-strand stainless cable rail, horizontal pipe rods, and vertical square balusters.
+                        Generates 12 parametric guardrail &amp; balustrade systems along <b>Straight lines</b>, <b>Sloped / Stair-Tread &amp; Landing polylines</b>, and <b>Curved S-Curve / Arc paths</b> &mdash; with automatic post spacing, base shoes, fascia standoff pins, turnbuckle cables, perforated metal, and timber/stainless handrails.
+                    <div class="door-feature-chips" style="margin-top:10px;">
+                        <span class="door-feature-chip">12 Balustrade Systems</span>
+                        <span class="door-feature-chip">Curved NURBS &amp; Arc Paths</span>
+                        <span class="door-feature-chip">Sloped Stair-Tread Following</span>
+                        <span class="door-feature-chip">Center / Left / Right Alignment</span>
+                    </div>
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (12 Railing Systems &bull; Straight, Sloped Tread &amp; Curved Paths)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_01_post_glass.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_01_post_glass.png?v=2" alt="01. Post-and-Clamp Glass" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Post-and-Clamp Glass</div>
+                                <div class="door-showcase-sub">Modern Minimalist Balustrade</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_02_frameless_shoe.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_02_frameless_shoe.png?v=2" alt="02. Base Shoe Frameless Glass" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Base Shoe Frameless Glass</div>
+                                <div class="door-showcase-sub">Continuous Aluminum Channel</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_03_standoff_pin.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_03_standoff_pin.png" alt="03. Fascia Standoff Pin Glass" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Fascia Standoff Pin Glass</div>
+                                <div class="door-showcase-sub">Side-Mounted Stainless Pins</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_04_spigot_clamp.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_04_spigot_clamp.png" alt="04. Floor Spigot Clamps Glass" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Floor Spigot Clamps Glass</div>
+                                <div class="door-showcase-sub">Core/Deck Mini-Posts</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_05_cable.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_05_cable.png" alt="05. Horizontal Stainless Cable" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Horizontal Stainless Cable</div>
+                                <div class="door-showcase-sub">Turnbuckle Tensioned</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_06_pickets.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_06_pickets.png" alt="06. Vertical Architectural Pickets" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Vertical Architectural Pickets</div>
+                                <div class="door-showcase-sub">Sloped &amp; Level Guardrail</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_07_perforated.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_07_perforated.png" alt="07. Perforated Metal Panel" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">07. Perforated Metal Panel</div>
+                                <div class="door-showcase-sub">Laser-Cut Grid &amp; Frame</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_08_industrial_pipe.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_08_industrial_pipe.png" alt="08. Industrial Pipe &amp; Fitting" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">08. Industrial Pipe &amp; Fitting</div>
+                                <div class="door-showcase-sub">Kee-Klamp / Loft Style</div>
+                            </div>
+                        </div>
+                    
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_09_curved_path.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_09_curved_path.png?v=2" alt="09. Curved S-Curve Path Railing" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">09. Curved S-Curve Path Railing</div>
+                                <div class="door-showcase-sub">Full Swept S-Curve NURBS Path &bull; Glass + Timber Top Rail</div>
+                            </div>
+                        </div>
+                    
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_10_sloped_tread.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_10_sloped_tread.png" alt="10. Sloped Stair-Tread Following" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">10. Sloped Stair-Tread Following</div>
+                                <div class="door-showcase-sub">Level-to-32&deg; Incline &amp; Landing Transition</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_11_horizontal_rod.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_11_horizontal_rod.png" alt="11. Solid Horizontal Stainless Rods" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">11. Solid Horizontal Stainless Rods</div>
+                                <div class="door-showcase-sub">Precision Machined Post &amp; Bar Array</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/railings/rail_12_timber_clad.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/railings/rail_12_timber_clad.png" alt="12. Split-Clad Timber Post &amp; Rod" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">12. Split-Clad Timber Post &amp; Rod</div>
+                                <div class="door-showcase-sub">Architectural Timber Cheeks + Stainless Rails</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -687,19 +908,47 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 6: Wall -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="envelope" >
+            <div id="tool-archwall" class="tool-row-card" style="opacity: 1;" data-category="envelope" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchWall_128.png" alt="ArchWall">
                 </div>
                 <div class="tool-info">
                     <div class="tool-header-line">
-                        <h3>Smart Architectural Wall (VisualARQ-Style)</h3>
+                        <h3>Smart Parametric Architectural Wall</h3>
                         <span class="code-cmd-tag">ArchWall</span>
                         <span class="code-cmd-tag">ArchWallDetail</span>
                     </div>
                     <p class="tool-description-text">
-                        Seamless VisualARQ-style Smart Walls with individual segment editing, interactive Cyan length &amp; Orange height drag arrows, automatic 45° corner miter joins, T-butt connections, double-click quick edit, and automatic preservation of door, window, and hole cuts.
+                        Seamless parametric Smart Architectural Walls with individual segment editing, interactive Cyan length &amp; Orange height drag arrows, automatic 45° corner miter joins, T-butt connections, double-click quick edit, and automatic preservation of door, window, and hole cuts.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Shaded Mode &mdash; ArchWall &amp; ArchWallDetail)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/walls/wall_01_straight.png?v=3')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/walls/wall_01_straight.png?v=3" alt="01. Straight Smart Wall (Shaded View)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Straight Smart Wall (Shaded View)</div>
+                                <div class="door-showcase-sub">10&Prime; Thickness &bull; Interactive Length &amp; Height Arrows</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/walls/wall_02_l_corner.png?v=3')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/walls/wall_02_l_corner.png?v=3" alt="02. Auto-Miter L-Corner Join (Shaded View)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Auto-Miter L-Corner Join (Shaded View)</div>
+                                <div class="door-showcase-sub">Automatic 45&deg; Miter Corner &amp; End-Cap</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/walls/wall_03_t_junction.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/walls/wall_03_t_junction.png" alt="03. Multi-Wall T-Junction (Shaded View)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Multi-Wall T-Junction (Shaded View)</div>
+                                <div class="door-showcase-sub">Clean T-Butt Connection &amp; ArchWallDetail Assembly</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -712,7 +961,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 7: Curtain Wall -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="envelope" >
+            <div id="tool-archcurtainwall" class="tool-row-card" style="opacity: 1;" data-category="envelope" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchCurtainWall_128.png" alt="ArchCurtainWall">
                 </div>
@@ -724,6 +973,55 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Commercial facade system generator with multi-floor grids, vertical mullions, horizontal transoms, spandrel panels, insulated glass units, and interactive baseline alignment.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (6 Facade Systems)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_01_captured_mullion.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_01_captured_mullion.png" alt="01. Standard Captured Grid" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Standard Captured Grid</div>
+                                <div class="door-showcase-sub">Mullions + Transoms</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_02_ssg_flush.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_02_ssg_flush.png" alt="02. Structural Silicone (SSG)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Structural Silicone (SSG)</div>
+                                <div class="door-showcase-sub">Flush Exterior Glazing</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_03_vertical_fins.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_03_vertical_fins.png" alt="03. Vertical Architectural Fins" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Vertical Architectural Fins</div>
+                                <div class="door-showcase-sub">Brise-Soleil Sunshade</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_04_horizontal_louvers.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_04_horizontal_louvers.png" alt="04. Horizontal Sunshade Louvers" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Horizontal Sunshade Louvers</div>
+                                <div class="door-showcase-sub">Mullions + Shading Blades</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_05_spider_glass.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_05_spider_glass.png" alt="05. Point-Fixed Spider Glass" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Point-Fixed Spider Glass</div>
+                                <div class="door-showcase-sub">Stainless Stand-Off Nodes</div>
+                            </div>
+                        </div>
+                    
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/curtainwalls/cw_06_curved_facade.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/curtainwalls/cw_06_curved_facade.png" alt="06. Curved Arc Curtain Wall" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Curved Arc Curtain Wall</div>
+                                <div class="door-showcase-sub">Segmented Mullions &amp; Glazing</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -736,7 +1034,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 8: Escalator -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="circulation" >
+            <div id="tool-archescalator" class="tool-row-card" style="opacity: 1;" data-category="circulation" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchEscalator_128.png" alt="ArchEscalator">
                 </div>
@@ -748,6 +1046,34 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Parametric commercial escalators (30° / 35° incline) and horizontal moving walkways with structural steel trusses, step treads, comb plates, and transparent glass balustrades.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Single, Parallel &amp; Criss-Cross Arrangements)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/escalators/esc_01_single.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/escalators/esc_01_single.png" alt="01. Single Unit Escalator" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Single Unit Escalator</div>
+                                <div class="door-showcase-sub">30&deg; Commercial Incline &bull; Glass Balustrade</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/escalators/esc_02_parallel.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/escalators/esc_02_parallel.png" alt="02. Parallel Twin Arrangement" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Parallel Twin Arrangement</div>
+                                <div class="door-showcase-sub">Side-by-Side Dual Traffic Run</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/escalators/esc_03_crisscross.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/escalators/esc_03_crisscross.png" alt="03. Criss-Cross (Stacked Scissor)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Criss-Cross (Stacked Scissor)</div>
+                                <div class="door-showcase-sub">Multi-Level Atrium Crossover Layout</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -761,7 +1087,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 9: Truss & Spaceframe -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="structures" >
+            <div id="tool-archtruss" class="tool-row-card" style="opacity: 1;" data-category="structures" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchTruss_128.png" alt="ArchTruss">
                 </div>
@@ -774,6 +1100,41 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Generates Pratt, Warren, Howe, and X-braced trusses (solid 3D structural tubes or 2D planar centerline drafting lines) as well as double-layer pyramid grid 3D space frames with spherical MERO ball nodes.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Two Dedicated Tools: ArchTruss (2D/Curved Trusses) &amp; ArchSpaceTruss (Flat &amp; Curved 3D Spaceframes)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/trusses/truss_01_planar.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/trusses/truss_01_planar.png" alt="01. ArchTruss: Planar Truss" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. ArchTruss: Planar Truss</div>
+                                <div class="door-showcase-sub">Top &amp; Bottom Linear Chords + Webs</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/trusses/truss_03_curved_arch.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/trusses/truss_03_curved_arch.png" alt="02. ArchTruss: Curved Arch Truss" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. ArchTruss: Curved Arch Truss</div>
+                                <div class="door-showcase-sub">Swept Arc Top/Bottom Chords</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/trusses/truss_02_spaceframe.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/trusses/truss_02_spaceframe.png" alt="03. ArchSpaceTruss: Flat 3D Grid" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. ArchSpaceTruss: Flat 3D Grid</div>
+                                <div class="door-showcase-sub">Two-Way Planar Surface Spaceframe</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/trusses/truss_04_curved_spaceframe.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/trusses/truss_04_curved_spaceframe.png" alt="04. ArchSpaceTruss: Curved Surface Spaceframe" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. ArchSpaceTruss: Curved Surface Spaceframe</div>
+                                <div class="door-showcase-sub">Works on Freeform Vault &amp; Double-Curved NURBS Surfaces</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -787,7 +1148,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 10: Pitch Roof -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="structures" >
+            <div id="tool-archpitchroof" class="tool-row-card" style="opacity: 1;" data-category="structures" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchPitchRoof_128.png" alt="ArchPitchRoof">
                 </div>
@@ -799,6 +1160,56 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Creates gable, hip, shed, and gambrel roofs complete with 6 tile/cladding types (Spanish clay tiles, standing seam metal, shingles) and structural rafters, purlins, and fascia boards.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (6 Roof Configurations &amp; Pure Structural Framing)
+                        </span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_01_hip.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_01_hip.png?v=2" alt="01. Auto Hip Roof" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Auto Hip Roof</div>
+                                <div class="door-showcase-sub">All Sides Sloped &bull; Ridge &amp; Fascia</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_02_gable_x.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_02_gable_x.png?v=2" alt="02. Gable Roof (Short Ends)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Gable Roof (Short Ends)</div>
+                                <div class="door-showcase-sub">Vertical Gable Ends on Short Sides</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_03_gable_y.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_03_gable_y.png?v=2" alt="03. Gable Roof Alt (Long Ends)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Gable Roof Alt (Long Ends)</div>
+                                <div class="door-showcase-sub">Vertical Gable Ends on Long Sides</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_04_shed.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_04_shed.png?v=2" alt="04. Shed / Mono-Pitch Roof" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Shed / Mono-Pitch Roof</div>
+                                <div class="door-showcase-sub">Single-Slope Contemporary Roof</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_05_framing_axonometric.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_05_framing_axonometric.png?v=2" alt="05. Exposed Roof Framing (Axonometric)" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Exposed Roof Framing (Axonometric)</div>
+                                <div class="door-showcase-sub">Rafters, Purlins &amp; Truss Web Plates</div>
+                            </div>
+                        </div>
+                    
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roofs/roof_06_standing_seam.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roofs/roof_06_standing_seam.png" alt="06. Standing Seam Metal Roof" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Standing Seam Metal Roof</div>
+                                <div class="door-showcase-sub">Raised Vertical Ribs &bull; Perimeter Fascia</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -812,7 +1223,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 11: Louver -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="details" >
+            <div id="tool-archlouver" class="tool-row-card" style="opacity: 1;" data-category="details" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchLouver_128.png" alt="ArchLouver">
                 </div>
@@ -824,6 +1235,19 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Parametric vertical and horizontal solar shading fins, airfoil blades, and brise-soleil facades with customizable blade pitch and tilt angles.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Architectural Louver)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/louvers/louver_01_facade.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/louvers/louver_01_facade.png" alt="01. Facade Louver Screen" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Facade Louver Screen</div>
+                                <div class="door-showcase-sub">Angled Sunshade Blades</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -836,7 +1260,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 12: Grill -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="details" >
+            <div id="tool-archgrill" class="tool-row-card" style="opacity: 1;" data-category="details" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchGrill_128.png" alt="ArchGrill">
                 </div>
@@ -848,6 +1272,19 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Generates window security grills, privacy screens, and Islamic/modern geometric mashrabiya panels across 12 distinct parametric patterns.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Security Grill)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/grills/grill_01_geometric.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/grills/grill_01_geometric.png" alt="01. Geometric Security Grill" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Geometric Security Grill</div>
+                                <div class="door-showcase-sub">Parametric Frame &amp; Pattern</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -861,7 +1298,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 13: Blinds -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="details" >
+            <div id="tool-archblind" class="tool-row-card" style="opacity: 1;" data-category="details" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchBlind_128.png" alt="ArchBlind">
                 </div>
@@ -873,6 +1310,19 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Creates Venetian horizontal blinds, vertical slat blinds, roller fabric shades, and matchstick bamboo blinds with rotation angles.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Window Blinds)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/blinds/blind_01_venetian.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/blinds/blind_01_venetian.png" alt="01. Venetian Slatted Blind" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Venetian Slatted Blind</div>
+                                <div class="door-showcase-sub">Adjustable Tilt &amp; Headrail</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -886,7 +1336,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 14: Road & Electric Pole -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="details" >
+            <div id="tool-archroad" class="tool-row-card" style="opacity: 1;" data-category="details" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchRoad_128.png" alt="ArchRoad">
                 </div>
@@ -899,6 +1349,26 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <p class="tool-description-text">
                         Parametric urban street generator with asphalt lanes, concrete curbs, sidewalks, crosswalk striping, street lighting poles, and electric utility power poles with overhead power lines.
                     </p>
+                                        <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (Road &amp; Utility Poles)</span>
+                        <span class="door-showcase-hint">Click any render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roads/road_01_corridor.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roads/road_01_corridor.png" alt="01. Urban Road Corridor" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Urban Road Corridor</div>
+                                <div class="door-showcase-sub">Asphalt, Curbs, Sidewalk &amp; Markings</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/roads/pole_01_utility.png')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/roads/pole_01_utility.png" alt="02. Utility &amp; Streetlight Poles" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Utility &amp; Streetlight Poles</div>
+                                <div class="door-showcase-sub">Crossarms &amp; Catenary Cables</div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
@@ -911,7 +1381,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
 
             <!-- Tool 15: Trees & Forest -->
-            <div class="tool-row-card" style="opacity: 1 !important; display: grid !important;" data-category="details" >
+            <div id="tool-archtree" class="tool-row-card" style="opacity: 1;" data-category="details" >
                 <div class="tool-icon-frame">
                     <img src="assets/icons/ArchTree_128.png" alt="ArchTree">
                 </div>
@@ -1010,10 +1480,12 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             var matchesQuery = !query || text.indexOf(query) !== -1;
 
             if (matchesCat && matchesQuery) {
-                card.style.display = 'grid';
+                card.classList.remove('hidden-filtered');
+                card.style.setProperty('display', 'grid', 'important');
                 visibleCount++;
             } else {
-                card.style.display = 'none';
+                card.classList.add('hidden-filtered');
+                card.style.setProperty('display', 'none', 'important');
             }
         });
 
@@ -1046,9 +1518,29 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         if (e.key === "Escape") closeLightbox();
     });
 
-    // Ensure all cards are visible on load
+    // Ensure all cards are visible on load and honor URL query/hash navigation
     document.addEventListener("DOMContentLoaded", function() {
-        applyFilters();
+        var params = new URLSearchParams(window.location.search);
+        var qParam = params.get("q");
+        var catParam = params.get("cat");
+        if (qParam && document.getElementById("tool-search")) {
+            document.getElementById("tool-search").value = qParam;
+        }
+        if (catParam) {
+            var targetBtn = document.querySelector(".matrix-filter-tabs button[onclick*=\"'" + catParam + "'\"]");
+            if (targetBtn) { filterCategory(catParam, targetBtn); }
+            else { applyFilters(); }
+        } else {
+            applyFilters();
+        }
+        if (window.location.hash) {
+            var targetEl = document.querySelector(window.location.hash);
+            if (targetEl) {
+                setTimeout(function() {
+                    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                }, 80);
+            }
+        }
     });
     applyFilters();
 </script>

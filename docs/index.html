@@ -81,7 +81,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         "email": "arch.sakhawat@gmail.com",
         "url": "https://www.facebook.com/sakhawat.sumon2"
       },
-      "description": "Professional parametric architectural modeling suite built natively for McNeel Rhinoceros 8 & 9. Generates seamless VisualARQ-style Smart Walls with interactive drag arrows & 45° auto-miter joins, doors, windows, stairs, railings, curtain walls, and space trusses with live viewport display conduit previews and double-click editing.",
+      "description": "Professional parametric architectural modeling suite built natively for McNeel Rhinoceros 8 & 9. Generates seamless Smart Parametric Architectural Walls with interactive drag arrows & 45° auto-miter joins, doors, windows, stairs, railings, curtain walls, and space trusses with live viewport display conduit previews and double-click editing.",
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BDT",
@@ -397,7 +397,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         <div class="showcase-grid" style="grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); margin-bottom: 20px;">
             
             <!-- Card 1: Glazed Door -->
-            <article class="showcase-card" data-reveal>
+            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archdoor'" style="cursor: pointer;">
                 <span class="tick tick-tl"></span>
                 <span class="tick tick-tr"></span>
                 <span class="tick tick-bl"></span>
@@ -407,16 +407,17 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 01</span>
                 </div>
                 <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_door_glass.png?v=4k" alt="6-Lite Glazed Parametric Door" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                    <img src="assets/demo/demo_door_glass.png?v=4k" alt="6-Lite Glazed Parametric Door" loading="eager" style="cursor: pointer;">
                 </div>
                 <div class="showcase-footer">
                     <h3>Door Generator</h3>
                     <p>Generate custom parametric doors with live swing angles, frame trims, and automatic wall cuts in seconds.</p>
+                    <a href="tools.html#tool-archdoor" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Door Catalog &rarr;</a>
                 </div>
             </article>
 
             <!-- Card 2: Stair with Cable Railing -->
-            <article class="showcase-card" data-reveal>
+            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archstair'" style="cursor: pointer;">
                 <span class="tick tick-tl"></span>
                 <span class="tick tick-tr"></span>
                 <span class="tick tick-bl"></span>
@@ -426,16 +427,17 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 02</span>
                 </div>
                 <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_stair_cable_railing.png?v=4k" alt="Parametric Quarter-Turn Stair with Horizontal Cable Railing" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                    <img src="assets/demo/demo_stair_cable_railing.png?v=4k" alt="Parametric Quarter-Turn Stair with Horizontal Cable Railing" loading="eager" style="cursor: pointer;">
                 </div>
                 <div class="showcase-footer">
                     <h3>Stair &amp; Railing Generator</h3>
                     <p>Create code-compliant straight, L-turn, and spiral stairs with parametric railings and landings instantly.</p>
+                    <a href="tools.html#tool-archstair" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Stair &amp; Railing Catalog &rarr;</a>
                 </div>
             </article>
 
             <!-- Card 3: Commercial Escalator Suite -->
-            <article class="showcase-card" data-reveal>
+            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archescalator'" style="cursor: pointer;">
                 <span class="tick tick-tl"></span>
                 <span class="tick tick-tr"></span>
                 <span class="tick tick-bl"></span>
@@ -445,11 +447,12 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 03</span>
                 </div>
                 <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_escalator.png?v=4k" alt="Commercial Crisscross Escalator Suite" loading="eager" onclick="openLightbox(this.src)" style="cursor: zoom-in;">
+                    <img src="assets/demo/demo_escalator.png?v=4k" alt="Commercial Crisscross Escalator Suite" loading="eager" style="cursor: pointer;">
                 </div>
                 <div class="showcase-footer">
                     <h3>Escalator Generator</h3>
                     <p>Model commercial escalators and moving walkways with custom floor heights and glass balustrades in seconds.</p>
+                    <a href="tools.html#tool-archescalator" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Escalator Catalog &rarr;</a>
                 </div>
             </article>
 
@@ -488,11 +491,11 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     </div>
                 </div>
                 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                    <span class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px;"><b>ArchRoad</b> // Asphalt, Curbs &amp; Street Lamps</span>
-                    <span class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px;"><b>ArchElectricPole</b> // Poles, Transformers &amp; Wires</span>
-                    <span class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px;"><b>ArchTree</b> // Hardwood &amp; Stylized Entourage</span>
-                    <span class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px;"><b>Wall + Door + Window</b> // Clean Auto Openings</span>
-                    <span class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px;"><b>Smart Layers</b> // Auto-Organized Sub-Layers</span>
+                    <a href="tools.html#tool-archroad" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchRoad</b> // Asphalt, Curbs &amp; Street Lamps</a>
+                    <a href="tools.html#tool-archroad" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchElectricPole</b> // Poles, Transformers &amp; Wires</a>
+                    <a href="tools.html#tool-archtree" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchTree</b> // Hardwood &amp; Stylized Entourage</a>
+                    <a href="tools.html#tool-archwall" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>Wall + Door + Window</b> // Clean Auto Openings</a>
+                    <a href="tools.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>Smart Layers</b> // Auto-Organized Sub-Layers</a>
                 </div>
             </div>
         </div>
