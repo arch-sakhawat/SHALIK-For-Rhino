@@ -206,6 +206,167 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             color: var(--ink-primary, #09090b) !important;
             font-weight: 700 !important;
         }
+
+        /* Lightbox compatibility fix for .active class in tools.html */
+        .lightbox-close-btn {
+            background: #18181b !important;
+            color: #ffffff !important;
+            border: 1px solid rgba(255,255,255,0.28) !important;
+            font-weight: 700 !important;
+        }
+        .lightbox-close-btn:hover {
+            background: var(--accent-red, #e53935) !important;
+            border-color: var(--accent-red, #e53935) !important;
+        }
+        .lightbox-modal.active {
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ArchDoor Expanded Showcase & Feature Breakdown */
+        .tool-cmd-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+        .door-feature-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 14px;
+        }
+        .door-feature-chip {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #18181b;
+            background: #f4f4f5;
+            border: 1px solid #e4e4e7;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        .door-specs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 14px;
+        }
+        .door-spec-card {
+            background: #fafafa;
+            border: 1px solid #e4e4e7;
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+        .door-spec-card h6 {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent-red, #e53935);
+            margin: 0 0 6px 0;
+            font-weight: 700;
+        }
+        .door-spec-card p {
+            margin: 0;
+            font-size: 0.84rem;
+            line-height: 1.5;
+            color: #3f3f46;
+        }
+        .door-showcase-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .door-showcase-title-lbl {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: #09090b;
+        }
+        .door-showcase-hint {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: #71717a;
+        }
+        .door-showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .door-showcase-card {
+            background: #ffffff;
+            border: 1px solid #e4e4e7;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: zoom-in;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .door-showcase-card:hover {
+            transform: translateY(-3px);
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+        }
+        .door-showcase-thumb {
+            background: #ffffff;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px;
+        }
+        .door-showcase-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+        .door-showcase-meta {
+            padding: 10px 12px;
+            background: #fafafa;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 4px;
+        }
+        .door-showcase-name {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #09090b;
+            line-height: 1.3;
+        }
+        .door-showcase-sub {
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            color: #52525b;
+            line-height: 1.35;
+        }
+        @media (max-width: 1024px) {
+            .door-showcase-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 640px) {
+            .door-specs-grid,
+            .door-showcase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 
 </head>
@@ -284,18 +445,139 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                 <div class="tool-info">
                     <div class="tool-header-line">
                         <h3>Parametric Modern Door Generator</h3>
-                        <span class="code-cmd-tag">ArchDoor</span>
+                        <div class="tool-cmd-tags">
+                            <span class="code-cmd-tag">ArchDoor</span>
+                            <span class="code-cmd-tag">ArchDoorInWall</span>
+                        </div>
                     </div>
                     <p class="tool-description-text">
-                        Creates modern single-leaf, double-leaf, unequal, pivot, and sliding doors with customizable jamb frames, casing trim, door panels, glass lites, threshold profiles, and modern handles.
+                        Generates lightweight block-instanced architectural doors across 6 structural systems &mdash; Single, Double, Left/Right Sidelight, Folding Bi-Fold Accordion (2&ndash;12 panels), and Track Sliding Multi-Panel (2&ndash;6 panels) &mdash; with 11 sculptural leaf designs, 4 specialized glass door systems, 8 hardware handle sets, live open-angle kinematics, customizable jamb/casing/sill/kickplate trims, and automatic solid wall-cutting via <b>ArchDoorInWall</b>.
                     </p>
+                    <div class="door-feature-chips">
+                        <span class="door-feature-chip">6 Door Typologies</span>
+                        <span class="door-feature-chip">11 Leaf Panel Styles</span>
+                        <span class="door-feature-chip">4 Glass Systems</span>
+                        <span class="door-feature-chip">8 Handle Assemblies</span>
+                        <span class="door-feature-chip">8 Frame/Leaf + 4 Hardware Finishes</span>
+                        <span class="door-feature-chip">Live Open Swing / Slide / Fold</span>
+                    </div>
+                    <div class="door-specs-grid">
+                        <div class="door-spec-card">
+                            <h6>// 6 Door Systems &amp; Layouts</h6>
+                            <p>Single Door, Double Door, Single + Left Sidelight, Single + Right Sidelight, Folding Bi-Fold / Accordion (Single-Side or Center-Split, 2&ndash;12 leaves), and Sliding Track (Single-Side Bypass or Center-Parting, 2&ndash;6 panels).</p>
+                        </div>
+                        <div class="door-spec-card">
+                            <h6>// 11 Leaf Styles &amp; 4 Glass Modes</h6>
+                            <p>Fluted + Reveals, Flush, Horizontal Reveals, Full-Width Flutes, Shaker Panels, Glass Panel, Diagonal Grooves + Sidelight, Center Vertical Lite + Muntins, Half-Glass 6-Lite, Curved Fluted Zone, Rounded Top Glass; Slim-Frame, Crittall Grid, Cafe Transom, and Frameless Glass.</p>
+                        </div>
+                        <div class="door-spec-card">
+                            <h6>// Hardware, Casing &amp; Trim Control</h6>
+                            <p>Lever + Back Plate, Round Knob, Vertical Pull Bar, Lever + Round Rose, Recessed Flush Pull, D-Pull, T-Bar, and Square Rose + Lock Escutcheon; configurable hinges, kickplate (0&ndash;24&Prime;), sill threshold, casing trim, and wall alignment.</p>
+                        </div>
+                        <div class="door-spec-card">
+                            <h6>// 12 Finishes &amp; Smart Sub-Layers</h6>
+                            <p>Oak, Walnut, White Paint, Black, Light Gray, Natural Pine, Charcoal Gray, Warm Taupe leaves/frames paired with Matte Black, Brushed Steel, Brass, or Chrome hardware &mdash; baked onto <code>DOOR::FRAME</code>, <code>DOOR::PANEL</code>, <code>DOOR::GLASS</code>, and <code>DOOR::HARDWARE</code>.</p>
+                        </div>
+                    </div>
+
+                    <div class="door-showcase-header">
+                        <span class="door-showcase-title-lbl">// Live Rhino Studio Presets Gallery (12 Configurations)</span>
+                        <span class="door-showcase-hint">Click any door render to inspect full-size</span>
+                    </div>
+                    <div class="door-showcase-grid">
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_01_fluted_reveals.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_01_fluted_reveals.png?v=2" alt="Single Fluted and Reveals Entry Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">01. Fluted + Reveals Single Entry</div>
+                                <div class="door-showcase-sub">Single &bull; Style 0 &bull; Oak Frame &amp; Leaf &bull; Matte Black Pull Bar</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_02_double_shaker.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_02_double_shaker.png?v=2" alt="Double Leaf Shaker Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">02. Double Leaf Classic Shaker</div>
+                                <div class="door-showcase-sub">Double &bull; Style 4 &bull; White Paint &bull; Brass Lever &amp; Back Plate</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_03_diagonal_sidelight_l.png?v=3')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_03_diagonal_sidelight_l.png?v=3" alt="Diagonal Grooves Door with Sidelight" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">03. Diagonal Grooves + Sidelight</div>
+                                <div class="door-showcase-sub">Left Sidelight &bull; Style 6 &bull; Warm Taupe &bull; Matte Black Pull Bar</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_04_glass_sidelight_r.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_04_glass_sidelight_r.png?v=2" alt="Glass Panel Door with Sidelight" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">04. Multi-Lite Glass + Sidelight</div>
+                                <div class="door-showcase-sub">Right Sidelight &bull; Style 5 &bull; Light Gray &bull; Brushed Steel D-Pull</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_05_horizontal_reveals.png?v=3')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_05_horizontal_reveals.png?v=3" alt="Horizontal Reveals Entry Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">05. Horizontal Reveals + Lockset</div>
+                                <div class="door-showcase-sub">Single &bull; Style 2 &bull; Oak Frame &amp; Leaf &bull; Sq Rose &amp; Escutcheon</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_06_full_flutes_tbar.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_06_full_flutes_tbar.png?v=2" alt="Full Width Fluted Door with T-Bar" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">06. Full-Width Architectural Flutes</div>
+                                <div class="door-showcase-sub">Single &bull; Style 3 &bull; Walnut Frame &amp; Leaf &bull; Brass T-Bar</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_07_center_lite_muntins.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_07_center_lite_muntins.png?v=2" alt="Center Vertical Lite Door with Kickplate" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">07. Center Vertical Lite + Kickplate</div>
+                                <div class="door-showcase-sub">Single &bull; Style 7 &bull; Charcoal Gray &bull; Brushed Steel 8&Prime; Kickplate</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_08_half_glass_6lite.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_08_half_glass_6lite.png?v=2" alt="Half Glass 6-Lite Shaker Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">08. Half-Glass 6-Lite + Shaker</div>
+                                <div class="door-showcase-sub">Single &bull; Style 8 &bull; Warm Taupe &bull; Brass Round Knob</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_09_curved_fluted.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_09_curved_fluted.png?v=2" alt="Curved Fluted Zone Door with Flush Pull" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">09. Curved Fluted Zone + Flush Pull</div>
+                                <div class="door-showcase-sub">Single &bull; Style 9 &bull; Light Gray &bull; Chrome Recessed Pull</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_10_rounded_top_glass.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_10_rounded_top_glass.png?v=2" alt="Rounded Top Glass Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">10. Rounded Top Glass + Molding</div>
+                                <div class="door-showcase-sub">Single &bull; Style 10 &bull; Oak Frame &amp; Leaf &bull; Brass Lever</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_11_bifold_crittall.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_11_bifold_crittall.png?v=2" alt="Bi-Fold Crittall Steel Grid Patio Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">11. Bi-Fold Accordion Crittall Grid</div>
+                                <div class="door-showcase-sub">Folding Center-Split (4+4) &bull; Charcoal Gray &bull; Matte Black</div>
+                            </div>
+                        </div>
+                        <div class="door-showcase-card" onclick="openLightbox('assets/demo/doors/door_12_sliding_slim_glass.png?v=2')">
+                            <div class="door-showcase-thumb"><img src="assets/demo/doors/door_12_sliding_slim_glass.png?v=2" alt="Center-Parting Slim-Frame Sliding Glass Door" loading="lazy"></div>
+                            <div class="door-showcase-meta">
+                                <div class="door-showcase-name">12. Center-Parting Slim Sliding Glass</div>
+                                <div class="door-showcase-sub">4-Panel Track &bull; Slim-Frame Glass &bull; Light Gray &amp; Steel</div>
+                            </div>
+                        </div>
+                    </div>
+
                     <div class="tutorial-workflow-box">
                         <h5 class="tutorial-hd"><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> // WORKFLOW TUTORIAL:</h5>
                         <ol>
-                            <li>Type <b>ArchDoor</b> in the Rhino command line or click the door icon on the Shalik toolbar.</li>
-                            <li>Click two points in your viewport to define the door opening width and orientation.</li>
-                            <li>Adjust leaf typology (Single / Double / Pivot / Sliding), swing angle, frame width, and glass inserts in the live dialog.</li>
-                            <li>Click <b>Create Door</b> to bake geometry onto organized DOOR sub-layers.</li>
+                            <li>Type <b>ArchDoor</b> (standalone) or <b>ArchDoorInWall</b> (with automatic solid wall Boolean cut) in Rhino.</li>
+                            <li>Click two points in your viewport or on a wall face to define the door opening width and orientation.</li>
+                            <li>Choose system (Single / Double / Sidelight / Folding / Sliding), leaf pattern, handle hardware, finishes, and live open angle.</li>
+                            <li>Click <b>Create Door</b> to bake shared block geometry onto organized <code>DOOR</code> sub-layers.</li>
                         </ol>
                     </div>
                 </div>
