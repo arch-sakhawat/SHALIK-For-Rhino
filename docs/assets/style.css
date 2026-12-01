@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
            ArtCraft-Inspired Design System: High-End Obsidian Studio Aesthetic
            ========================================================================== */
         :root {
@@ -296,6 +296,11 @@ button::-moz-selection, label::-moz-selection {
             filter: none !important;
             box-shadow: none !important;
             object-fit: contain;
+            border: 1px solid rgba(180, 40, 40, 0.16);
+            border-radius: 22px;
+            background: #ffffff;
+            padding: 6px;
+            image-rendering: -webkit-optimize-contrast;
         }
         h1.hero-main-title {
             font-size: 3.2rem;
@@ -517,15 +522,19 @@ button::-moz-selection, label::-moz-selection {
             border-bottom: 1px solid var(--border-line);
             min-height: 480px;
         }
+        .showcase-featured-img {
+            image-rendering: -webkit-optimize-contrast;
+            backface-visibility: hidden;
+            transform: translateZ(0);
+        }
         .showcase-canvas-wrap img {
             width: 100%;
             max-height: 500px;
             object-fit: contain;
             display: block;
-            transition: transform 0.3s ease;
-        }
-        .showcase-card:hover .showcase-canvas-wrap img {
-            transform: scale(1.02);
+            image-rendering: -webkit-optimize-contrast;
+            backface-visibility: hidden;
+            transform: translateZ(0);
         }
         .showcase-footer {
             padding: 24px;
@@ -2257,6 +2266,7 @@ button::-moz-selection, label::-moz-selection {
             border: 1px solid var(--border-line-strong);
             background: #ffffff;
             border-radius: 6px;
+            image-rendering: -webkit-optimize-contrast;
         }
         .lightbox-close-btn {
             position: absolute;
