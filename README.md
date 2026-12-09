@@ -13,8 +13,8 @@
 
 <br />
 
-[![Version](https://img.shields.io/badge/Version-1.1.2.0-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)
-[![Release Date](https://img.shields.io/badge/Updated-November_30%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
+[![Version](https://img.shields.io/badge/Version-1.1.3.0-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe)
+[![Release Date](https://img.shields.io/badge/Updated-December_09%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Rhino Compatibility](https://img.shields.io/badge/Rhino-8_%26_9-red?style=for-the-badge)](https://www.rhino3d.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_x64-lightgrey?style=for-the-badge&logo=windows)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Live Website](https://img.shields.io/badge/Official_Website-Live-orange?style=for-the-badge)](https://arch-sakhawat.github.io/SHALIK-For-Rhino/)
@@ -32,12 +32,12 @@
 
 <br />
 
-### 📥 **[Download Official Installer: Shalik-1.1.1-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)**
-**Version:** `1.1.2.0` • **Update Date:** `December 01, 2026` • **File Size:** `9.55 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
+### 📥 **[Download Official Installer: Shalik-1.1.3-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe)**
+**Version:** `1.1.3.0` • **Update Date:** `December 09, 2026` • **File Size:** `9.78 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
 
 <br />
 
-👉 **[Alternative Direct Mirror Link](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.1-Setup.exe)**  
+👉 **[Alternative Direct Mirror Link](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.3-Setup.exe)**  
 🌐 **[Visit Official Web Page](https://arch-sakhawat.github.io/SHALIK-For-Rhino/)**
 
 </div>
@@ -187,12 +187,12 @@ After sending the money, send the following items via WhatsApp or Email:
 
 ### Step 1: Download
 Download the latest installer directly using either link below:
-- 📥 **[Download Shalik-1.1.1-Setup.exe (Direct GitHub Raw)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe)**
-- 📥 **[Alternative Mirror Link (raw.githubusercontent.com)](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.1-Setup.exe)**
+- 📥 **[Download Shalik-1.1.3-Setup.exe (Direct GitHub Raw)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe)**
+- 📥 **[Alternative Mirror Link (raw.githubusercontent.com)](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.3-Setup.exe)**
 
 ### Step 2: Install
 1. Make sure **Rhino 8 / 9 is closed**.
-2. Double-click `Shalik-1.1.1-Setup.exe`.
+2. Double-click `Shalik-1.1.3-Setup.exe`.
 3. Follow the installation wizard. The installer automatically deploys the plug-in (`Shalik.rhp`), toolbar (`Shalik.rui`), and aliases.
 4. Click **Finish**.
 

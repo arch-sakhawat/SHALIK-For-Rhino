@@ -1,20 +1,20 @@
 {
-    "latest_version":  "1.1.2.0",
+    "latest_version":  "1.1.3.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-01",
-    "file_size_mb":  9.54,
-    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
+    "release_date":  "2026-12-09",
+    "file_size_mb":  9.78,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
-    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.1-Setup.exe",
-    "installer_sha256":  "4C2C82D1D7CED4D3B8C8ABC761065EFAE5D4DA9A9E67A3634FF1C9D4FF12B72A",
-    "installer_sig":  "GRR5/0mw9v1xZK6AbXVqBJV2PWq7zvF/0n1LYbw760JROfBZJWZ+qQx6M+jyZ3I2HOrxd0/ve3CKL1IuPmdmItb4ZTghitTHlkTM6jC9jJpga7kd3wsmEMLFVuYRTzURBPsvYEVuNMdulhN/9at5HI5cPLeIQbpuyn2khzH1wUXvKcArcJM3d8BNbpXrb1NP2HX/suT54Loh/1oLdIs3ZK2drlutnQMIXYqYWzEagQ+gIzLdRvHQqP805vlRPVCIZWy8JbheA0ipKh8LXP9d+OXnhrR0bsIZzzVLGxUa1baxCJMbZ9T3uaoIt5XagQoyp54yGdhLzvUviLgHRPWN5g==",
-    "title":  "Shalik 1.1.2.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe",
+    "installer_sha256":  "BAE2D3FAA15C5B06BFC277AC717896C3BE0ACB15D630F7203182D1D2D1FAC009",
+    "installer_sig":  "R+WeEy9YjCafUob1ZdM91AVuYv2k/h/O+pMZsvEttqJxM5QkvKlnjgaSL0dJ64+8hYi4ynE5coTP6JTZyyiHihTfc/Tc0f3osKwNk23WGostTZw9yWxzMDGXtGYT0pJtfn/nL2KzxmGSxdAMjDFnqSwL6Pt3X4mZm5XyCIOr4vxTwBUo9GAEVlbUxP+//Qym2GoMZL/mVicPtXFke/GKjsnZI9JiSmJBl+Wzv24vAqAF0IXrHRgVWIXQhuZ4xyfUehRTSojd9b5hyeBHUSAPUhq+i3K8QIDqgEQ6YmWu5Ob47kRa2oQQPTVhKgVPFVQsnugNDcVdrqlmIfrOm9z6bQ==",
+    "title":  "Shalik 1.1.3.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
-                      "Added Point-Fixed Spider Glass Curtain Wall (Type 4) with structural glass fins + steel backup + bolted spider fittings",
-                      "Unified all plugin glass layers onto one shared Shalik Glass material with #B5E4FF7E layer color",
-                      "Updated high-resolution developer portrait in About dialog and toolbar profile icon",
-                      "Hardened large-file stability \u0026 far-from-origin precision across C# SmartWall \u0026 all Python generators",
-                      "Added Edit This / Apply This \u0026 Apply For All batch editing for Doors \u0026 Windows \u0026 Railings with native Extrusion geometry"
+                      "Added 7-Day Free Pro Trial (No Credit Card Required) with instant email activation for all 16 generators",
+                      "Rewrote Door, Window, Railing \u0026 Tree generators in native C# with Eto.Forms UI, 20 Door styles, 20 Window types, 12 Railing systems \u0026 curved/gable SmartWall openings",
+                      "Added Modern Exterior Shading devices, upgraded vertical louver blinds \u0026 native Edit This / Apply For All batch editing",
+                      "Hardened plugin security with RSA-2048 PE binary seal, runtime anti-patch protection \u0026 locked script bundle execution",
+                      "Added Rhino Package Manager (Yak) update awareness \u0026 improved large-file stability across Rhino 8 \u0026 9"
                   ]
 }
