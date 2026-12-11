@@ -1,20 +1,20 @@
 {
-    "latest_version":  "1.1.3.0",
+    "latest_version":  "1.1.4.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-09",
-    "file_size_mb":  9.78,
-    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe",
+    "release_date":  "2026-12-11",
+    "file_size_mb":  9.89,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.4-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
-    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.3-Setup.exe",
-    "installer_sha256":  "BAE2D3FAA15C5B06BFC277AC717896C3BE0ACB15D630F7203182D1D2D1FAC009",
-    "installer_sig":  "R+WeEy9YjCafUob1ZdM91AVuYv2k/h/O+pMZsvEttqJxM5QkvKlnjgaSL0dJ64+8hYi4ynE5coTP6JTZyyiHihTfc/Tc0f3osKwNk23WGostTZw9yWxzMDGXtGYT0pJtfn/nL2KzxmGSxdAMjDFnqSwL6Pt3X4mZm5XyCIOr4vxTwBUo9GAEVlbUxP+//Qym2GoMZL/mVicPtXFke/GKjsnZI9JiSmJBl+Wzv24vAqAF0IXrHRgVWIXQhuZ4xyfUehRTSojd9b5hyeBHUSAPUhq+i3K8QIDqgEQ6YmWu5Ob47kRa2oQQPTVhKgVPFVQsnugNDcVdrqlmIfrOm9z6bQ==",
-    "title":  "Shalik 1.1.3.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.4-Setup.exe",
+    "installer_sha256":  "9AADDFC6999B49EA43CF14467AD00B267C1B652C0A0ABCA6952C94FC2A9DDC1D",
+    "installer_sig":  "UIpsDtz0kaIUQ+XQldcMBV0FFfl6w4dthmEzz24Kiz6hUgzeysq6xANtJJa6whoqSH8CoHg/nsHusppLxYB43N7nbs7ZK/DqrtPsOcCBwJIc8vJTEw6cAs3L6ZIVMi54F+YVfb2UrSy4yToVauwmwqN+rnKFT/6Oty90ttIoZ8oa0ooKH2pFNb3nTUdodktPtDrgcM8u3YC+H54c8l3h94ZPmCG1Bp6ryMrWw8nsTtu7jJIdo619OceEuuBqVidu4hbrNsEHNAtZTxmC+PZmbD3Qeytv4yWDWgB/687gwWCdUG90RaDsoXDx/iGLJ+Oj5BIP2yyP3ewXxE+URVK31A==",
+    "title":  "Shalik 1.1.4.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
-                      "Added 7-Day Free Pro Trial (No Credit Card Required) with instant email activation for all 16 generators",
-                      "Rewrote Door, Window, Railing \u0026 Tree generators in native C# with Eto.Forms UI, 20 Door styles, 20 Window types, 12 Railing systems \u0026 curved/gable SmartWall openings",
-                      "Added Modern Exterior Shading devices, upgraded vertical louver blinds \u0026 native Edit This / Apply For All batch editing",
-                      "Hardened plugin security with RSA-2048 PE binary seal, runtime anti-patch protection \u0026 locked script bundle execution",
-                      "Added Rhino Package Manager (Yak) update awareness \u0026 improved large-file stability across Rhino 8 \u0026 9"
+                      "Hardened Rhino 8 \u0026 9 InstanceDefinition table and UserDictionary save safety across Windows, Doors, Railings, Trees, Railways \u0026 Brick Jali (eliminates Failed to write 3dm file instance definition table errors)",
+                      "Added 20 Parametric Brick \u0026 Terracotta Modular Breeze-Block Jali patterns (including smart sub-block instancing, 3D Rain-Hood louvers \u0026 SelectGeometry wall-to-jali conversion)",
+                      "Wired native Shalik Param Arrow Gumball dynamic resizing and clean SmartWall conversion for Brick Jali screens, plus fixed Bi-Fold Window \u0026 Door knuckle overlap kinematics",
+                      "Added Brick Jali toolbar button next to Wall in Shalik.rui toolbar and improved clipping-plane Section Style support",
+                      "Hardened RSA-2048 binary integrity sealing \u0026 seamless auto-update delivery across Rhino 8 \u0026 9"
                   ]
 }
