@@ -1,20 +1,20 @@
-{
-    "latest_version":  "1.1.4.0",
+﻿{
+    "latest_version":  "1.1.5.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-11",
-    "file_size_mb":  9.89,
-    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.4-Setup.exe",
+    "release_date":  "2026-12-14",
+    "file_size_mb":  12.13,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
-    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.4-Setup.exe",
-    "installer_sha256":  "9AADDFC6999B49EA43CF14467AD00B267C1B652C0A0ABCA6952C94FC2A9DDC1D",
-    "installer_sig":  "UIpsDtz0kaIUQ+XQldcMBV0FFfl6w4dthmEzz24Kiz6hUgzeysq6xANtJJa6whoqSH8CoHg/nsHusppLxYB43N7nbs7ZK/DqrtPsOcCBwJIc8vJTEw6cAs3L6ZIVMi54F+YVfb2UrSy4yToVauwmwqN+rnKFT/6Oty90ttIoZ8oa0ooKH2pFNb3nTUdodktPtDrgcM8u3YC+H54c8l3h94ZPmCG1Bp6ryMrWw8nsTtu7jJIdo619OceEuuBqVidu4hbrNsEHNAtZTxmC+PZmbD3Qeytv4yWDWgB/687gwWCdUG90RaDsoXDx/iGLJ+Oj5BIP2yyP3ewXxE+URVK31A==",
-    "title":  "Shalik 1.1.4.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
+    "installer_sha256":  "703ED69CCB14F8B44E12C580EE96C4842C5E0BD46582318D22E7E2451FC76584",
+    "installer_sig":  "npfvj7qAXMjHh3ZaJgNZzVU8NRJ4gWf0w0p6gIj7vLK+jtHNvXR98APHfBb1NWm2wdUD3qp2m+2Krpa2KmFHMZ+XHhKEXO7QrK4bq+GCp91Ooy25CFQOzlJPWkjlAbsCc08qiokmoVtcW3tmVvHNurOHD7xCXXDUnLTWwPeNL+gawmAF/err9raoxGkvVV6qx1/CZkGnWYzobpXKl7pOJnNC/xF9CzfEkGjMInZUDP2kM9H/tKvFFBqCyKWJvI4Jal7ZgjfzKehd22OIYwc8vcFP79obG3AzOQ/rNLjc2scr2nRuEwlvVsOAZCB7zu2FRIVndLRSH+FUernThSlnHQ==",
+    "title":  "Shalik 1.1.5.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
-                      "Hardened Rhino 8 \u0026 9 InstanceDefinition table and UserDictionary save safety across Windows, Doors, Railings, Trees, Railways \u0026 Brick Jali (eliminates Failed to write 3dm file instance definition table errors)",
-                      "Added 20 Parametric Brick \u0026 Terracotta Modular Breeze-Block Jali patterns (including smart sub-block instancing, 3D Rain-Hood louvers \u0026 SelectGeometry wall-to-jali conversion)",
-                      "Wired native Shalik Param Arrow Gumball dynamic resizing and clean SmartWall conversion for Brick Jali screens, plus fixed Bi-Fold Window \u0026 Door knuckle overlap kinematics",
-                      "Added Brick Jali toolbar button next to Wall in Shalik.rui toolbar and improved clipping-plane Section Style support",
+                      "Added 331 real 3D shaded thumbnails across all tool galleries with zero-lag single-Drawable virtualized UI \u0026 compact right-docked windows",
+                      "Converted Road Generator to 100% native C# 5 with batched-mesh GPU preview, multi-road dynamic sync \u0026 Railway Track integration",
+                      "Converted Stair Generator (all 20 stair systems \u0026 IBC code readout) to 100% native C# 5 with integrated C# railings \u0026 param arrows",
+                      "Converted Pitched Roof Generator to 100% native C# 5 with a 2D Weighted Straight Skeleton solver fixing L/T/U/concave polygons, cleaned naming, 16 covers, 15 framing systems \u0026 analytical 2D slicing",
                       "Hardened RSA-2048 binary integrity sealing \u0026 seamless auto-update delivery across Rhino 8 \u0026 9"
                   ]
 }
