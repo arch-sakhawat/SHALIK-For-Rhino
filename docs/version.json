@@ -1,4 +1,4 @@
-﻿{
+{
     "latest_version":  "1.1.5.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
@@ -7,8 +7,8 @@
     "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
     "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
-    "installer_sha256":  "703ED69CCB14F8B44E12C580EE96C4842C5E0BD46582318D22E7E2451FC76584",
-    "installer_sig":  "npfvj7qAXMjHh3ZaJgNZzVU8NRJ4gWf0w0p6gIj7vLK+jtHNvXR98APHfBb1NWm2wdUD3qp2m+2Krpa2KmFHMZ+XHhKEXO7QrK4bq+GCp91Ooy25CFQOzlJPWkjlAbsCc08qiokmoVtcW3tmVvHNurOHD7xCXXDUnLTWwPeNL+gawmAF/err9raoxGkvVV6qx1/CZkGnWYzobpXKl7pOJnNC/xF9CzfEkGjMInZUDP2kM9H/tKvFFBqCyKWJvI4Jal7ZgjfzKehd22OIYwc8vcFP79obG3AzOQ/rNLjc2scr2nRuEwlvVsOAZCB7zu2FRIVndLRSH+FUernThSlnHQ==",
+    "installer_sha256":  "DE3C488EBF53DB1E8EBF06E3CB616A735E24598F18DFA9564AEE9D87DA6F713E",
+    "installer_sig":  "UXYExJirK7OezjFl/89zsJO0Y4u5eUBSFyt+ClARIJp4DPFwty+3shFh/GUeQ8vcBDO/kAAM/fToC3Lvs9xPo8mV+uiwGxFtwXSZ5gZG2qcxBEN/56LkrU3DaBnqI9QEB5RJrKYi+nGVoYZ6QKrV9AynjCh8PUTfUz+dj0GBF6JaLWZ/uiMHpO1CFgEeARd1ThGLx2EIFxh4M3c2WYpOmCOJ4WPO91Mv07DvFEubfLTFDHds/r2JpX1QalgOL7vnGOKT+fOt/xEzaxnmaCMLgMN8gj5+5qADPI3/G+PDBddwvOGc59F/mIP2yz8YMUW9zX4EP2ztEwgGR0fKreHlbA==",
     "title":  "Shalik 1.1.5.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
                       "Added 331 real 3D shaded thumbnails across all tool galleries with zero-lag single-Drawable virtualized UI \u0026 compact right-docked windows",
