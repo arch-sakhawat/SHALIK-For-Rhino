@@ -1,20 +1,20 @@
 {
-    "latest_version":  "1.1.5.0",
+    "latest_version":  "1.1.6.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-14",
-    "file_size_mb":  12.13,
-    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
+    "release_date":  "2026-12-21",
+    "file_size_mb":  11.57,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.6-Setup.exe",
     "bundle_url":  "https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/updates/ShalikScripts.bundle",
-    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe",
-    "installer_sha256":  "8BF1ED57DF3CA8A3D50BF4900770832D320DA364C5A0B4CEA576336A98502390",
-    "installer_sig":  "u/qIkp+T2U9Fdr+oxGtjeK0n3rAV1MZ1Z+9JNzZcRlZY7MRkO30S08EwPVJ1tDUuSpgdbuXlFAJQgQMzvHFhzOEqs6BhmC0sHhURkSqqDHhm6vK8Tf7hpYpXLBAW15hiCV5CZypOGb3vUxH3oNUz5grIrLsA21bWQWHb15nNlNpfpr0cuM/yLqBTgszb0M+lW0jiHCfsCeQar/7byzGbdlCgsOC0qXbmGjFJT4bTLfVrRQCMRNMGSTZh6pwPSrsjmC3umjmrDXcDANpNpjJ+aFZdgDpUJQpn3kg1H2e95k54xskEwX/kLZMdiS8Y+eM0Bh2NyE3nAEv80HYWCUN4hA==",
-    "title":  "Shalik 1.1.5.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.6-Setup.exe",
+    "installer_sha256":  "045810B0DEE28D8A0C3D628979FE315AD0E5C39C88F5499C9EE45FAE63EF3567",
+    "installer_sig":  "fOXEJNmZmLfgLXRQpai7Pcz/3nVuduh5BWGX7mijrrh/zI9JKK/fAp4D01LQRTp2QoUiA63qpaXNs2s8BqrqJ8CZKetnP1p8O49alq5iWeF6TNlz6QEbwBwdkVXTGmspZ5BUYym/Xdf8t5LsQCx67UTRuy8vnWINEZS3hjyFcY2RJEAnXXLV2pRhJRDFLI3Di3OgB/TcME/YyciHsoejoX37U0IkA5Dp6H6kKGasWns5r0CbYG63hROdlTadIwUCFTo3Ik3LZKaHyjbnJB91VYNnmqe8CG8b/l8XWCjleSzTPf3rw6BwEPoY6RBmW6YpdrKBHaS+6hrFYJ/mG4clOg==",
+    "title":  "Shalik 1.1.6.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
-                      "Added 331 real 3D shaded thumbnails across all tool galleries with zero-lag single-Drawable virtualized UI \u0026 compact right-docked windows",
-                      "Converted Road Generator to 100% native C# 5 with batched-mesh GPU preview, multi-road dynamic sync \u0026 Railway Track integration",
-                      "Converted Stair Generator (all 20 stair systems \u0026 IBC code readout) to 100% native C# 5 with integrated C# railings \u0026 param arrows",
-                      "Converted Pitched Roof Generator to 100% native C# 5 with a 2D Weighted Straight Skeleton solver fixing L/T/U/concave polygons, cleaned naming, 16 covers, 15 framing systems \u0026 analytical 2D slicing",
-                      "Hardened RSA-2048 binary integrity sealing \u0026 seamless auto-update delivery across Rhino 8 \u0026 9"
+                      "100% Native C# 5 Suite: completed full migration of all 16+ architectural generators (zero Python dependencies)",
+                      "New Smart Slab Generator with curvilinear/freeform slab support, interactive pause/resume toggle, and live wall/curtain-wall syncing",
+                      "Full 3D Complex Slab & Curved/Twisted/Folded Roof conforming for both Smart Walls and all Curtain Wall styles (Standard, SSG, Fins, Louvers, Spider Glass)",
+                      "Multi-core parallel Boolean trimming, shared slab cutter caching, and single-redraw batching for 3x-6x faster slab updates",
+                      "Added non-blocking Top-Center Live Progress HUD (0%-100% + Cancel) & Rhino StatusBar meter for heavy slab, curtain wall, brick jali & tree operations"
                   ]
 }
