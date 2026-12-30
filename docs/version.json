@@ -1,18 +1,20 @@
 {
-    "latest_version":  "1.1.7.0",
+    "latest_version":  "1.1.8.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-27",
-    "file_size_mb":  14.69,
-    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.7-Setup.exe",
-    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.7-Setup.exe",
-    "installer_sha256":  "343477D2A72B764011BC1A26ACA83AFA543350B5FDFFC81A2AD6ABD29B8FC514",
-    "installer_sig":  "kqximmF+PeStUxDMO/H5ZIVzqjtPiMHhENreH0cHLidr081oSVrHXmIfAnbz34hKAg4MYt5zatSq45W7PphPHDKp7ax9CwTsaYNMscQ2YYZIY1qHqByCHtscnBoWxZSEoRYyPf7XtiDRtzFpt8ggPN8Dojmcz2rXjRBSAzIozRoifdkQwbUzGFCs4rXDizvHC8vBlTsFvXbu+O2/9Gh9Psv3IahWOrgqzzVstvxZNnOYrFUazdpW2cJtsCaWGAWvUrANGZQ8lECtY5reowpSuCIWkgsCp0+bZbYCuwUevEvo/zz8//JV9dPNkf/2uTbv4nhYq2qRnWf+1KjNMyNvbg==",
-    "title":  "Shalik 1.1.7.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
+    "release_date":  "2026-12-30",
+    "file_size_mb":  13.76,
+    "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe",
+    "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe",
+    "installer_sha256":  "3832A5F5A2B944965A6C415E9509825686CFE7F280221DF34BEE1E47D31BA270",
+    "installer_sig":  "LF2HChXu1Q6MKxuuNiGobnsh2JpwJ10wfRa5pn9y5TcTW6aOmSTIh1sob74kfPUvvQgHMx9k6WmyVmxIIk0l8F14tm4roBPfs8fUMOzUVojoGtBDW75/2kFpygaTzvQSlcEC6rlmjnkCUzfki9Y6wpPsatMWas4fP8mPTW1nbJILut5wT0nrml2Auvh/Y3qHZjFk2t8ZDlnCo16k4hiwB0V4AxGODjzsEFdigng6xSwODK0VRZslI2P6Rur9NmAWzS8vW820aLE2EFMbmeGtyO7ONqJaOqn/8fSkutIBrvYIheHhXqxx8/R2qPJVqlsAZbY/VAKYqghUQxFFa5Ztmg==",
+    "title":  "Shalik 1.1.8.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
-                      "Unified Dual-Path Software Updater: both Rhino Package Manager (Yak) and .exe installs now receive automatic update notifications with 1-click Package Manager launch AND verified .exe Download \u0026 Install options",
-                      "Fixed Door and Window auto-cut host syncing when using Rhino Align, Middle Align, and transform tools alongside Gumball, Move, and Copy",
-                      "Updated Rhino Package Manager manifest and Food4Rhino metadata with 7-Day Free Pro Trial and official website links",
-                      "Full 100% Native C# 5 Suite for Rhino 8 \u0026 9: Smart Wall (Free Forever), Smart Slab curved roof conforming, and 17+ parametric architectural generators"
-                  ]
+                      "Buy a license without leaving Rhino: choose a plan, verify your email with a 6-digit code and send the order. A 7-day trial starts at once if this computer has not used one",
+                      "New Lifetime Student plan (1,500 BDT), 12 Months Student now 1,000 BDT, Commercial Studio is now a lifetime license",
+                      "Machine ID is now tied to the motherboard and processor, so Windows updates no longer change it",
+                      "Stronger license protection and clearer License window"
+                  ],
+    "installer_size_bytes":  14430903,
+    "manifest_sig":  "WeZcM4YeiLgG5QAn2MOFarP/16DankLsLR2PQDd68/GUMO6ZH94V3DueO/B9+qZtBR6Rm1qmwXXvAx6iGZDypvGzXz07MqWYfHzOUHbg6ABjOubSTFh0JcAM1P2tGyUd6kIY05X65BJ3do2VIty78xDQfRbGzVv9LjW3U0/FCWXoZbN44g0CYwYICfJUfru+ANymxm3h04iJMuX+n5OTjs+Tz/BHfJ4ojY1t0L42PSsdu84nNOAKlf1zSnholwdBr+7rI22Atn2UR2CZHGABEQy2f3FYX692PbSaJELT9PW0DuBYMgRE1YN7nG+gIYvONbKzdLbC43m2U94rCtb7gQ=="
 }

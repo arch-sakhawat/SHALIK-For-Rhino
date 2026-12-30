@@ -140,11 +140,12 @@ High-fidelity parametric geometry rendered directly in Rhinoceros 8 with the int
 | :---: | :---: | :---: | :--- |
 | **1 Month** | **30 Days** | **500 ৳** | Complete access to all 15 architectural generators + updates |
 | **6 Months** | **180 Days** | **800 ৳** | Complete access to all 15 architectural generators + updates |
-| **12 Months (1 Year)** | **365 Days** | **1,500 ৳** | Best value: Full suite access, prioritized support & all updates |
+| **12 Months (1 Year)** | **365 Days** | **1,000 ৳** | Full suite access for a full year, prioritized support & all updates |
+| **Lifetime Student** | **Never expires** | **1,500 ৳** | Best value: Pay once. Study use only, not for paid client work |
 
 ### 🏢 Commercial & Professional Licenses
-- Commercial practitioners, architectural studios, visualization firms, and corporate entities will be charged **regular commercial prices**.
-- To obtain a commercial quotation or enterprise volume licensing, please contact directly via [**WhatsApp (+8801521776439)**](https://wa.me/8801521776439) or [**Email (arch.sakhawat@gmail.com)**](mailto:arch.sakhawat@gmail.com).
+- **Commercial Studio: 5,000 ৳ ($50), lifetime.** For architects, studios, visualization firms and companies. Includes paid client work.
+- For several computers or a quotation, please contact directly via [**WhatsApp (+8801521776439)**](https://wa.me/8801521776439) or [**Email (arch.sakhawat@gmail.com)**](mailto:arch.sakhawat@gmail.com).
 
 ---
 
@@ -154,12 +155,15 @@ Follow these simple steps to purchase and activate your license:
 
 ### Step 1: Send Money via bKash
 - **bKash Personal Number:** `01750955823`
-- Send the exact amount for your chosen plan (**500 Taka**, **800 Taka**, or **1500 Taka** for students; or agreed commercial fee).
+- Send the exact amount for your chosen plan (**500**, **800**, **1,000** or **1,500 Taka** for students; **5,000 Taka** for Commercial Studio).
 
-### Step 2: Send Verification Documents (Mandatory)
+### Step 2: Send Your Order From Rhino
+Run `_ShalikLicense`, click **Buy Now**, fill in the form, verify your email with the 6-digit code and click **Submit order**. Your Machine ID is sent automatically, and if this computer has not used the free trial yet, a 7-day trial starts at once.
+
+### Step 3: Send Verification Documents (Students, or if you did not order from Rhino)
 After sending the money, send the following items via WhatsApp or Email:
 1. 📸 **Payment Proof**: bKash payment screenshot or TrxID.
-2. 💻 **Machine ID**: Copied from Rhino 8 (`SHLK-XXXX-XXXX-XXXX-XXXX`).
+2. 💻 **Machine ID**: Copied from Rhino 8 (`SHLK-XXXX-XXXX-XXXX`).
 3. 🎓 **Proof of Student Status (Mandatory)**: Clear photo of your valid Student ID card.
 
 - 💬 **WhatsApp:** [**+8801521776439**](https://wa.me/8801521776439) (`01521776439`)

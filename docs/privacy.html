@@ -33,25 +33,31 @@
 
 <main class="policy-wrap">
     <h1>Privacy Policy</h1>
-    <div class="policy-meta">Effective Date: December 14, 2026 &bull; Shalik for Rhino 8 &amp; 9</div>
+    <div class="policy-meta">Effective Date: December 29, 2026 &bull; Shalik for Rhino 8 &amp; 9</div>
 
     <h2>1. Information We Collect</h2>
-    <p>When you activate a 7-day free trial or purchase a license for <strong>Shalik for Rhino 8 &amp; 9</strong>, we collect only the minimum information needed to issue and verify your license: your email address, hardware-derived Machine ID, and plugin version/telemetry status.</p>
+    <p><strong>Shalik for Rhino 8 &amp; 9</strong> separates license verification from optional usage analytics:</p>
+    <ul>
+        <li><strong>License &amp; Trial Verification (required for Pro / Trial):</strong> hardware-derived Machine ID (<code>SHLK-XXXX-XXXX-XXXX</code>), a hashed session fingerprint (derived from system volume serial, Windows install date, MachineGuid, computer name, and user name) to prevent VM cloning and trial abuse, license plan, expiry date, key ID, Rhino version, and (for trials) your verified email address. The Machine ID is a one-way code made from the motherboard and processor identity.</li>
+        <li><strong>Orders placed from the Buy Now window:</strong> your name, verified email address, chosen plan, payment method, the mobile number you paid from, the transaction ID, your optional WhatsApp number, your university and semester (student plans only), and the Machine ID.</li>
+        <li><strong>Optional Usage Analytics (opt-out available):</strong> client label, last tool used, session duration in minutes, and periodic check-ins (about every 30 minutes while Rhino is open). During installation, free users are not pinged if you uncheck the analytics option, and you can toggle analytics off anytime inside the <em>Shalik License</em> dialog.</li>
+    </ul>
 
     <h2>2. Payment Processing</h2>
-    <p>We do not store credit card numbers or banking details on our servers. All international card and PayPal payments are processed securely by our Merchant of Record (Paddle) in accordance with PCI-DSS standards.</p>
+    <p>We do not store credit card numbers or banking details on our servers. For bKash/Nagad orders we store only the mobile number and transaction ID you enter, to match your payment. Orders are sent from the plugin, by email or by WhatsApp; any card/PayPal checkout is handled by the respective payment provider under PCI-DSS standards.</p>
 
-    <h2>3. How We Use Information</h2>
+    <h2>3. How We Use Information &amp; Storage</h2>
     <ul>
-        <li>To activate, verify, and deliver your Shalik license key and trial status.</li>
-        <li>To notify you of software updates and respond to technical support requests.</li>
+        <li>To activate, verify, and protect your Shalik license key and 7-day free trial status (including one-time email verification codes).</li>
+        <li>To notify you of signed software updates and respond to technical support requests.</li>
+        <li>License and telemetry records are transmitted over HTTPS and stored in a private Google Sheets backend controlled solely by the developer (Sakhawat Hosen Sumon).</li>
     </ul>
 
     <h2>4. Data Sharing &amp; Retention</h2>
-    <p>We never sell or rent your personal data. Information is only shared with our payment processor (Paddle) as required to complete your transaction and comply with tax laws.</p>
+    <p>We never sell or rent your personal data. Trial and license records are retained for the duration of your license/trial plus up to 24 months for fraud prevention and support, or deleted earlier upon verified request.</p>
 
-    <h2>5. Contact</h2>
-    <p>For privacy questions or data deletion requests, email <a href="mailto:arch.sakhawat@gmail.com">arch.sakhawat@gmail.com</a>.</p>
+    <h2>5. Your Choices &amp; Contact</h2>
+    <p>You can opt out of usage analytics during setup or in the License dialog inside Rhino (only minimal license verification check-ins remain for active Pro/Trial users). For privacy questions or data deletion requests, email <a href="mailto:arch.sakhawat@gmail.com">arch.sakhawat@gmail.com</a>.</p>
 </main>
 
 <footer class="site-footer">

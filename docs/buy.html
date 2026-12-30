@@ -136,21 +136,25 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             Select License Plan Amount:
         </div>
         <div class="pricing-quick-picker" id="plan-picker">
-            <div class="price-pill-option" data-plan="1month" onclick="selectPlan('1month', '1 Month Student (500 ৳)')">
+            <div class="price-pill-option" data-plan="1month" onclick="selectPlan('1month', '1 Month Student (500 ৳ / $5)')">
                 <div class="pill-tier-name">1 Month Student</div>
-                <div class="pill-tier-cost">500 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($5)</span></div>
+                <div class="pill-tier-cost">500 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($5 USD)</span></div>
             </div>
-            <div class="price-pill-option" data-plan="6months" onclick="selectPlan('6months', '6 Months Student (800 ৳)')">
+            <div class="price-pill-option" data-plan="6months" onclick="selectPlan('6months', '6 Months Student (800 ৳ / $8)')">
                 <div class="pill-tier-name">6 Months Student</div>
-                <div class="pill-tier-cost">800 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($8)</span></div>
+                <div class="pill-tier-cost">800 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($8 USD)</span></div>
             </div>
-            <div class="price-pill-option active" data-plan="1year" onclick="selectPlan('1year', '12 Months Student (1,500 ৳)')">
-                <div class="pill-tier-name">12 Months (Best Value)</div>
-                <div class="pill-tier-cost">1,500 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($15)</span></div>
+            <div class="price-pill-option" data-plan="1year" onclick="selectPlan('1year', '12 Months Student (1,200 ৳ / $10)')">
+                <div class="pill-tier-name">1 Year Student Offer</div>
+                <div class="pill-tier-cost">1,200 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($10 USD)</span></div>
             </div>
-            <div class="price-pill-option" data-plan="commercial" onclick="selectPlan('commercial', 'Commercial Studio (5,000 ৳)')">
-                <div class="pill-tier-name">Commercial Studio</div>
-                <div class="pill-tier-cost">5,000 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($50)</span></div>
+            <div class="price-pill-option active" data-plan="lifetime" onclick="selectPlan('lifetime', 'Lifetime Student (1,500 ৳ / $15)')">
+                <div class="pill-tier-name">Lifetime Student Offer</div>
+                <div class="pill-tier-cost">1,500 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($15 USD)</span></div>
+            </div>
+            <div class="price-pill-option" data-plan="commercial" onclick="selectPlan('commercial', 'Commercial Studio (5,000 ৳ / $50)')">
+                <div class="pill-tier-name">Commercial Studio (Lifetime)</div>
+                <div class="pill-tier-cost">5,000 ৳ <span style="font-size: 0.75rem; font-weight: normal; color: var(--ink-secondary);">($50 USD)</span></div>
             </div>
         </div>
 
@@ -159,13 +163,13 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             <div class="inst-step-item">
                 <div class="inst-step-num">1</div>
                 <div class="inst-step-text">
-                    Open your <b>bKash App</b> and select <b>Send Money</b>. Enter the personal number <b>01750955823</b>.
+                    Open your <b>bKash App</b> (or <b>Nagad</b>) and select <b>Send Money</b>. Enter the personal number <b>01750955823</b>. <i>(International buyers in USD: message on WhatsApp/Email for payment details.)</i>
                 </div>
             </div>
             <div class="inst-step-item">
                 <div class="inst-step-num">2</div>
                 <div class="inst-step-text">
-                    Enter the exact amount for your plan (<b>500 ৳</b>, <b>800 ৳</b>, <b>1,500 ৳</b>, or <b>5,000 ৳</b>). Use Reference: <b>SHALIK</b>.
+                    Enter the exact amount for your plan: <b>500 ৳ ($5)</b>, <b>800 ৳ ($8)</b>, <b>1,200 ৳ ($10)</b>, <b>1,500 ৳ ($15)</b>, or <b>5,000 ৳ ($50)</b>. Use Reference: <b>SHALIK</b>.
                 </div>
             </div>
             <div class="inst-step-item">
@@ -225,10 +229,11 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                 <div class="form-group">
                     <label for="order-plan">License Plan <span class="req">*</span></label>
                     <select id="order-plan" name="plan" required onchange="syncPickerFromSelect(this.value)">
-                        <option value="12 Months Student (1,500 ৳)" selected>12 Months Student — 1,500 ৳ (Best Value)</option>
-                        <option value="6 Months Student (800 ৳)">6 Months Student — 800 ৳</option>
-                        <option value="1 Month Student (500 ৳)">1 Month Student — 500 ৳</option>
-                        <option value="Commercial Studio (5,000 ৳)">Commercial Studio — 5,000 ৳</option>
+                        <option value="Lifetime Student (1,500 ৳ / $15)" selected>Lifetime Student Offer — 1,500 ৳ ($15 USD)</option>
+                        <option value="12 Months Student (1,200 ৳ / $10)">1 Year Student Offer — 1,200 ৳ ($10 USD)</option>
+                        <option value="6 Months Student (800 ৳ / $8)">6 Months Student — 800 ৳ ($8 USD)</option>
+                        <option value="1 Month Student (500 ৳ / $5)">1 Month Student — 500 ৳ ($5 USD)</option>
+                        <option value="Commercial Studio (5,000 ৳ / $50)">Commercial Studio (Lifetime) — 5,000 ৳ ($50 USD)</option>
                     </select>
                 </div>
             </div>
@@ -236,7 +241,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             <div class="form-row-2">
                 <div class="form-group">
                     <label for="order-machine-id">Rhino Machine ID <span class="req">*</span></label>
-                    <input type="text" id="order-machine-id" name="machine_id" required placeholder="e.g. 4F8A-92B1-C34E-00FF">
+                    <input type="text" id="order-machine-id" name="machine_id" required placeholder="e.g. SHLK-4F8A-92B1-C34E">
                     <span class="field-hint">Run <code>_ShalikLicense</code> in Rhino 8 or 9 to copy ID</span>
                 </div>
                 <div class="form-group">
@@ -319,7 +324,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         var pills = document.querySelectorAll(".price-pill-option");
         pills.forEach(function(p) { p.classList.remove("active"); });
 
-        var key = "1year";
+        var key = "lifetime";
         if (val.indexOf("1 Month") !== -1) key = "1month";
         else if (val.indexOf("6 Months") !== -1) key = "6months";
         else if (val.indexOf("12 Months") !== -1) key = "1year";
@@ -335,10 +340,11 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         var params = new URLSearchParams(window.location.search);
         var p = params.get("plan");
         if (p) {
-            if (p === "1month") selectPlan('1month', '1 Month Student (500 ৳)');
-            else if (p === "6months") selectPlan('6months', '6 Months Student (800 ৳)');
-            else if (p === "1year" || p === "12months") selectPlan('1year', '12 Months Student (1,500 ৳)');
-            else if (p === "commercial") selectPlan('commercial', 'Commercial Studio (5,000 ৳)');
+            if (p === "1month") selectPlan('1month', '1 Month Student (500 ৳ / $5)');
+            else if (p === "6months") selectPlan('6months', '6 Months Student (800 ৳ / $8)');
+            else if (p === "1year" || p === "12months") selectPlan('1year', '12 Months Student (1,200 ৳ / $10)');
+            else if (p === "lifetime") selectPlan('lifetime', 'Lifetime Student (1,500 ৳ / $15)');
+            else if (p === "commercial") selectPlan('commercial', 'Commercial Studio (5,000 ৳ / $50)');
         }
     })();
 
@@ -426,13 +432,31 @@ notesDisplay + "\n\n" +
 
         var data = buildOrderEmailData();
 
+        var ok = window.confirm(
+            "Your order details (including payment phone number, TrxID, and Machine ID) will be included in the Gmail link, which may remain in your browser history.\n\nContinue to Gmail?"
+        );
+        if (!ok) return;
+
         btnText.innerText = "Opening in Gmail...";
         statusAlert.className = "form-status-alert success";
         statusAlert.style.display = "block";
-        statusAlert.innerHTML = "<b>✓ Official License Request Formatted!</b><br>Opening your Gmail compose window now with all necessary details pre-filled. Simply click <b>'Send'</b> in Gmail.<br><br>" +
-            "<a href='" + data.gmailUrl + "' class='btn-artcraft-outline' style='display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; background: #ffffff; border-color: var(--accent-red); color: var(--accent-red); font-weight: 700; text-decoration: none; padding: 8px 18px; border-radius: 6px;'>" +
-            "<svg width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z'></path><polyline points='22,6 12,13 2,6'></polyline></svg>" +
-            "Click Here If Gmail Did Not Open Automatically</a>";
+        while (statusAlert.firstChild) statusAlert.removeChild(statusAlert.firstChild);
+
+        var titleEl = document.createElement("b");
+        titleEl.textContent = "✓ Official License Request Formatted!";
+        statusAlert.appendChild(titleEl);
+        statusAlert.appendChild(document.createElement("br"));
+        statusAlert.appendChild(document.createTextNode("Opening your Gmail compose window now with all necessary details pre-filled. Simply click Send in Gmail."));
+        statusAlert.appendChild(document.createElement("br"));
+        statusAlert.appendChild(document.createElement("br"));
+
+        var linkEl = document.createElement("a");
+        linkEl.href = data.gmailUrl;
+        linkEl.className = "btn-artcraft-outline";
+        linkEl.rel = "noopener noreferrer";
+        linkEl.style.cssText = "display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; background: #ffffff; border-color: var(--accent-red); color: var(--accent-red); font-weight: 700; text-decoration: none; padding: 8px 18px; border-radius: 6px;";
+        linkEl.textContent = "Click Here If Gmail Did Not Open Automatically";
+        statusAlert.appendChild(linkEl);
 
         // Direct redirection to user's Gmail with pre-filled official format
         window.location.href = data.gmailUrl;

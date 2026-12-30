@@ -376,23 +376,25 @@ button::-moz-selection, label::-moz-selection {
             fill: #e53935;
         }
         .btn-artcraft-solid {
-            background: #ffffff;
-            color: #000000;
+            background: var(--accent-red, #e53935);
+            color: #ffffff;
             font-weight: 700;
             font-size: 1.05rem;
             padding: 14px 30px;
+            border: none;
             border-radius: 8px;
             text-decoration: none;
+            cursor: pointer;
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            box-shadow: 0 4px 20px rgba(255,255,255,0.15);
+            box-shadow: 0 4px 16px rgba(229, 57, 53, 0.25);
             transition: all 0.2s ease;
         }
         .btn-artcraft-solid:hover {
-            background: #e6e6eb;
+            background: #c62828;
             transform: translateY(-2px);
-            box-shadow: 0 6px 25px rgba(255,255,255,0.25);
+            box-shadow: 0 6px 22px rgba(229, 57, 53, 0.36);
         }
         .btn-artcraft-whatsapp {
             background: #f0fdf4;
@@ -1005,10 +1007,12 @@ button::-moz-selection, label::-moz-selection {
 
         .tier-cards-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(4, 1fr);
             gap: 24px;
             margin-bottom: 24px;
         }
+        @media (max-width: 1100px) { .tier-cards-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 640px) { .tier-cards-grid { grid-template-columns: 1fr; } }
         .tier-card {
             background: #ffffff !important;
             border: 1px solid var(--border-line);
