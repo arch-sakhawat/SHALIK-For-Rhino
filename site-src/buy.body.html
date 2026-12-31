@@ -1,0 +1,52 @@
+<main class="cat-wrap guide">
+<header><h1>Buy Shalik</h1>
+<p class="cat-lead">You order from inside Rhino. The Buy Now window sends your payment details and this computer's Machine ID together, and your license key arrives by email within 24 hours.</p>
+<p><a class="cat-btn" href="index.html#top">No Shalik yet? Download it first</a></p></header>
+
+<section class="guide-step"><b>1</b><div><h2>Open Buy Now in Rhino</h2>
+<p>Run <code>ShalikLicense</code> in the Rhino command line, then click <strong>Buy Now</strong>.</p></div></section>
+
+<section class="guide-step"><b>2</b><div><h2>Choose your plan</h2>
+<div class="plans" role="radiogroup" aria-label="Plans">
+<label><input type="radio" name="plan" value="1month" data-bdt="500" data-usd="5"><span><strong>1 Month Student</strong><small>30 days, study use only</small></span><em>500 Tk / $5</em></label>
+<label><input type="radio" name="plan" value="6months" data-bdt="800" data-usd="8"><span><strong>6 Months Student</strong><small>180 days, study use only</small></span><em>800 Tk / $8</em></label>
+<label><input type="radio" name="plan" value="1year" data-bdt="1,000" data-usd="10"><span><strong>12 Months Student</strong><small>365 days, study use only</small></span><em>1,000 Tk / $10</em></label>
+<label><input type="radio" name="plan" value="lifetime" data-bdt="1,500" data-usd="15" checked><span><strong>Lifetime Student</strong><small>Never expires, study use only, no paid work</small></span><em>1,500 Tk / $15</em></label>
+<label><input type="radio" name="plan" value="commercial" data-bdt="5,000" data-usd="50"><span><strong>Commercial Studio</strong><small>Lifetime, includes paid client and studio work</small></span><em>5,000 Tk / $50</em></label>
+</div></div></section>
+
+<section class="guide-step"><b>3</b><div><h2>Send the money</h2>
+<div class="pay"><img src="assets/bangla-qr.svg" alt="Bangla QR code for paying with bKash, Nagad or a bank app" width="240" height="240">
+<div><p class="pay-amount"><span id="amt">1,500</span> &#2547;</p>
+<p>Scan the QR code with bKash, Nagad or your bank app and type this exact amount. Or use <strong>Send Money</strong> to this number:</p>
+<div class="pay-num"><span id="num">01750955823</span><button type="button" id="copy">Copy number</button></div></div></div>
+<p style="margin-top:16px">Keep the transaction ID (TrxID). You need it in the next step. Paying in USD from outside Bangladesh? <a href="https://wa.me/8801521776439" target="_blank" rel="noopener">Message us on WhatsApp</a> or <a href="mailto:arch.sakhawat@gmail.com">email us</a> first.</p></div></section>
+
+<section class="guide-step"><b>4</b><div><h2>Fill in your payment details</h2>
+<ul><li>Full name</li><li>University name and current semester, for student plans</li><li>How you paid: bKash, Nagad or another app</li><li>The mobile number you paid from</li><li>Transaction ID (TrxID)</li><li>WhatsApp number, if you want to add one</li></ul>
+<p>Your Machine ID is added for you.</p></div></section>
+
+<section class="guide-step"><b>5</b><div><h2>Verify your email and submit</h2>
+<p>Type your email and click <strong>Send code</strong>. Enter the 6-digit code from your inbox, then click <strong>Submit order</strong>. The code works for 10 minutes. If you do not see it, check your Spam folder.</p>
+<p>You get an order number at once. If this computer has not used the free trial yet, a 7-day trial starts, so you can work while you wait.</p></div></section>
+
+<section class="guide-step"><b>6</b><div><h2>Paste your license key</h2>
+<p>After we check the payment, your key comes to the same email within 24 hours. Run <code>ShalikLicense</code> again, paste the key and activate.</p></div></section>
+
+<section class="guide-step"><b aria-hidden="true">?</b><div><h2>Need help?</h2>
+<p>If the order does not go through, do not pay again. Send us your TrxID on <a href="https://wa.me/8801521776439" target="_blank" rel="noopener">WhatsApp (+8801521776439)</a> or at <a href="mailto:arch.sakhawat@gmail.com">arch.sakhawat@gmail.com</a>.</p>
+<p>Want to try it first? Every new computer gets one free 7-day trial, started from the license window with an email code. See also the <a href="refund.html">Refund Policy</a> and <a href="terms.html">Terms of Service</a>.</p></div></section>
+<script>
+(function(){
+  var amt=document.getElementById('amt'),r=document.querySelectorAll('input[name=plan]');
+  function set(){r.forEach(function(x){if(x.checked)amt.textContent=x.dataset.bdt;});}
+  var p=new URLSearchParams(location.search).get('plan');
+  r.forEach(function(x){if(x.value===p)x.checked=true;x.addEventListener('change',set);});set();
+  var c=document.getElementById('copy');
+  c.addEventListener('click',function(){
+    var done=function(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy number';},2000);};
+    if(navigator.clipboard)navigator.clipboard.writeText('01750955823').then(done,sel);else sel();
+    function sel(){var g=getSelection(),n=document.createRange();n.selectNodeContents(document.getElementById('num'));g.removeAllRanges();g.addRange(n);}
+  });
+})();
+</script>

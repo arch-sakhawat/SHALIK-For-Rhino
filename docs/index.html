@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 /* Custom Text Selection Highlight (Vibrant Orange #ff8400 with Crisp Black Text) */
 ::selection { background: #ff8400; background-color: #ff8400; color: #000000; }
@@ -20,8 +22,6 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
     background: #ff8400; background-color: #ff8400; color: #000000;
 }
 </style>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <title>Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architectural Modeling Suite & BIM Tools</title>
     
@@ -45,14 +45,14 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
     <meta property="og:url" content="https://shalik-rhino.vercel.app/">
     <meta property="og:title" content="Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architectural Suite & BIM Generator">
     <meta property="og:description" content="Generate parametric doors, windows, stairs, railings, and structural frames in Rhino 8 &amp; 9 in seconds with real-time viewport feedback. Created by Sakhawat Hosen Sumon.">
-    <meta property="og:image" content="https://shalik-rhino.vercel.app/assets/icon.png">
+    <meta property="og:image" content="https://shalik-rhino.vercel.app/assets/web/suite.webp">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://shalik-rhino.vercel.app/">
     <meta name="twitter:title" content="Shalik for Rhino 8 &amp; 9 &mdash; Parametric Architecture Generator">
-    <meta name="twitter:description" content="Parametric Architectural Modeling Suite for McNeel Rhinoceros 8 &amp; 9. Interactive live preview, IBC/EN code compliance, and instant wall cuts.">
-    <meta name="twitter:image" content="https://shalik-rhino.vercel.app/assets/icon.png">
+    <meta name="twitter:description" content="Parametric Architectural Modeling Suite for McNeel Rhinoceros 8 &amp; 9. Live preview, double-click editing and automatic wall openings.">
+    <meta name="twitter:image" content="https://shalik-rhino.vercel.app/assets/web/suite.webp">
 
     <link rel="icon" type="image/x-icon" href="assets/setup.ico">
 
@@ -71,9 +71,9 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
       "applicationCategory": "DesignApplication",
       "applicationSubCategory": "CAD Architectural 3D Modeling Plug-in",
       "softwareVersion": "1.1.8.0",
-      "datePublished": "2026-12-14",
+      "datePublished": "2026-12-31",
       "downloadUrl": "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe",
-      "fileSize": "12.13MB",
+      "fileSize": "13.77MB",
       "author": {
         "@type": "Person",
         "name": "Sakhawat Hosen Sumon",
@@ -94,6 +94,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 
     <!-- Shared External Obsidian Stylesheet (Cache-Busted) -->
     <link rel="stylesheet" href="assets/style.css?v=20261201-transparent-logo">
+    <link rel="stylesheet" href="assets/catalog.css?v=20261231">
     <style>
         /* Permanently remove "Move mouse to inspect" floating pill */
         .zoom-indicator-pill {
@@ -101,23 +102,6 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             visibility: hidden !important;
             opacity: 0 !important;
             pointer-events: none !important;
-        }
-        /* Hide default browser scrollbar completely - only custom ArtCraft ruler HUD acts as sidebar */
-        html {
-            overflow-y: scroll !important;
-            scrollbar-width: none !important;
-            -ms-overflow-style: none !important;
-        }
-        html::-webkit-scrollbar,
-        body::-webkit-scrollbar {
-            display: none !important;
-            width: 0 !important;
-            height: 0 !important;
-            background: transparent !important;
-        }
-        body {
-            scrollbar-width: none !important;
-            -ms-overflow-style: none !important;
         }
         /* Force-disable any background grid or pseudo-element overlays */
         body::before, body::after, html::before, html::after {
@@ -278,7 +262,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 <!-- Navigation Bar with Top-Right "BUY IT NOW" CTA Button -->
 <nav class="site-nav">
     <a href="index.html" class="nav-brand">
-        <img src="assets/shalik-logo.png?v=1" alt="Shalik Logo">
+        <img src="assets/web/logo.webp" alt="Shalik Logo">
         <span>SHALIK FOR RHINO</span>
     </a>
     <div class="nav-links">
@@ -288,16 +272,16 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
     <div class="nav-actions">
         <div class="nav-social-group" title="Connect on Social Media">
             <a href="https://wa.me/8801521776439?text=Hello%20Sakhawat,%20I%20want%20to%20activate%20Shalik%20for%20Rhino%208%20%26%209." target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Chat on WhatsApp">
-                <img src="assets/social-whatsapp.png" alt="WhatsApp">
+                <img src="assets/web/whatsapp.webp" alt="WhatsApp">
             </a>
             <a href="https://www.facebook.com/sakhawat.sumon2" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Facebook Profile">
-                <img src="assets/social-facebook.png" alt="Facebook">
+                <img src="assets/web/facebook.webp" alt="Facebook">
             </a>
             <a href="https://www.instagram.com/sakhawat_hosen_sumon/" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Instagram">
-                <img src="assets/social-instagram.png" alt="Instagram">
+                <img src="assets/web/instagram.webp" alt="Instagram">
             </a>
             <a href="https://www.linkedin.com/in/sakhawat-sumon/" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="LinkedIn">
-                <img src="assets/social-linkedin.png" alt="LinkedIn">
+                <img src="assets/web/linkedin.webp" alt="LinkedIn">
             </a>
         </div>
         <a href="buy.html" class="nav-btn-buy">
@@ -314,8 +298,8 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         
     <!-- Software Branding & Title -->
     <div>
-        <img src="assets/shalik-logo.png?v=1" alt="Shalik Logo" class="shalik-brand-logo">
-        <div class="hud-label" style="margin-bottom: 12px;"><span class="status-pulse-dot"></span>RHINO 8 &amp; 9 NATIVE ENGINE // ONLINE &bull; 44.6 FPS VIEWPORT</div>
+        <img src="assets/web/logo.webp" alt="Shalik Logo" class="shalik-brand-logo">
+        <div class="hud-label" style="margin-bottom: 12px;"><span class="status-pulse-dot"></span>PARAMETRIC ARCHITECTURE PLUG-IN FOR WINDOWS</div>
         <h1 class="hero-main-title">Shalik for Rhino 8 &amp; 9</h1>
     </div>
 
@@ -332,130 +316,51 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 
     <div class="meta-strip">
         <span class="meta-pill">VERSION // <b>1.1.8.0 STABLE</b></span>
-        <span class="meta-pill">DATE // <b>DECEMBER 14, 2026</b></span>
+        <span class="meta-pill">DATE // <b>DECEMBER 31, 2026</b></span>
         <span class="meta-pill">PLATFORM // <b>RHINO 8 &amp; 9 (WIN x64)</b></span>
-        <span class="meta-pill">SECURITY // <b>AES-256 PROTECTED</b></span>
+        <span class="meta-pill">FREE TRIAL // <b>7 DAYS</b></span>
     </div>
 
 </header>
 
-<!-- ========================================================================
-     CONTINUOUS INFINITE MARQUEE TICKER (ArtCraft Signature Component)
-     ======================================================================== -->
-
-
-
 <div class="wrapper">
 
-    <!-- ========================================================================
-         SECTION 01: 3D Render Gallery (ArtCraft Style Studio View)
-         ======================================================================== -->
-        <!-- SECTION 01: TOOLS PREVIEW & INTERACTIVE GALLERY -->
-        <!-- SECTION 01: TOOLS PREVIEW & INTERACTIVE GALLERY -->
     <section id="showcase" data-reveal>
         <div class="section-header">
-            <div class="hud-label">01 // TOOLS PREVIEW &amp; INTERACTIVE GALLERY</div>
-            <h2>Live 3D Geometry Studio Gallery</h2>
-            <p>Turn hours of manual modeling into seconds. Generate complex, code-compliant architectural geometry natively in Rhino 8 &amp; 9 with zero Grasshopper scripting &mdash; explore the live models below.</p>
+            <h2>20 tools, <span data-total>530</span> options</h2>
+            <p>Pick a tool to see every type it can make. Each picture was built with the plugin and captured in the Rhino Perspective view.</p>
         </div>
+        <!-- CATALOG:START (made by site-src/build.js) -->
+<div class="home-tools">
+<a class="home-tool" href="tool-wall.html"><img src="assets/cat/s/wall_shape_1.webp" alt="Smart Wall" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Smart Wall</span><span class="home-tool-count">See all 13 options</span></a>
+<a class="home-tool" href="tool-slab.html"><img src="assets/cat/s/slab_shape_1.webp" alt="Smart Slab" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Smart Slab</span><span class="home-tool-count">See all 15 options</span></a>
+<a class="home-tool" href="tool-curtain-wall.html"><img src="assets/cat/s/cw_style_2.webp" alt="Curtain Wall" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Curtain Wall</span><span class="home-tool-count">See all 13 options</span></a>
+<a class="home-tool" href="tool-door.html"><img src="assets/cat/s/door_count_1.webp" alt="Door" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Door</span><span class="home-tool-count">See all 49 options</span></a>
+<a class="home-tool" href="tool-window.html"><img src="assets/cat/s/win_type_7.webp" alt="Window" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Window</span><span class="home-tool-count">See all 78 options</span></a>
+<a class="home-tool" href="tool-hole.html"><img src="assets/cat/s/hole_shape_1.webp" alt="Hole in Wall" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Hole in Wall</span><span class="home-tool-count">See all 8 options</span></a>
+<a class="home-tool" href="tool-stair.html"><img src="assets/cat/s/stair_type_14.webp" alt="Stair" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Stair</span><span class="home-tool-count">See all 55 options</span></a>
+<a class="home-tool" href="tool-railing.html"><img src="assets/cat/s/railing_type_11.webp" alt="Railing" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Railing</span><span class="home-tool-count">See all 41 options</span></a>
+<a class="home-tool" href="tool-escalator.html"><img src="assets/cat/s/esc_layout_2.webp" alt="Escalator &amp; Moving Walk" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Escalator &amp; Moving Walk</span><span class="home-tool-count">See all 9 options</span></a>
+<a class="home-tool" href="tool-truss.html"><img src="assets/cat/s/truss_result_2.webp" alt="Truss" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Truss</span><span class="home-tool-count">See all 27 options</span></a>
+<a class="home-tool" href="tool-space-truss.html"><img src="assets/cat/s/space_system_0.webp" alt="Space Truss" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Space Truss</span><span class="home-tool-count">See all 30 options</span></a>
+<a class="home-tool" href="tool-pitch-roof.html"><img src="assets/cat/s/roof_style_1.webp" alt="Pitch Roof" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Pitch Roof</span><span class="home-tool-count">See all 38 options</span></a>
+<a class="home-tool" href="tool-brick-jali.html"><img src="assets/cat/s/jali_pattern_16.webp" alt="Brick Jali" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Brick Jali</span><span class="home-tool-count">See all 28 options</span></a>
+<a class="home-tool" href="tool-grill.html"><img src="assets/cat/s/grill_type_17.webp" alt="Grill &amp; Screen" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Grill &amp; Screen</span><span class="home-tool-count">See all 28 options</span></a>
+<a class="home-tool" href="tool-louver.html"><img src="assets/cat/s/louver_orient_1.webp" alt="Louver" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Louver</span><span class="home-tool-count">See all 10 options</span></a>
+<a class="home-tool" href="tool-blind.html"><img src="assets/cat/s/blind_type_0.webp" alt="Window Blind" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Window Blind</span><span class="home-tool-count">See all 12 options</span></a>
+<a class="home-tool" href="tool-road.html"><img src="assets/cat/s/road_light_1.webp" alt="Road" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Road</span><span class="home-tool-count">See all 18 options</span></a>
+<a class="home-tool" href="tool-railway.html"><img src="assets/cat/s/rail_track_type_2.webp" alt="Railway" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Railway</span><span class="home-tool-count">See all 12 options</span></a>
+<a class="home-tool" href="tool-electric-pole.html"><img src="assets/cat/s/pole_type_3.webp" alt="Electric Pole" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Electric Pole</span><span class="home-tool-count">See all 10 options</span></a>
+<a class="home-tool" href="tool-tree.html"><img src="assets/cat/s/tree_simple_4.webp" alt="Tree" width="400" height="300" loading="lazy" decoding="async"><span class="home-tool-name">Tree</span><span class="home-tool-count">See all 36 options</span></a>
+</div>
+<!-- CATALOG:END -->
+        <p class="home-all"><a href="tools.html" class="btn-artcraft-solid">Search all tools and options</a></p>
 
-        <!-- Single Featured 3D Showcase Display (Comprehensive Scene) -->
-        <div class="showcase-slider-wrapper" style="margin-bottom: 24px;">
-            <span class="tick tick-tl"></span>
-            <span class="tick tick-tr"></span>
-            <span class="tick tick-bl"></span>
-            <span class="tick tick-br"></span>
-
-            <div class="slider-header-bar" style="display: flex; justify-content: space-between; align-items: center;">
-                <div class="hud-label">
-                    <span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-crimson-bright);box-shadow:0 0 8px var(--accent-crimson-glow);margin-right:4px;"></span>
-                    <span>RHINO 8 &amp; 9 VIEWPORT CONDUIT</span>
-                    <span style="color: var(--accent-red-bright); margin-left: 10px;">COMPLETE ARCHITECTURAL COMPOSITION // NATIVE PARAMETRIC SUITE</span>
-                </div>
-                <button type="button" class="btn-artcraft-outline" onclick="openLightbox('assets/demo/demo_suite_overview.png?v=4k')" style="padding: 5px 14px; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
-                    <span>Full-Screen Lightbox</span>
-                </button>
-            </div>
-
-            <div class="slider-viewport" style="background: #ffffff; padding: 20px 24px; display: flex; align-items: center; justify-content: center; min-height: 520px;">
-                <img src="assets/demo/demo_suite_overview.png?v=4k" alt="Shalik for Rhino 8 &amp; 9 Comprehensive Parametric Architectural Suite" class="showcase-featured-img" style="max-width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 8px; cursor: zoom-in; box-shadow: 0 4px 24px rgba(0,0,0,0.03);" onclick="openLightbox(this.src)" title="Click to enlarge in full-screen Lightbox">
-            </div>
-
-            <div class="slider-footer-bar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-                <div class="slider-caption-text" style="font-size: 0.88rem; color: var(--ink-secondary); line-height: 1.5; flex: 1; min-width: 280px;">
-                    <b>Comprehensive Parametric Composition:</b> Modeled entirely in Rhino 8 &amp; 9 using the Shalik suite &mdash; featuring Parametric Pitched Roof, Walls, Openings, Trees, Asphalt Road &amp; Curbs, Utility Poles, and Cable Railings with live DisplayConduit viewport feedback.
-                </div>
-                <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-faint); white-space: nowrap;">
-                    RHINO 8 &amp; 9 NATIVE // 44.6 FPS
-                </div>
-            </div>
-
-        </div>
-
-        <!-- 3-Column Visual Showcase Cards Grid for Direct Reference -->
-        <div class="showcase-grid" style="grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); margin-bottom: 20px;">
-            
-            <!-- Card 1: Glazed Door -->
-            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archdoor'" style="cursor: pointer;">
-                <span class="tick tick-tl"></span>
-                <span class="tick tick-tr"></span>
-                <span class="tick tick-bl"></span>
-                <span class="tick tick-br"></span>
-                <div class="showcase-header">
-                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
-                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 01</span>
-                </div>
-                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_door_glass.png?v=4k" alt="6-Lite Glazed Parametric Door" loading="eager" style="cursor: pointer;">
-                </div>
-                <div class="showcase-footer">
-                    <h3>Door Generator</h3>
-                    <p>Generate custom parametric doors with live swing angles, frame trims, and automatic wall cuts in seconds.</p>
-                    <a href="tools.html#tool-archdoor" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Door Catalog &rarr;</a>
-                </div>
-            </article>
-
-            <!-- Card 2: Stair with Cable Railing -->
-            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archstair'" style="cursor: pointer;">
-                <span class="tick tick-tl"></span>
-                <span class="tick tick-tr"></span>
-                <span class="tick tick-bl"></span>
-                <span class="tick tick-br"></span>
-                <div class="showcase-header">
-                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
-                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 02</span>
-                </div>
-                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_stair_cable_railing.png?v=4k" alt="Parametric Quarter-Turn Stair with Horizontal Cable Railing" loading="eager" style="cursor: pointer;">
-                </div>
-                <div class="showcase-footer">
-                    <h3>Stair &amp; Railing Generator</h3>
-                    <p>Create code-compliant straight, L-turn, and spiral stairs with parametric railings and landings instantly.</p>
-                    <a href="tools.html#tool-archstair" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Stair &amp; Railing Catalog &rarr;</a>
-                </div>
-            </article>
-
-            <!-- Card 3: Commercial Escalator Suite -->
-            <article class="showcase-card" data-reveal onclick="window.location.href='tools.html#tool-archescalator'" style="cursor: pointer;">
-                <span class="tick tick-tl"></span>
-                <span class="tick tick-tr"></span>
-                <span class="tick tick-bl"></span>
-                <span class="tick tick-br"></span>
-                <div class="showcase-header">
-                    <span class="hud-label">RHINO 8 &amp; 9 VIEWPORT RENDER</span>
-                    <span class="hud-label" style="color: var(--accent-red-bright);">MODEL 03</span>
-                </div>
-                <div class="showcase-canvas-wrap zoom-magnifier-viewport">
-                    <img src="assets/demo/demo_escalator.png?v=4k" alt="Commercial Crisscross Escalator Suite" loading="eager" style="cursor: pointer;">
-                </div>
-                <div class="showcase-footer">
-                    <h3>Escalator Generator</h3>
-                    <p>Model commercial escalators and moving walkways with custom floor heights and glass balustrades in seconds.</p>
-                    <a href="tools.html#tool-archescalator" style="display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--accent-red);text-decoration:none;">Explore Escalator Catalog &rarr;</a>
-                </div>
-            </article>
-
+        <div class="showcase-slider-wrapper">
+            <button type="button" class="home-shot" onclick="openLightbox('assets/web/suite.webp')" aria-label="Enlarge the house model">
+                <img src="assets/web/suite.webp" alt="House with pitched roof, walls, openings, trees, road and utility poles" width="1800" height="1175" loading="lazy">
+            </button>
+            <div class="slider-footer-bar"><div class="slider-caption-text">A sample scene with the roof, walls, openings, trees, road and utility poles.</div></div>
         </div>
 
         <!-- Live Rhino 9 Workspace Preview: What You Can Build in Minutes -->
@@ -471,14 +376,14 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <span>RHINO 9 LIVE WORKSPACE</span>
                     <span style="color: var(--accent-red-bright); margin-left: 10px;">WHAT YOU CAN BUILD // LIVE TOOLBAR &amp; LAYERS</span>
                 </div>
-                <button type="button" class="btn-artcraft-outline" onclick="openLightbox('assets/demo/demo_rhino9_workspace.png?v=4k')" style="padding: 5px 14px; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+                <button type="button" class="btn-artcraft-outline" onclick="openLightbox('assets/web/workspace.webp')" style="padding: 5px 14px; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
                     <span>Full-Screen Lightbox</span>
                 </button>
             </div>
 
             <div class="slider-viewport" style="background: #141416; padding: 14px; display: flex; align-items: center; justify-content: center;">
-                <img src="assets/demo/demo_rhino9_workspace.png?v=4k" alt="Shalik running natively inside Rhinoceros 9 with urban road, street lights, electric utility poles, trees, walls, doors, windows, and automatic sub-layers" class="showcase-featured-img" style="width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 6px; cursor: zoom-in; box-shadow: 0 8px 32px rgba(0,0,0,0.28);" onclick="openLightbox(this.src)" loading="lazy" title="Click to enlarge Rhino 9 workspace preview">
+                <img src="assets/web/workspace.webp" alt="Shalik running natively inside Rhinoceros 9 with urban road, street lights, electric utility poles, trees, walls, doors, windows, and automatic sub-layers" class="showcase-featured-img" style="width: 100%; height: auto; max-height: 680px; object-fit: contain; border-radius: 6px; cursor: zoom-in; box-shadow: 0 8px 32px rgba(0,0,0,0.28);" onclick="openLightbox(this.src)" loading="lazy" title="Click to enlarge Rhino 9 workspace preview">
             </div>
 
             <div class="slider-footer-bar" style="display: flex; flex-direction: column; gap: 12px;">
@@ -487,14 +392,14 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                         <b>Built Live Inside Rhinoceros 9:</b> See what you can assemble in minutes using Shalik&rsquo;s native floating toolbar &mdash; complete urban street corridor with asphalt lanes, curbs &amp; street lamps, electric utility poles with overhead power lines &amp; transformers, landscape trees, and a modern pavilion with smart walls, doors &amp; windows, all automatically sorted into clean sub-layers.
                     </div>
                     <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-faint); white-space: nowrap; padding-top: 2px;">
-                        RHINO 9 COMMERCIAL // LIVE CAPTURE
+                        CAPTURED IN RHINO 9
                     </div>
                 </div>
                 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                    <a href="tools.html#tool-archroad" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchRoad</b> // Asphalt, Curbs &amp; Street Lamps</a>
-                    <a href="tools.html#tool-archroad" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchElectricPole</b> // Poles, Transformers &amp; Wires</a>
-                    <a href="tools.html#tool-archtree" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchTree</b> // Hardwood &amp; Stylized Entourage</a>
-                    <a href="tools.html#tool-archwall" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>Wall + Door + Window</b> // Clean Auto Openings</a>
+                    <a href="tool-road.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchRoad</b> // Asphalt, Curbs &amp; Street Lamps</a>
+                    <a href="tool-electric-pole.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchElectricPole</b> // Poles, Transformers &amp; Wires</a>
+                    <a href="tool-tree.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>ArchTree</b> // 24 Tree Models</a>
+                    <a href="tool-wall.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>Wall + Door + Window</b> // Clean Auto Openings</a>
                     <a href="tools.html" class="meta-pill" style="font-size: 0.72rem; padding: 4px 10px; text-decoration: none; color: inherit; cursor: pointer;"><b>Smart Layers</b> // Auto-Organized Sub-Layers</a>
                 </div>
             </div>
@@ -506,109 +411,50 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
          ======================================================================== -->
     <section id="features" data-reveal>
         <div class="section-header">
-            <div class="hud-label">02 // ARCHITECTURAL ENGINE</div>
-            <h2>Next-Gen Architectural Engine</h2>
-            <p>Built for architectural studios that demand speed, IBC/EN code compliance, and parametric freedom &mdash; with zero Grasshopper complexity.</p>
+            
+            <h2>How it works in Rhino</h2>
+            <p>Every tool works the same way: pick, preview, place, and edit later. No Grasshopper needed.</p>
         </div>
 
         <div class="bento-grid">
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
-                <h3>Live Real-Time Viewport Preview</h3>
-                <p>See shaded 3D geometry update instantly as you adjust sliders. Zero test baking, zero lag, and full visual control before committing.</p>
+                <h3>Live preview</h3>
+                <p>The model updates in the viewport while you change the settings, before anything is placed.</p>
             </div>
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"></path><path d="m13 13 6 6"></path></svg></div>
-                <h3>Double-Click to Edit</h3>
-                <p>Revise designs anytime. Simply double-click any placed door, window, stair, or railing in your viewport to adjust its parameters instantly.</p>
+                <h3>Double-click to edit</h3>
+                <p>Double-click a door, window, stair, wall or railing you made earlier to change its type or size.</p>
             </div>
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><path d="M14 9h3v6h-3z"></path></svg></div>
-                <h3>Zero-Failure Wall Cut Automation</h3>
-                <p>Insert doors and windows into any wall with perfect solid cuts. No manual booleans, no naked edges, and zero split failures.</p>
+                <h3>Automatic wall openings</h3>
+                <p>Doors and windows cut their own opening. Move, copy or delete one and the wall follows.</p>
             </div>
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg></div>
-                <h3>One-Click Studio Presets</h3>
-                <p>Save custom frame profiles, stair materials, and railing styles as studio presets. Maintain consistent design standards across all client projects.</p>
+                <h3>Your own presets</h3>
+                <p>Save the settings you use often and load them again in any project.</p>
             </div>
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg></div>
-                <h3>Smart Automatic Layering</h3>
-                <p>Every model bakes cleanly onto organized sub-layers (Frame, Glass, Hardware, Panels) for instant V-Ray, Enscape, or Lumion material setup.</p>
+                <h3>Tidy layers</h3>
+                <p>Frames, glass, hardware and panels go to their own sub-layers, ready for materials in your renderer.</p>
             </div>
             <div class="bento-cell interactive-tilt" data-reveal><span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                 <div class="bento-icon-frame"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path><line x1="14.5" y1="9.5" x2="16.5" y2="7.5"></line><line x1="11.5" y1="12.5" x2="14.5" y2="9.5"></line><line x1="8.5" y1="15.5" x2="10.5" y2="13.5"></line></svg></div>
-                <h3>Metric &amp; Imperial Intelligence</h3>
-                <p>Works natively in Millimeters, Centimeters, Meters, Inches, or Feet. Geometry dynamically scales to match your active Rhino document.</p>
+                <h3>Metric and imperial</h3>
+                <p>Works in millimeters, centimeters, meters, inches or feet, following your Rhino file.</p>
             </div>
         </div>
 
-        
-        <!-- Simple B&W Architectural Computational Infograph (100% Faithful to Reference) -->
-        <div class="ref-benchmark-wrap" data-reveal id="benchmark-section">
-            <div class="section-header">
-                <div class="hud-label">03 // COMPUTATIONAL BENCHMARK</div>
-                <h2>Native C# Kernel vs Grasshopper vs Manual CAD</h2>
-                <p>Monochrome architectural performance benchmark comparing modeling velocity, geometric stability, and viewport efficiency.</p>
-            </div>
-
-            <!-- Reference Card Architecture (Obsidian Dark Theme) -->
-            <div class="ref-benchmark-card">
-                <div class="ref-bench-header">
-                    <h3 class="ref-bench-title">Modeling Speed</h3>
-                    <p class="ref-bench-subtitle">Time to create a solid</p>
-                </div>
-
-                <div class="ref-bench-rows">
-                    <!-- Option 1: Manual Rhino (Lowest Superiority -> scale(1.02)) -->
-                    <div class="ref-bench-row tier-low" title="Manual Rhino 3D: 45–60 min">
-                        <div class="ref-bench-labels">
-                            <span class="ref-bench-name">Manual Rhino</span>
-                            <span class="ref-bench-val">45–60 min</span>
-                        </div>
-                        <div class="ref-bench-track">
-                            <div class="ref-bench-fill fill-manual" data-target="8%" style="width: 0%;"></div>
-                        </div>
-                    </div>
-
-                    <!-- Option 2: Grasshopper (Mid Superiority -> scale(1.045)) -->
-                    <div class="ref-bench-row tier-mid" title="Grasshopper: 15–20 min">
-                        <div class="ref-bench-labels">
-                            <span class="ref-bench-name">Grasshopper</span>
-                            <span class="ref-bench-val">15–20 min</span>
-                        </div>
-                        <div class="ref-bench-track">
-                            <div class="ref-bench-fill fill-gh" data-target="32%" style="width: 0%;"></div>
-                        </div>
-                    </div>
-
-                    <!-- Option 3: Shalik Suite (Maximum Superiority -> scale(1.075)) -->
-                    <div class="ref-bench-row tier-high" title="Shalik Suite: 5–10 sec">
-                        <div class="ref-bench-labels">
-                            <span class="ref-bench-name highlight">Shalik Suite</span>
-                            <span class="ref-bench-val highlight">5–10 sec</span>
-                        </div>
-                        <div class="ref-bench-track">
-                            <div class="ref-bench-fill fill-shalik" data-target="100%" style="width: 0%;"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Reference Takeaway Block -->
-                <div class="ref-bench-takeaway">
-                    <div class="ref-bench-takeaway-head">What this means</div>
-                    <p class="ref-bench-takeaway-desc">See how much manual work or setup is required before the geometry is ready.</p>
-                    <p class="ref-bench-takeaway-note">Illustrative interface preview. Replace the example scores and claims with verified benchmark results before publishing.</p>
-                </div>
-            </div>
-        </div>
     </section>
 <section class="pricing-deck" id="pricing" data-reveal>
         <div class="section-header center">
-            <div class="hud-label">04 // SUBSCRIPTION &amp; LICENSES</div>
-            <h2>Pricing &amp; License Plans</h2>
-            <p>Subsidized academic rates for students and professional commercial licensing for architectural practices.</p>
+            
+            <h2>Pricing</h2>
+            <p>Try everything free for 7 days: once per computer, verified with an email code inside Rhino. The Wall tool stays free after that.</p>
         </div>
 
         <!-- Minimal Audience Switcher -->
@@ -619,7 +465,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </button>
             <button type="button" class="pricing-switch-btn" data-tab="commercial" onclick="setPricingTab('commercial')">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="9" y1="6" x2="9" y2="6.01"></line><line x1="15" y1="6" x2="15" y2="6.01"></line><line x1="9" y1="10" x2="9" y2="10.01"></line><line x1="15" y1="10" x2="15" y2="10.01"></line><line x1="9" y1="14" x2="9" y2="14.01"></line><line x1="15" y1="14" x2="15" y2="14.01"></line><path d="M9 18h6v4H9z"></path></svg>
-                <span>Commercial Studio (5,000 &#2547; / $50, Lifetime)</span>
+                <span>Commercial Studio</span>
             </button>
         </div>
 
@@ -639,7 +485,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                         <li>Live viewport preview &amp; double-click edit</li>
                         <li>Automatic wall opening cuts &amp; ArchHole</li>
                         <li>Imperial &amp; Metric unit scaling</li>
-                        <li>Email &amp; WhatsApp activation support</li>
+                        <li>Email &amp; WhatsApp support</li>
                     </ul>
                     <a href="buy.html?plan=1month" class="btn-artcraft-outline" style="width: 100%; justify-content: center;">Select 1 Month</a>
                 </div>
@@ -665,15 +511,15 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                 <div class="tier-card interactive-tilt" data-reveal>
                     <span class="tick tick-tl"></span><span class="tick tick-tr"></span><span class="tick tick-bl"></span><span class="tick tick-br"></span>
                     <h4>12 Months (1 Year)</h4>
-                    <div class="tier-price-amount">1,200 <span class="tier-currency">&#2547;</span></div>
+                    <div class="tier-price-amount">1,000 <span class="tier-currency">&#2547;</span></div>
                     <div style="font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--accent-red); margin-bottom: 6px;">$10 USD</div>
-                    <div class="tier-period">365 DAYS STUDENT OFFER (100 &#2547; / MO)</div>
+                    <div class="tier-period">365 DAYS STUDENT ACCESS</div>
                     <ul class="tier-features">
                         <li>Full access to all 20 parametric tools</li>
-                        <li>Covers thesis &amp; studio projects</li>
+                        <li>For thesis and studio projects</li>
                         <li>All v1.x releases &amp; updates included</li>
                         <li>Direct priority support from the author</li>
-                        <li>Instant 24-hour key delivery</li>
+                        <li>Key delivery within 24 hours</li>
                     </ul>
                     <a href="buy.html?plan=1year" class="btn-artcraft-outline" style="width: 100%; justify-content: center;">Select 1 Year</a>
                 </div>
@@ -689,7 +535,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                     <ul class="tier-features">
                         <li>Full access to all 20 parametric tools</li>
                         <li>No renewal, no expiry date</li>
-                        <li>For academic &amp; student portfolio use</li>
+                        <li>For study and portfolio, not paid work</li>
                         <li>Direct priority support from the author</li>
                         <li>Key delivery within 24 hours</li>
                     </ul>
@@ -700,7 +546,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 
             <div class="academic-minimal-notice">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-                <span>Academic status verification (Student ID card photo) is required during student offer activation. International USD payments supported via WhatsApp/Email.</span>
+                <span>Student plans are for study only, not for paid work. You enter your university and semester when you order. Paying in USD from abroad? Message us on WhatsApp or email.</span>
             </div>
 
             <!-- Commercial Callout under student cards -->
@@ -747,15 +593,15 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                         <div class="comm-feature-item">
                             <span class="comm-check">&check;</span>
                             <div>
-                                <b>Complete 20-Tool Parametric Engine</b>
-                                <p>Generate custom parametric Doors, Windows, Stairs, Railings, Smart Walls, Smart Slabs, Brick Jali, Curtain Walls, Pitch Roofs, Roads, Railways &amp; Utilities in seconds.</p>
+                                <b>All 20 tools</b>
+                                <p>Doors, windows, stairs, railings, walls, slabs, brick jali, curtain walls, roofs, trusses, roads, railways and more.</p>
                             </div>
                         </div>
                         <div class="comm-feature-item">
                             <span class="comm-check">&check;</span>
                             <div>
-                                <b>100% Watertight Solid Polysurfaces</b>
-                                <p>Native C# Rhino kernel produces clean manifold geometry with automatic wall opening cuts, ready for Revit, IFC &amp; 3ds Max export.</p>
+                                <b>Clean solid geometry</b>
+                                <p>Tools make native Rhino geometry with automatic wall openings, ready for your usual export formats.</p>
                             </div>
                         </div>
                         <div class="comm-feature-item">
@@ -789,9 +635,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
                         </a>
                     </div>
                     <div class="commercial-guarantee-note">
-                        <span>&#9889; Fast 24-hour node-locked machine key delivery</span>
-                        <span>&bull;</span>
-                        <span>&#128196; Official commercial invoice / tax receipt provided</span>
+                        <span>&#9889; Key by email within 24 hours</span>
                         <span>&bull;</span>
                         <span>&#128274; Valid for Rhino 8 &amp; 9 on Windows</span>
                     </div>
@@ -806,20 +650,29 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             </div>
         </div>
     </section>
-    <!-- ========================================================================
-         SECTION 05: bKash Payment & Instant Activation
-         ======================================================================== -->
-    
-    <!-- ========================================================================
-         SECTION 05: About the Author & Developer (Bottom of Home Page)
-         ======================================================================== -->
+
+    <section id="buy" class="home-buy">
+        <div class="section-header">
+            <h2>How to buy</h2>
+            <p>You order from inside Rhino, so your license is tied to the right computer.</p>
+        </div>
+        <ol class="buy-steps">
+            <li><b>Open Buy Now in Rhino</b><span>Run <code>ShalikLicense</code> and click Buy Now.</span></li>
+            <li><b>Choose a plan</b><span>Student plans start at 500 Tk. Commercial Studio is 5,000 Tk.</span></li>
+            <li><b>Pay with bKash, Nagad or your bank app</b><span>Scan the QR code, or use Send Money.</span></li>
+            <li><b>Fill in the form</b><span>Name, payment number and TrxID. Students also add university and semester.</span></li>
+            <li><b>Verify your email and submit</b><span>Enter the 6-digit code we email you. Your license key arrives by email within 24 hours.</span></li>
+        </ol>
+        <a href="buy.html" class="btn-artcraft-solid">See the full buying guide</a>
+    </section>
+
     <section class="author-section-bottom" id="author" data-reveal style="display: flex; flex-direction: column; align-items: center; text-align: center;">
         <div class="hud-label" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 auto 24px; text-align: center;">// ARCHITECT &amp; COMPUTATIONAL DEVELOPER</div>
 
         <!-- Author Profile Card (Pure reference layout: no background, no border on photo) -->
         <div class="author-card-hero">
             <div class="author-photo-wrapper">
-                <img src="assets/author.png?v=20261026-center-align" alt="Sakhawat Hosen Sumon" class="author-photo">
+                <img src="assets/web/author.webp" alt="Sakhawat Hosen Sumon" class="author-photo" loading="lazy">
             </div>
             <div class="author-name">Sakhawat Hosen Sumon</div>
             <div class="author-title">7th Floor, Venus Complex, Dhaka 1217</div>
@@ -846,7 +699,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
     </section>
 
     <footer class="site-footer">
-        <img src="assets/shalik-logo.png?v=1" alt="Shalik for Rhino Logo" class="footer-logo">
+        <img src="assets/web/logo.webp" alt="Shalik for Rhino Logo" class="footer-logo">
         <h3 style="color: var(--ink-primary); font-size: 1.2rem; font-weight: 700; margin-bottom: 6px;">Shalik for Rhino</h3>
         <p style="font-size: 0.95rem;">Created &amp; Developed by Sakhawat Hosen Sumon &bull; Architect &amp; Computational Software Developer</p>
         
@@ -871,107 +724,13 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
 <!-- Lightbox Fullscreen Modal -->
 <div class="lightbox-modal" id="lightbox-modal" onclick="closeLightbox(event)">
     <button class="lightbox-close-btn" onclick="closeLightbox(event)">CLOSE [ESC]</button>
-    <img id="lightbox-img" src="" alt="Zoomed Architectural Render">
+    <img id="lightbox-img" alt="Zoomed Architectural Render">
 </div>
 
 <!-- ========================================================================
      Interactive Engine: Slider, Split Comparison, Reveal & Filter Scripts
      ======================================================================== -->
 <script>
-    // --- Slide State & Content ---
-    var currentSlide = 0;
-    var totalSlides = 4;
-    var slideLabels = [
-        "SLIDE 01 // PARAMETRIC DOOR GENERATOR",
-        "SLIDE 02 // STAIR & RAILING GENERATOR",
-        "SLIDE 03 // COMMERCIAL ESCALATOR GENERATOR",
-        "SLIDE 04 // INTERACTIVE GEOMETRY COMPARISON"
-    ];
-    var slideCaptions = [
-        "<b>Door Generator:</b> Generate custom parametric doors with live swing angles, frame trims, and automatic wall cuts in seconds.",
-        "<b>Stair & Railing Generator:</b> Create code-compliant straight, L-turn, and spiral stairs with parametric railings and landings instantly.",
-        "<b>Escalator Generator:</b> Model commercial escalators and moving walkways with custom floor heights and glass balustrades in seconds.",
-        "<b>Interactive Split Slider:</b> Drag the center hairline divider to compare vertical circulation geometry variations between stair and escalator in real time."
-    ];
-
-    function switchSlide(index) {
-        currentSlide = (index + totalSlides) % totalSlides;
-        
-        // Update slides
-        for (var i = 0; i < totalSlides; i++) {
-            var el = document.getElementById("slide-" + i);
-            if (el) {
-                if (i === currentSlide) {
-                    el.classList.add("active");
-                } else {
-                    el.classList.remove("active");
-                }
-            }
-        }
-        
-        // Update tab buttons
-        var tabBtns = document.querySelectorAll(".slider-tab-btn");
-        tabBtns.forEach(function(btn, idx) {
-            if (idx === currentSlide) btn.classList.add("active");
-            else btn.classList.remove("active");
-        });
-
-        // Update labels and counter
-        var lbl = document.getElementById("current-slide-label"); if (lbl) lbl.innerText = slideLabels[currentSlide];
-        var cap = document.getElementById("slider-caption"); if (cap) cap.innerHTML = slideCaptions[currentSlide];
-        var cnt = document.getElementById("slider-counter"); if (cnt) cnt.innerText = "0" + (currentSlide + 1) + " / 0" + totalSlides;
-    }
-
-    function nextSlide() { switchSlide(currentSlide + 1); }
-    function prevSlide() { switchSlide(currentSlide - 1); }
-
-    // Auto rotate slides every 7s unless user interacts
-    var autoSlideTimer = setInterval(nextSlide, 7000);
-    var sliderBox = document.querySelector(".showcase-slider-wrapper");
-    if (sliderBox) {
-        sliderBox.addEventListener("mouseenter", function() { clearInterval(autoSlideTimer); });
-        sliderBox.addEventListener("mouseleave", function() { autoSlideTimer = setInterval(nextSlide, 7000); });
-    }
-
-    // --- Interactive Split-Screen Comparison Drag Logic ---
-    (function initSplitSlider() {
-        var container = document.getElementById("split-compare-box");
-        var overlay = document.getElementById("split-overlay");
-        var divider = document.getElementById("split-divider");
-        if (!container || !overlay || !divider) return;
-
-        var isDragging = false;
-
-        function updateSplit(clientX) {
-            var rect = container.getBoundingClientRect();
-            var x = clientX - rect.left;
-            var pct = Math.max(0, Math.min(100, (x / rect.width) * 100));
-            overlay.style.clipPath = "inset(0 " + (100 - pct) + "% 0 0)";
-            divider.style.left = pct + "%";
-        }
-
-        container.addEventListener("mousedown", function(e) {
-            isDragging = true;
-            updateSplit(e.clientX);
-        });
-        window.addEventListener("mousemove", function(e) {
-            if (!isDragging) return;
-            updateSplit(e.clientX);
-        });
-        window.addEventListener("mouseup", function() { isDragging = false; });
-
-        // Touch support for mobile
-        container.addEventListener("touchstart", function(e) {
-            isDragging = true;
-            if (e.touches && e.touches[0]) updateSplit(e.touches[0].clientX);
-        }, { passive: true });
-        window.addEventListener("touchmove", function(e) {
-            if (!isDragging) return;
-            if (e.touches && e.touches[0]) updateSplit(e.touches[0].clientX);
-        }, { passive: true });
-        window.addEventListener("touchend", function() { isDragging = false; });
-    })();
-
     // --- Lightbox Modal ---
     function openLightbox(src) {
         var modal = document.getElementById("lightbox-modal");
@@ -1018,45 +777,6 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         });
     })();
 
-    // --- Tool Catalog Category Filter ---
-    function filterTools(category, btn) {
-        var buttons = document.querySelectorAll('.filter-chip-btn');
-        buttons.forEach(function(b) { b.classList.remove('active'); });
-        if (btn) btn.classList.add('active');
-
-        var cards = document.querySelectorAll('.tool-row-card');
-        cards.forEach(function(card) {
-            var cat = card.getAttribute('data-category');
-            if (category === 'all' || cat === category || !cat) {
-                card.style.display = 'grid';
-                card.style.opacity = '1';
-                card.style.transform = 'translateY(0)';
-            } else {
-                card.style.display = 'none';
-            }
-        });
-    }
-
-    
-    // --- Lenis Smooth Momentum Scrolling Engine ---
-    (function initLenis() {
-        if (typeof Lenis !== "undefined") {
-            var lenis = new Lenis({
-                duration: 1.15,
-                easing: function(t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
-                smoothWheel: true,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.4
-            });
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-            window.__lenis = lenis;
-        }
-    })();
-
     // --- Architectural Precision CAD Cursor with Zoom Pulse ---
     (function initCadCursor() {
         var ring = document.getElementById("cad-cursor-ring");
@@ -1088,7 +808,7 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         requestAnimationFrame(updateCursor);
 
         // Hover expand on interactive elements
-        document.querySelectorAll("a, button, input, .slider-tab-btn, .ruler-rail, .matrix-row-clickable").forEach(function(el) {
+        document.querySelectorAll("a, button, input, .ruler-rail").forEach(function(el) {
             el.addEventListener("mouseenter", function() { ring.classList.add("cursor-hover"); });
             el.addEventListener("mouseleave", function() { ring.classList.remove("cursor-hover"); });
         });
@@ -1139,69 +859,6 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         });
     })();
 
-    // --- Animated KPI Number Counters ---
-    (function initKpiCounters() {
-        var counters = document.querySelectorAll(".kpi-counter");
-        if (!counters.length) return;
-
-        var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                if (entry.isIntersecting) {
-                    var el = entry.target;
-                    var target = parseInt(el.getAttribute("data-target"), 10) || 0;
-                    var suffix = el.getAttribute("data-suffix") || "";
-                    var start = 0;
-                    var duration = 1200;
-                    var startTime = null;
-
-                    function animateCount(timestamp) {
-                        if (!startTime) startTime = timestamp;
-                        var progress = Math.min((timestamp - startTime) / duration, 1);
-                        var ease = 1 - Math.pow(1 - progress, 3);
-                        var current = Math.round(start + (target - start) * ease);
-                        el.innerText = current + suffix;
-                        if (progress < 1) {
-                            requestAnimationFrame(animateCount);
-                        }
-                    }
-                    requestAnimationFrame(animateCount);
-                    observer.unobserve(el);
-                }
-            });
-        }, { threshold: 0.3 });
-
-        counters.forEach(function(c) { observer.observe(c); });
-    })();
-
-    // --- Benchmark Matrix Filter & Technical Drawer Logic ---
-    function filterMatrix(category, btn) {
-        var buttons = document.querySelectorAll(".matrix-tab-btn");
-        buttons.forEach(function(b) { b.classList.remove("active"); });
-        if (btn) btn.classList.add("active");
-
-        var rows = document.querySelectorAll("#benchmark-matrix-table tbody tr.matrix-row-clickable");
-        rows.forEach(function(row) {
-            var cat = row.getAttribute("data-category");
-            if (category === "all" || cat === category) {
-                row.style.display = "table-row";
-            } else {
-                row.style.display = "none";
-                // Close any open drawer for hidden rows
-                var nextDrawer = row.nextElementSibling;
-                if (nextDrawer && nextDrawer.classList.contains("matrix-drawer-row")) {
-                    nextDrawer.classList.remove("open");
-                }
-            }
-        });
-    }
-
-    function toggleDrawer(id) {
-        var drawer = document.getElementById("drawer-" + id);
-        if (drawer) {
-            drawer.classList.toggle("open");
-        }
-    }
-
     // --- Architectural HUD Side Ruler & Kinetic Arc Letter Suite (ArtCraft Style) ---
     (function initArtCraftRuler() {
         var rail = document.getElementById("ruler-rail");
@@ -1234,8 +891,8 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
             { id: "top", label: "INTRODUCTION" },
             { id: "showcase", label: "TOOLS PREVIEW" },
             { id: "features", label: "ENGINE" },
-            { id: "benchmark-section", label: "BENCHMARK" },
             { id: "pricing", label: "PRICING" },
+            { id: "buy", label: "HOW TO BUY" },
             { id: "author", label: "AUTHOR" }
         ];
 
@@ -2445,33 +2102,6 @@ li::-moz-selection, code::-moz-selection, pre::-moz-selection, input::-moz-selec
         setTimeout(setupFlock, 80);
     }
     requestAnimationFrame(animateFlock);
-})();
-
-// --- Live Animations for Reference Benchmark Card ---
-(function initRefBenchmarkLive() {
-    var wrap = document.getElementById("benchmark-section");
-    if (!wrap) return;
-
-    var hasAnimated = false;
-
-    var observer = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-            if (entry.isIntersecting && !hasAnimated) {
-                hasAnimated = true;
-
-                // Animate meter fills smoothly
-                var fills = wrap.querySelectorAll(".ref-bench-fill");
-                fills.forEach(function(fill, idx) {
-                    var target = fill.getAttribute("data-target") || "100%";
-                    setTimeout(function() {
-                        fill.style.width = target;
-                    }, idx * 100);
-                });
-            }
-        });
-    }, { threshold: 0.25 });
-
-    observer.observe(wrap);
 })();
 
     // --- Pricing Audience Switcher (Student vs Commercial) ---

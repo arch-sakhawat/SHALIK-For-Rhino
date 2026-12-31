@@ -1,4 +1,4 @@
-# Shalik for Rhino 8 — Parametric Architectural Modeling Suite & BIM Generator
+# Shalik for Rhino 8 & 9 — Parametric Architectural Modeling Suite
 
 <div align="center">
 
@@ -13,8 +13,8 @@
 
 <br />
 
-[![Version](https://img.shields.io/badge/Version-1.1.5.0-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe)
-[![Release Date](https://img.shields.io/badge/Updated-December_14%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
+[![Version](https://img.shields.io/badge/Version-1.1.8.0-brightgreen?style=for-the-badge&logo=rhino)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe)
+[![Release Date](https://img.shields.io/badge/Updated-December_31%2C_2026-blue?style=for-the-badge)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Rhino Compatibility](https://img.shields.io/badge/Rhino-8_%26_9-red?style=for-the-badge)](https://www.rhino3d.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_x64-lightgrey?style=for-the-badge&logo=windows)](https://github.com/arch-sakhawat/SHALIK-For-Rhino)
 [![Live Website](https://img.shields.io/badge/Official_Website-Live-orange?style=for-the-badge)](https://arch-sakhawat.github.io/SHALIK-For-Rhino/)
@@ -28,16 +28,16 @@
 <img src="assets/icon.png" width="180" alt="Shalik Architectural Suite for Rhinoceros 8 & 9 Logo" />
 
 ## **SHALIK ARCHITECTURAL MODELING SUITE**
-### High-Performance Parametric Generation Engine for Rhinoceros 8 & 9
+### 20 parametric tools, 530 options, for Rhinoceros 8 & 9
 
 <br />
 
-### 📥 **[Download Official Installer: Shalik-1.1.5-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe)**
-**Version:** `1.1.5.0` • **Update Date:** `December 14, 2026` • **File Size:** `12.13 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
+### 📥 **[Download Official Installer: Shalik-1.1.8-Setup.exe](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe)**
+**Version:** `1.1.8.0` • **Update Date:** `December 31, 2026` • **File Size:** `13.77 MB` • **OS:** Windows 10 / 11 64-bit (Rhino 8 & 9)
 
 <br />
 
-👉 **[Alternative Direct Mirror Link](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.5-Setup.exe)**  
+👉 **[Alternative Direct Mirror Link](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.8-Setup.exe)**  
 🌐 **[Visit Official Web Page](https://arch-sakhawat.github.io/SHALIK-For-Rhino/)**
 
 </div>
@@ -46,13 +46,11 @@
 
 ## 📑 Table of Contents
 - [Suite Overview](#-suite-overview)
-- [Why Shalik vs Grasshopper & Manual Modeling](#-why-shalik-vs-grasshopper--manual-modeling)
 - [Included Architectural Tools](#-included-architectural-tools)
 - [Pricing & License Plans](#-pricing--license-plans)
-- [bKash Payment Method](#-payment-method-bkash)
+- [How to Buy](#-how-to-buy)
 - [System Requirements](#-system-requirements)
 - [Installation Guide](#-installation-guide)
-- [Activation Guide](#-activation-guide)
 - [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - [Support & Inquiries](#-support--inquiries)
 
@@ -60,129 +58,93 @@
 
 ## 🏛️ Suite Overview
 
-**Shalik for Rhino 8** is an advanced parametric architectural suite and BIM generation engine designed specifically for **McNeel Rhinoceros 8** (Windows x64). Developed by **Architect Sakhawat Hosen Sumon**, Shalik eliminates hours of repetitive 3D modeling by generating complex, code-compliant architectural building elements in seconds with real-time viewport DisplayConduit previews, dynamic unit scaling (Imperial and Metric), and double-click interactive editing.
+**Shalik** is a plug-in for **Rhinoceros 8 and 9** on Windows, made by **Architect Sakhawat Hosen Sumon**. Pick a type, set the size, check the live preview and place it. No Grasshopper needed.
 
-### ✨ Core Capabilities:
-- **Interactive Viewport Display**: Real-time 3D wireframe and shaded preview in Rhino viewports while adjusting parameters before baking geometry.
-- **Double-Click to Edit**: Double-click any previously generated door, window, stair, or railing in your Rhino viewport to reopen its parameter dialog and modify it in place.
-- **Automatic Wall Openings**: `ArchDoorInWall` and `ArchWindowInWall` automatically cut precise openings through Rhino polysurface walls and insert parametric assemblies.
-- **Parametric Presets**: Save and load custom architectural styles as JSON presets.
-- **Organized Layering**: Automatically bakes elements onto standardized, color-coded sub-layers (`FRAME`, `PANEL`, `GLASS`, `HARDWARE`, `WALL_CORE`).
-- **Dynamic Unit Scaling**: Built-in awareness for Imperial (Inches, Feet) and Metric (Millimeters, Centimeters, Meters) document settings.
+- **Live preview** in the viewport while you change the settings.
+- **Double-click to edit** a door, window, stair, wall or railing you made earlier.
+- **Automatic wall openings**: doors and windows cut the wall, and the wall follows when you move, copy or delete them.
+- **Presets**: save the settings you use often.
+- **Tidy layers**: frames, glass, hardware and panels go to their own sub-layers.
+- **Metric and imperial**: follows the units of your Rhino file.
 
 ---
 
-## 📸 Live 3D Output Showcase
-
-High-fidelity parametric geometry rendered directly in Rhinoceros 8 with the interactive Shalik toolbar:
+## 📸 Showcase
 
 <div align="center">
-  <img src="assets/demo/demo_door_glass.png" width="32%" alt="6-Lite Glazed Contemporary Door in Rhino 8" />
-  <img src="assets/demo/demo_stair_cable_railing.png" width="32%" alt="Quarter-Turn Staircase with Cable Railing in Rhino 8" />
-  <img src="assets/demo/demo_escalator.png" width="32%" alt="Commercial Crisscross Escalator Suite in Rhino 8" />
-  <p><i>Left: 6-Lite Glazed Contemporary Door | Middle: Quarter-Turn Staircase with Cable Railing | Right: Commercial Crisscross Escalator Suite</i></p>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-door.html"><img src="docs/assets/cat/s/door_count_1.webp" width="31%" alt="Shalik door in Rhino" /></a>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-stair.html"><img src="docs/assets/cat/s/stair_type_14.webp" width="31%" alt="Shalik stair in Rhino" /></a>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-railing.html"><img src="docs/assets/cat/s/railing_type_11.webp" width="31%" alt="Shalik railing in Rhino" /></a>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-curtain-wall.html"><img src="docs/assets/cat/s/cw_style_2.webp" width="31%" alt="Shalik curtain wall in Rhino" /></a>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-pitch-roof.html"><img src="docs/assets/cat/s/roof_style_1.webp" width="31%" alt="Shalik pitched roof in Rhino" /></a>
+  <a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-escalator.html"><img src="docs/assets/cat/s/esc_layout_2.webp" width="31%" alt="Shalik escalator in Rhino" /></a>
+  <p><b><a href="https://arch-sakhawat.github.io/SHALIK-For-Rhino/tools.html">See pictures of all 530 options</a></b></p>
 </div>
-
----
-
-## ⚡ Why Shalik vs Grasshopper & Manual Modeling
-
-| Feature | Manual Rhino 3D Modeling | Grasshopper Scripts | **Shalik Suite for Rhino 8** |
-| :--- | :---: | :---: | :---: |
-| **Creation Speed** | Hours per element | Minutes (complex setup) | **Instant (Seconds)** |
-| **Live Viewport Preview** | ❌ None | ⚠️ Wireframe only | **✅ Full 3D Interactive Conduits** |
-| **Double-Click to Edit** | ❌ Must rebuild | ❌ Must locate GH file | **✅ Native Viewport Double-Click** |
-| **Auto Wall Opening Cuts**| ❌ Manual Booleans | ⚠️ Prone to Boolean fails | **✅ 1-Click Parametric Wall Cuts** |
-| **Building Code Compliance**| ❌ Manual calculations | ⚠️ Manual formula setup | **✅ Built-in IBC / EN Standards** |
-| **Ease of Use** | High effort | Steep learning curve | **✅ Intuitive WinForms Dialogs** |
 
 ---
 
 ## 🛠️ Included Architectural Tools
 
-| Tool | Rhino Command | Description |
-| :--- | :--- | :--- |
-| **Hole in Wall** | `ArchHole` / `ArchHoleQuick` | Fast wall opening maker. Left-click prompts for door/wall, sill and lintel heights; Right-click cuts opening using previous heights. |
-| **Door Generator** | `ArchDoor` / `ShalikDoor` | Modern single, double, unequal leaves, pivot, sliding, frame profiles, hardware, and glass inserts. |
-| **Window Generator** | `ArchWindow` / `ShalikWindow` | Fixed, casement, sliding, awning, bifold, multi-pane grids, sills, and transom configurations with auto wall cuts. |
-| **Staircase Generator** | `ArchStair` / `ShalikStair` | 10 stair systems: Sawtooth, Closed Housed, Central Mono-Stringer, Cantilevered Floating, Spiral, and Dogleg. |
-| **Railing Generator** | `ArchRailing` / `ShalikRailing` | 10 railing types: Frameless glass shoe, glass standoff pins, post & clamp, cable rail, and balusters. |
-| **Smart Wall Generator** | `ArchWall` / `ShalikWall` | VisualARQ-style Smart Walls with individual polyline segment editing, Cyan length & Orange height drag arrows, 45° auto-miter corner joins, and live hole/door/window cut preservation. |
-| **Escalator Generator** | `ArchEscalator` / `ShalikEscalator` | Commercial escalators and moving walkways with live 3D truss, step treads, and balustrades. |
-| **Curtain Wall Facade** | `ArchCurtainWall` / `ShalikCurtainWall` | Modern facade grid generator with mullions, transoms, spandrels, and baseline alignment. |
-| **Truss Generator** | `ArchTruss` / `ArchTruss2D` | Structural Pratt, Warren, Howe, and X-braced trusses in solid 3D or 2D planar centerline drafting. |
-| **Space Truss Generator** | `ArchSpaceTruss` / `ShalikSpaceTruss` | Surface-driven 3D structural space frames with pyramid grids and MERO spherical nodes. |
-| **Tree & Forest Array** | `ArchTree` / `ArrayTree` | Parametric 3D architectural vegetation (Softwood, Hardwood) and linear/radial forest scattering. |
-| **Louver & Sunshade** | `ArchLouver` / `ShalikLouver` | Architectural brise-soleil, aerodynamic fins, vertical and horizontal sunshades. |
-| **Pitch Roof Generator** | `ArchPitchRoof` / `PitchRoof` | Hip, gable, shed, and gambrel roofs with 6 tile/cladding types and timber/steel framing systems. |
-| **Security & Privacy Grill** | `ArchGrill` / `ShalikGrill` | Architectural window grills and geometric screens with 12 distinct patterns and bar profiles. |
-| **Window Blinds & Shades** | `ArchBlind` / `ShalikBlind` | Venetian, Vertical, Roller, and Matchstick window shades with customizable slat rotation angles. |
-| **Road & Pavement** | `ArchRoad` | Urban road corridors, asphalt curbs, sidewalks, crosswalks, and street lighting. |
-| **Electric Utility Pole** | `ArchElectricPole` | Modern electric utility pole & overhead power line corridor generator. |
-| **License & Suite Info** | `ArchAbout` / `ArchActivate` | Credits dialog, suite version diagnostics, and license activation management. |
+| Tool | Command | What it makes | Options |
+| :--- | :--- | :--- | :---: |
+| **Smart Wall** | `ArchWall` `WallFromCurves` | Draw walls directly, or turn plan lines into walls. Corners join by themselves, and every wall stays editable with length and height arrows in the viewport. The Wall tool stays free after the trial ends. | [13](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-wall.html) |
+| **Smart Slab** | `ShalikSlab` `ArchSlab` | Floor and roof slabs from corners, closed curves or existing surfaces. Attach walls to a slab and they follow its height, including sloped and curved roofs. | [15](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-slab.html) |
+| **Curtain Wall** | `ArchCurtainWall` | Multi-floor glass facades along straight or curved paths, with mullions, transoms, spandrels and point-fixed spider glass. | [13](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-curtain-wall.html) |
+| **Door** | `ArchDoor` `ArchDoorInWall` | Single, double, folding, sliding and pivot doors with sidelights. Place one on its own, or put it in a wall and the opening is cut for you. | [49](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-door.html) |
+| **Window** | `ArchWindow` `ArchWindowInWall` | From fixed and sliding windows to arches, bays, pivots and tilt & turn, with curtains, shading and handles. | [78](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-window.html) |
+| **Hole in Wall** | `ArchHole` `ArchHoleQuick` | Clean openings in Smart Walls and ordinary wall solids. Set the sill and head height, and move the opening later. Arched, round, gable and sloped windows cut matching openings. | [8](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-hole.html) |
+| **Stair** | `ArchStair` `ArchStairWithRailing` | 50 stair types, from a straight concrete flight to spiral, floating and folded steel. Risers and treads are worked out from the floor height. | [55](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-stair.html) |
+| **Railing** | `ArchRailing` | 35 railing types: glass, cable, pickets, masonry, planter, jali, timber and full-height screens. They follow straight, sloped and curved paths. | [41](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-railing.html) |
+| **Escalator & Moving Walk** | `ArchEscalator` | Escalators and moving walks with glass or panel balustrades, in single, parallel, crisscross and stacked arrangements. | [9](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-escalator.html) |
+| **Truss** | `ArchTruss` `ArchTruss2D` | Trusses between two chord curves, straight or curved. Bake them as solids, separate members, surfaces or centerlines. | [27](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-truss.html) |
+| **Space Truss** | `ArchSpaceTruss` | Double-layer space frames and grids over flat or curved surfaces, with node joints and structural profiles. | [30](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-space-truss.html) |
+| **Pitch Roof** | `ArchPitchRoof` | Pitched roofs from a footprint, with the covering, eave trims and the timber or steel structure underneath. | [38](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-pitch-roof.html) |
+| **Brick Jali** | `BrickJali` `ArchBrickJali` | Perforated brick walls and breeze-block screens along lines, arcs and freeform paths, brick by brick. | [28](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-brick-jali.html) |
+| **Grill & Screen** | `ArchGrill` | Window grills, balcony screens, gates and mashrabiya panels in 20 patterns. | [28](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-grill.html) |
+| **Louver** | `ArchLouver` | Vertical fins and horizontal slats for facades, with four blade shapes and a live angle slider. | [10](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-louver.html) |
+| **Window Blind** | `ArchBlind` | Venetian, vertical, roller and bamboo blinds that open and tilt with a slider. | [12](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-blind.html) |
+| **Road** | `ArchRoad` | Streets from centerlines, or ring roads and paved areas from closed curves, with sidewalks, markings, lights and poles. | [18](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-road.html) |
+| **Railway** | `ShalikRailway` `ArchRailway` | Railway tracks along a centerline: ballasted, metro slab, viaduct, tram and heritage timber. | [12](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-railway.html) |
+| **Electric Pole** | `ArchElectricPole` | A single pole at a point, or a whole power line along a curve with sagging wires, transformers and street lamps. | [10](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-electric-pole.html) |
+| **Tree** | `ArchTree` `ArrayTree` | 24 tree models placed along paths or scattered over surfaces, with random size, rotation and lean. | [36](https://arch-sakhawat.github.io/SHALIK-For-Rhino/tool-tree.html) |
+
+**Utilities:** `Smart3D` prepares a model for 3D printing, `ShalikOptimize` turns repeated objects into shared blocks, `ShalikSectionStyle` sets section fills, `ShalikOrganizeLayers` tidies layers, and `ShalikLicense` opens the license window.
 
 ---
 
 ## 💳 Pricing & License Plans
 
-### 🎓 Student Special Offer
-> [!IMPORTANT]
-> ### 🎓 MANDATORY: Proof of Student Status Required
-> **Student Discount Eligibility**: This special subsidized rate is strictly reserved for currently enrolled **Architecture, Engineering, Planning, and Design Students**.
-> 
-> **Proof of student status MUST be provided** when requesting your key:
-> - Clear photo of your **valid institutional Student ID Card** (showing valid academic year/date), OR
-> - Official university semester registration receipt / student enrollment certificate.
-> 
-> *Applications submitted without verifiable student proof will NOT be eligible for student pricing and will be charged standard commercial rates.*
+**Free trial:** every tool, 7 days, once per computer, verified with an email code inside Rhino. The Wall tool stays free after the trial.
 
-| Student Plan | Validity | Price (BDT) | Scope & Features |
-| :---: | :---: | :---: | :--- |
-| **1 Month** | **30 Days** | **500 ৳** | Complete access to all 15 architectural generators + updates |
-| **6 Months** | **180 Days** | **800 ৳** | Complete access to all 15 architectural generators + updates |
-| **12 Months (1 Year)** | **365 Days** | **1,000 ৳** | Full suite access for a full year, prioritized support & all updates |
-| **Lifetime Student** | **Never expires** | **1,500 ৳** | Best value: Pay once. Study use only, not for paid client work |
+| Plan | Validity | Price | Use |
+| :--- | :--- | :---: | :--- |
+| **1 Month Student** | 30 days | **500 Tk** / $5 | Study only |
+| **6 Months Student** | 180 days | **800 Tk** / $8 | Study only |
+| **12 Months Student** | 365 days | **1,000 Tk** / $10 | Study only |
+| **Lifetime Student** | Never expires | **1,500 Tk** / $15 | Study only, no paid work |
+| **Commercial Studio** | Lifetime | **5,000 Tk** / $50 | Includes paid client and studio work |
 
-### 🏢 Commercial & Professional Licenses
-- **Commercial Studio: 5,000 ৳ ($50), lifetime.** For architects, studios, visualization firms and companies. Includes paid client work.
-- For several computers or a quotation, please contact directly via [**WhatsApp (+8801521776439)**](https://wa.me/8801521776439) or [**Email (arch.sakhawat@gmail.com)**](mailto:arch.sakhawat@gmail.com).
+Student plans are for students only.
 
 ---
 
-## 📱 Payment Method (bKash)
+## 🛒 How to Buy
 
-Follow these simple steps to purchase and activate your license:
+1. **Open Buy Now in Rhino.** Run `ShalikLicense` and click **Buy Now**.
+2. **Choose your plan.**
+3. **Send the money.** Scan the QR code in the window with bKash, Nagad or your bank app and type the exact amount, or use **Send Money** to `01750955823`.
+4. **Fill in your payment details.** Full name, the mobile number you paid from and the transaction ID (TrxID). Student plans also need your university and current semester. WhatsApp is optional. Your Machine ID is added for you.
+5. **Verify your email and submit.** Click **Send code**, enter the 6-digit code, then click **Submit order**. If this computer has not used the free trial yet, a 7-day trial starts at once.
+6. **Paste your license key.** It arrives by email within 24 hours. Run `ShalikLicense` again, paste it and activate.
 
-### Step 1: Send Money via bKash
-- **bKash Personal Number:** `01750955823`
-- Send the exact amount for your chosen plan (**500**, **800**, **1,000** or **1,500 Taka** for students; **5,000 Taka** for Commercial Studio).
-
-### Step 2: Send Your Order From Rhino
-Run `_ShalikLicense`, click **Buy Now**, fill in the form, verify your email with the 6-digit code and click **Submit order**. Your Machine ID is sent automatically, and if this computer has not used the free trial yet, a 7-day trial starts at once.
-
-### Step 3: Send Verification Documents (Students, or if you did not order from Rhino)
-After sending the money, send the following items via WhatsApp or Email:
-1. 📸 **Payment Proof**: bKash payment screenshot or TrxID.
-2. 💻 **Machine ID**: Copied from Rhino 8 (`SHLK-XXXX-XXXX-XXXX`).
-3. 🎓 **Proof of Student Status (Mandatory)**: Clear photo of your valid Student ID card.
-
-- 💬 **WhatsApp:** [**+8801521776439**](https://wa.me/8801521776439) (`01521776439`)
-- 📧 **Email:** [**arch.sakhawat@gmail.com**](mailto:arch.sakhawat@gmail.com)
-
-> 💡 **Where to find your Machine ID:**  
-> Open Rhino 8, click any Shalik tool (or type `ArchActivate`), and click the **Copy Machine ID** button.
-
-### Step 3: Receive Activation Key
-- You will receive your genuine **Activation Key within 24 hours** via WhatsApp or Email.
-- Paste the key into the Shalik Activation window and click **Activate License**.
-- The status turns green immediately (**ACTIVE**), unlocking all tools!
+Paying in USD from outside Bangladesh, or need help with an order? Message [WhatsApp +8801521776439](https://wa.me/8801521776439) or [arch.sakhawat@gmail.com](mailto:arch.sakhawat@gmail.com).
 
 ---
 
 ## 💻 System Requirements
 
 - **Operating System**: Windows 10 or Windows 11 (64-bit).
-- **Host Application**: **McNeel Rhinoceros 8** (version 8.0 or newer).
+- **Host Application**: **McNeel Rhinoceros 8 or 9**.
 - **Hardware**: Standard 64-bit Intel/AMD CPU, 8 GB+ RAM, OpenGL 4.1-capable GPU.
 
 ---
@@ -191,37 +153,37 @@ After sending the money, send the following items via WhatsApp or Email:
 
 ### Step 1: Download
 Download the latest installer directly using either link below:
-- 📥 **[Download Shalik-1.1.5-Setup.exe (Direct GitHub Raw)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.5-Setup.exe)**
-- 📥 **[Alternative Mirror Link (raw.githubusercontent.com)](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.5-Setup.exe)**
+- 📥 **[Download Shalik-1.1.8-Setup.exe (Direct GitHub Raw)](https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe)**
+- 📥 **[Alternative Mirror Link (raw.githubusercontent.com)](https://raw.githubusercontent.com/arch-sakhawat/SHALIK-For-Rhino/main/Shalik-1.1.8-Setup.exe)**
 
 ### Step 2: Install
-1. Make sure **Rhino 8 / 9 is closed**.
-2. Double-click `Shalik-1.1.5-Setup.exe`.
+1. Make sure **Rhino is closed**.
+2. Double-click `Shalik-1.1.8-Setup.exe`.
 3. Follow the installation wizard. The installer automatically deploys the plug-in (`Shalik.rhp`), toolbar (`Shalik.rui`), and aliases.
 4. Click **Finish**.
 
-### Step 3: Launch Rhino 8
-1. Open Rhino 8.
+### Step 3: Launch Rhino
+1. Open Rhino 8 or 9.
 2. The **Shalik** ribbon tab and toolbar will load automatically at the top of your workspace.
 
 ---
 
 ## ❓ Frequently Asked Questions (FAQ)
 
-### What is Shalik for Rhino 8?
-Shalik is a professional parametric architectural modeling plug-in for McNeel Rhinoceros 8 (Windows x64). It allows architects and 3D visualizers to quickly create IBC/EN compliant doors, windows, stairs, railings, walls, roofs, and trusses without writing Grasshopper scripts.
+### What is Shalik?
+A parametric architecture plug-in for Rhinoceros 8 and 9 on Windows. It makes doors, windows, stairs, railings, walls, roofs, trusses and more without Grasshopper.
 
 ### Can I modify parametric objects after creating them?
-Yes! Shalik includes a **Double-Click Edit Dispatcher**. Simply double-click any previously generated door, window, stair, or railing in your Rhino viewport to reopen its dialog and adjust parameters on the fly.
+Yes. Double-click a door, window, stair, wall or railing to reopen its settings and change it.
 
 ### How does automatic wall opening cutting work?
-Using `ArchDoorInWall` or `ArchWindowInWall`, click on any Rhino solid wall polysurface. The tool automatically performs solid Boolean difference cuts and inserts the parametric door or window assembly at the exact location.
+Place a door or window on a wall and the opening is cut for you. You can also run `ArchDoorInWall` or `ArchWindowInWall` and click a wall.
 
 ### Does Shalik support both Imperial (Inches) and Metric (Millimeters)?
-Yes! Shalik features document unit intelligence and dynamically scales all parametric parameters, clearance thresholds, and profiles according to whether your Rhino document is set to Inches, Feet, Millimeters, Centimeters, or Meters.
+Yes. It follows your Rhino file: millimeters, centimeters, meters, inches or feet.
 
 ### Do I own the 3D models I create with Shalik?
-Yes! All 3D geometric models, drawings, BIM assemblies, and renderings created with Shalik belong **100% to you**. You can freely use them in commercial architectural projects, client deliverables, and construction documents with zero royalty fees.
+Yes! All 3D geometric models, drawings, BIM assemblies, and renderings created with Shalik belong **100% to you**. There are no royalty fees. Paid client work needs the Commercial Studio plan; student plans are for study only.
 
 ---
 

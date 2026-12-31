@@ -2,12 +2,12 @@
     "latest_version":  "1.1.8.0",
     "update_type":  "installer",
     "min_rhino_version":  "8.0",
-    "release_date":  "2026-12-30",
-    "file_size_mb":  13.76,
+    "release_date":  "2026-12-31",
+    "file_size_mb":  13.77,
     "download_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe",
     "installer_url":  "https://github.com/arch-sakhawat/SHALIK-For-Rhino/raw/main/Shalik-1.1.8-Setup.exe",
-    "installer_sha256":  "3832A5F5A2B944965A6C415E9509825686CFE7F280221DF34BEE1E47D31BA270",
-    "installer_sig":  "LF2HChXu1Q6MKxuuNiGobnsh2JpwJ10wfRa5pn9y5TcTW6aOmSTIh1sob74kfPUvvQgHMx9k6WmyVmxIIk0l8F14tm4roBPfs8fUMOzUVojoGtBDW75/2kFpygaTzvQSlcEC6rlmjnkCUzfki9Y6wpPsatMWas4fP8mPTW1nbJILut5wT0nrml2Auvh/Y3qHZjFk2t8ZDlnCo16k4hiwB0V4AxGODjzsEFdigng6xSwODK0VRZslI2P6Rur9NmAWzS8vW820aLE2EFMbmeGtyO7ONqJaOqn/8fSkutIBrvYIheHhXqxx8/R2qPJVqlsAZbY/VAKYqghUQxFFa5Ztmg==",
+    "installer_sha256":  "55BBDFFCA1D7DDF6F288751A2B9CA2719032CFDC96A34EE305A3A4453CC9847A",
+    "installer_sig":  "qSAnO7mHD7o/oyXrsyyQ1dhZzvoaA05Ye4HZgdwj/MHw5WfgzWQuS/CDa0xfLlH+n+TSlpuuNLW/bAJK5okD2XcgNDdoC6MpLzl3FGFvEG0jCEZeJU/9t6wrtPoLC0QtOgR9u+Fs7Kyut7jPVjEjuC0YBGdUjfabPNg9kOnhlEJgp4bqhlcCj8j7DNdLMWZa/Vli76QPCwF+nCieekFIUUhTuaceyhbKwR4SevbjSy3P1s8rdtoqdirQS2jdrFNZ36ytV1V8jx9brNcttliflDHJwlHU2gMizBzhg7zTFE0sbGY0VLbdNLBrxLkj9yU9Qi74LYEQscGOqHaSKqeH2w==",
     "title":  "Shalik 1.1.8.0 - Architectural Modeling Suite for Rhino 8 \u0026 9",
     "changelog":  [
                       "Buy a license without leaving Rhino: choose a plan, verify your email with a 6-digit code and send the order. A 7-day trial starts at once if this computer has not used one",
@@ -15,6 +15,6 @@
                       "Machine ID is now tied to the motherboard and processor, so Windows updates no longer change it",
                       "Stronger license protection and clearer License window"
                   ],
-    "installer_size_bytes":  14430903,
-    "manifest_sig":  "WeZcM4YeiLgG5QAn2MOFarP/16DankLsLR2PQDd68/GUMO6ZH94V3DueO/B9+qZtBR6Rm1qmwXXvAx6iGZDypvGzXz07MqWYfHzOUHbg6ABjOubSTFh0JcAM1P2tGyUd6kIY05X65BJ3do2VIty78xDQfRbGzVv9LjW3U0/FCWXoZbN44g0CYwYICfJUfru+ANymxm3h04iJMuX+n5OTjs+Tz/BHfJ4ojY1t0L42PSsdu84nNOAKlf1zSnholwdBr+7rI22Atn2UR2CZHGABEQy2f3FYX692PbSaJELT9PW0DuBYMgRE1YN7nG+gIYvONbKzdLbC43m2U94rCtb7gQ=="
+    "installer_size_bytes":  14435276,
+    "manifest_sig":  "oePfVYsE7wRAPClO9VysZssXxY6kYZbRpwTHGZSFDNfSNKpDv3J784PSQ47oMwj0GDDGqa+pqz4oJYjvTuSmqpRYkU6Wf/8zJ2wIDKk0jswoym4OSGcXO4H/uxXdybx6zA3z6FEASqQ+0Xqlx6f16idYDOasWJnvYMdj7jTLifLesr7N2nB/2l0I/iLmj3sves9JnkgWYUk5tbRb3QPq1eCj8XBDOA50nz0Yh4DfjiOZElGYd3ynOXd4nultC/f9qqiy2jsyxAgoolZNUsBHXzAoDgCqgph2Au3Anf2IoCBLSds6ZyjSpMP2oNT1OUxvFYY/VMcK6YrCOYKmZyrD8w=="
 }

@@ -1,0 +1,1314 @@
+{
+ "ShalikBlindSettings.BlindTypeNames": [
+  "Horizontal Venetian Blind (Wood / Aluminum Slats)",
+  "Vertical Louver Blind (Track, Stems & Bottom Chain)",
+  "Roller Shade (Cassette / Tube, Hem Bar & Bead Chain)",
+  "Woven Bamboo Matchstick Blind (Valance & Bottom Roll)"
+ ],
+ "ShalikBlindSettings.ControlSideNames": [
+  "Right-Hand Control Chain / Cord",
+  "Left-Hand Control Chain / Cord"
+ ],
+ "ShalikBlindSettings.CordFinishNames": [
+  "Natural Cotton / Jute Twine",
+  "Dark Espresso / Black Tape",
+  "Crisp White Cord / Tape",
+  "Stainless Steel Bead Chain",
+  "Warm Linen Beige"
+ ],
+ "ShalikBlindSettings.HardwareFinishNames": [
+  "Anodized Brushed Silver",
+  "Matte Architectural White",
+  "Matte Jet Black",
+  "Anodized Dark Bronze",
+  "Warm Antique Brass",
+  "Matching Wood / Bamboo"
+ ],
+ "ShalikBlindSettings.HeadrailStyleNames": [
+  "Square Architectural Fascia Valance",
+  "Rounded Designer Cassette Pelmet",
+  "Exposed / Traditional Headrail & Brackets"
+ ],
+ "ShalikBlindSettings.LadderStyleNames": [
+  "Braided String Ladder Cords + Rungs",
+  "Wide Decorative Cloth Ladder Tapes (1.5\")"
+ ],
+ "ShalikBlindSettings.SlatFinishNames": [
+  "Natural Golden Bamboo / Teak",
+  "Smoked Caramel Bamboo",
+  "Warm Basswood / White Oak",
+  "American Dark Walnut",
+  "Crisp Matte White",
+  "Soft Alabaster / Cream Linen",
+  "Brushed Satin Aluminum",
+  "Architectural Charcoal Fabric",
+  "Solar Translucent Gray"
+ ],
+ "ShalikBlindSettings.VaneStackNames": [
+  "Stack Left Side",
+  "Stack Right Side",
+  "Split Center (Bi-Parting)"
+ ],
+ "ShalikBrickJaliSettings.BrickFinishNames": [
+  "Classic Dhaka Red Terracotta",
+  "Exposed Wirecut Rustic Red",
+  "Kiln-Burnt Dark Clinker",
+  "Warm Buff Sandstone Brick",
+  "Architectural Charcoal Black",
+  "Whitewashed Lime Brick",
+  "Cream Travertine Brick",
+  "Natural Concrete Gray"
+ ],
+ "ShalikBrickJaliSettings.BrickPresetNames": [
+  "BD / Metric Standard (9.5 x 4.5 x 2.75 in)",
+  "US Modular Standard (7.625 x 3.625 x 2.25 in)",
+  "Long Roman Slim (11.625 x 3.625 x 1.625 in)",
+  "Custom Brick Dimensions"
+ ],
+ "ShalikBrickJaliSettings.MortarFinishNames": [
+  "Natural Cement Gray",
+  "Warm Sand Mortar",
+  "Dark Charcoal Mortar",
+  "White Lime Mortar",
+  "Matte Black Steel Frame"
+ ],
+ "ShalikBrickJaliSettings.PatternTypeNames": [
+  "Classic Hit-and-Miss Running Bond Jali",
+  "Wide-Gap Checkerboard / Honeycomb Jali",
+  "Deep Header-Bond Brise-Soleil Jali",
+  "Diamond / Lozenge Corbelled Jali",
+  "Cross / Plus (+) Geometric Jali",
+  "Parametric Ripple / Undulating Relief Wall",
+  "Graduated Gradient Perforation (Solid to Open)",
+  "Stacked Soldier-Course Vertical Slit Jali",
+  "Basketweave / Parquet Open Jali",
+  "Organic Stochastic Relief Art Screen",
+  "Modular Jali - Quatrefoil Scallop Star (Terracotta)",
+  "Modular Jali - 4-Petal Bloom + Accent Hoods",
+  "Modular Jali - 8-Petal Lotus + Privacy Hoods",
+  "Modular Jali - Circle-in-Square Breeze Block",
+  "Modular Jali - Diamond X-Lattice Breeze Block",
+  "Modular Jali - 4-Cell Grid Mullion Breeze Block",
+  "Modular Jali - Islamic 8-Point Octagon Star",
+  "Modular Jali - Hourglass / Bowtie Breeze Block",
+  "Modular Jali - 45-Deg Diagonal Sun-Breaker Tile",
+  "Modular Jali - 3D Rain-Hood / Scoop Louver Wall"
+ ],
+ "ShalikCurtainWallSettings.CwStyleNames": [
+  "Standard Captured (Mullions + Transoms)",
+  "Structural Silicone Glazing (SSG - Flush Exterior)",
+  "Vertical Architectural Fins (Brise-Soleil)",
+  "Horizontal Sunshade Louvers + Mullions",
+  "Point-Fixed Spider Glass Curtain Wall"
+ ],
+ "ShalikCurtainWallSettings.FlipNames": [
+  "Standard Exterior Side",
+  "Flipped Exterior Side (Reverse)"
+ ],
+ "ShalikCurtainWallSettings.FrameFinishNames": [
+  "Anodized Dark Bronze",
+  "Matte Jet Black Aluminum",
+  "Clear Anodized Silver",
+  "Architectural Charcoal Gray",
+  "Pure White Fluorocarbon",
+  "Champagne Gold Anodized"
+ ],
+ "ShalikCurtainWallSettings.GlassFinishNames": [
+  "Shalik Glass (Unified)"
+ ],
+ "ShalikCurtainWallSettings.LayoutRuleNames": [
+  "Equal Spacing (Target Width)",
+  "Fixed Exact Spacing + Remainder Bay"
+ ],
+ "ShalikCurtainWallSettings.PerimeterOptNames": [
+  "Enabled (Base Sill + Top Coping + Corner Posts)",
+  "Mullions & Transoms Only"
+ ],
+ "ShalikCurtainWallSettings.SpandrelFinishNames": [
+  "Dark Frit Spandrel Glass",
+  "Matching Frame Metal Panel",
+  "Shadow Box Charcoal",
+  "Opaque Deep Blue Glass"
+ ],
+ "ShalikCurtainWallSettings.SpiderBackupNames": [
+  "Structural Glass Fins + Bolted SS Splice Plates (Full Transparency)",
+  "Circular Structural Steel Pipe Mullions + Welded Stand-Offs",
+  "Tension Cable-Truss Backup (Vertical Cables + Horizontal Spreaders)",
+  "Rectangular Hollow Steel Box Mullions",
+  "Frameless Spider Glass Only (No Interior Backup Structure)"
+ ],
+ "ShalikCurtainWallSettings.SpiderChannelOptNames": [
+  "Full Base Sill & Top Header U-Channel Shoes",
+  "Bottom Base Sill U-Channel Only",
+  "Frameless / Silicone-Glazed Edges Only"
+ ],
+ "ShalikCurtainWallSettings.SpiderFinFinishNames": [
+  "Low-Iron Laminated Fin Glass",
+  "Ultra-Clear Starphire Fin",
+  "Matte Charcoal Steel Backup",
+  "Brushed Galvanized Steel Backup",
+  "Architectural White Steel Backup"
+ ],
+ "ShalikCurtainWallSettings.SpiderHwFinishNames": [
+  "Satin Brushed 316 Stainless Steel",
+  "Mirror Polished Chrome Steel",
+  "Matte Jet Black Anodized",
+  "Architectural Champagne Bronze"
+ ],
+ "ShalikCurtainWallSettings.SpiderStyleNames": [
+  "Heavy X-Type 4-Way Spider + 2-Way Mid-Height Spiders",
+  "Standard X-Type 4-Way Spiders at Panel Corners Only",
+  "Compact H-Type Orthogonal 4-Way Spiders"
+ ],
+ "ShalikDoorLayoutRegistry": [
+  "Single door",
+  "Double door",
+  "Single + Left sidelight",
+  "Single + Right sidelight",
+  "Folding Door (Bi-Fold / Accordion)",
+  "Sliding Door (Track / Multi-Panel)",
+  "Pivot Main Entrance (Offset Pivot)",
+  "Single + Dual sidelights (Left & Right)",
+  "Double + Dual sidelights (Grand Entrance)",
+  "Pivot + Dual sidelights (Grand Pivot)"
+ ],
+ "ShalikDoorSettings.AlignNames": [
+  "Center (Centered in Wall)",
+  "Inside (-Y Interior)",
+  "Outside (+Y Exterior)"
+ ],
+ "ShalikDoorSettings.CasingSidesNames": [
+  "Both sides",
+  "Front only (+Y)",
+  "Back only (-Y)"
+ ],
+ "ShalikDoorSettings.CountNames": [
+  "Single door",
+  "Double door",
+  "Single + Left sidelight",
+  "Single + Right sidelight",
+  "Folding Door (Bi-Fold / Accordion)",
+  "Sliding Door (Track / Multi-Panel)",
+  "Pivot Main Entrance (Offset Pivot)",
+  "Single + Dual sidelights (Left & Right)",
+  "Double + Dual sidelights (Grand Entrance)",
+  "Pivot + Dual sidelights (Grand Pivot)"
+ ],
+ "ShalikDoorSettings.FoldLayoutNames": [
+  "Single-Side Fold (Stack to Hinge Side)",
+  "Two-Side Fold (Center-Split Both Sides)"
+ ],
+ "ShalikDoorSettings.GlassDoorStyleNames": [
+  "Modern Slim-Frame Full Glass (Architectural)",
+  "Crittall / Steel-Grid Mullions (Multi-Lite)",
+  "Cafe / Commercial Half-Transom Glass",
+  "Frameless Structural Glass (Top & Bottom Rails)"
+ ],
+ "ShalikDoorSettings.HandleNames": [
+  "None",
+  "Lever + back plate (original)",
+  "Round knob",
+  "Vertical pull bar",
+  "Lever + round rose",
+  "Flush / recessed pull",
+  "D-pull handle",
+  "T-bar handle",
+  "Lever + square rose + lock escutcheon",
+  "Full-height square architectural bar",
+  "Smart mortise keypad + flat lever"
+ ],
+ "ShalikDoorSettings.HingeNames": [
+  "Left hinge",
+  "Right hinge"
+ ],
+ "ShalikDoorSettings.HwNames": [
+  "Matte Black",
+  "Brushed Steel",
+  "Brass",
+  "Chrome",
+  "Satin Bronze",
+  "Champagne Gold"
+ ],
+ "ShalikDoorSettings.LeafNames": [
+  "Oak",
+  "Walnut",
+  "White Paint",
+  "Black",
+  "Light Gray",
+  "Natural Pine",
+  "Charcoal Gray",
+  "Warm Taupe",
+  "Smoked Oak",
+  "Burmese Teak",
+  "Architectural Bronze",
+  "Architectural Concrete"
+ ],
+ "ShalikDoorSettings.SidesNames": [
+  "Both sides",
+  "Front only (+Y)",
+  "Back only (-Y)"
+ ],
+ "ShalikDoorSettings.SlideLayoutNames": [
+  "Single-Side Bypass (Slide One Direction)",
+  "Center-Parting (Bi-Parting Both Sides)"
+ ],
+ "ShalikDoorSettings.StyleNames": [
+  "Fluted + reveals (original)",
+  "Flush (plain)",
+  "Horizontal reveals",
+  "Full-width flutes",
+  "Shaker panels",
+  "Glass panel",
+  "Diagonal grooves + sidelight",
+  "Center vertical lite + muntins",
+  "Half-glass 6-lite + bottom shaker",
+  "Curved fluted zone",
+  "Rounded top glass + bottom molding",
+  "Asymmetric Slit Lite + Metal Inlays",
+  "Vertical Timber Batten Cladding",
+  "Minimalist Mondrian Shadow-Gap Blocks",
+  "Modern Chevron Plank Entrance",
+  "Split Plinth & Fluted Entrance",
+  "Horizontal Louvered Modern Gate",
+  "Slim Steel-Framed Fluted Glass",
+  "Minimalist Pill-Arch Lite Entrance",
+  "Contemporary Ribbed Main Gate"
+ ],
+ "ShalikDoorStyleRegistry": [
+  "Fluted + reveals (original)",
+  "Flush (plain)",
+  "Horizontal reveals",
+  "Full-width flutes",
+  "Shaker panels",
+  "Glass panel",
+  "Diagonal grooves + sidelight",
+  "Center vertical lite + muntins",
+  "Half-glass 6-lite + bottom shaker",
+  "Curved fluted zone",
+  "Rounded top glass + bottom molding",
+  "Asymmetric Slit Lite + Metal Inlays",
+  "Vertical Timber Batten Cladding",
+  "Minimalist Mondrian Shadow-Gap Blocks",
+  "Modern Chevron Plank Entrance",
+  "Split Plinth & Fluted Entrance",
+  "Horizontal Louvered Modern Gate",
+  "Slim Steel-Framed Fluted Glass",
+  "Minimalist Pill-Arch Lite Entrance",
+  "Contemporary Ribbed Main Gate"
+ ],
+ "ShalikElectricPoleSettings.GuyWireOptNames": [
+  "Auto (Enabled on End/Anchor Poles)",
+  "Enabled on All Poles",
+  "Disabled"
+ ],
+ "ShalikElectricPoleSettings.LampOptNames": [
+  "Attached Curved Gooseneck Cobra-Head LED",
+  "Attached Straight Angled Utility Bracket Lamp",
+  "None (No Street Light Fixture)"
+ ],
+ "ShalikElectricPoleSettings.PoleTypeNames": [
+  "Standard Double Cross-Arm Utility Pole (HV + MV)",
+  "Single Cross-Arm Distribution Pole + Ridge Pin",
+  "Heavy 3-Tier Sub-Transmission Pole (HV + MV + LV)",
+  "H-Frame Twin-Pole Sub-Transmission Structure",
+  "Urban Spun-Concrete Pole + Vertical Side Rack",
+  "Dead-End / Anchor Pole with Guy-Wire Assembly"
+ ],
+ "ShalikElectricPoleSettings.TransformerOptNames": [
+  "Single Cylindrical Distribution Transformer",
+  "Twin / 3-Phase Bank (2 Cylindrical Tanks)",
+  "Every 2nd Pole Only (For Multi-Pole Lines)",
+  "None (No Transformer)"
+ ],
+ "ShalikEscalatorSettings.BalustradeStyleNames": [
+  "Frameless Glass",
+  "Framed Glass + Top/Bottom Rails",
+  "Solid Metal / Panel Balustrade"
+ ],
+ "ShalikEscalatorSettings.DirectionNames": [
+  "Forward (Start -> End)",
+  "Reversed (End -> Start)"
+ ],
+ "ShalikEscalatorSettings.LandingOptNames": [
+  "Enabled (Entry & Exit Comb Plates)",
+  "None"
+ ],
+ "ShalikEscalatorSettings.LayoutNames": [
+  "Single Unit",
+  "Parallel Twin (Same Direction)",
+  "Parallel Twin (Opposite Direction)",
+  "Criss-Cross (Stacked Scissor)"
+ ],
+ "ShalikEscalatorSettings.ModeNames": [
+  "Escalator (Stepped)",
+  "Moving Walk (Flat / Inclined Ramp)"
+ ],
+ "ShalikGrillSettings.BarFinishNames": [
+  "Matte Jet Black Powdercoat",
+  "Anodized Champagne Bronze",
+  "Warm Woodgrain Louver",
+  "Brushed Stainless Steel",
+  "Architectural Charcoal Gray",
+  "Weathering Corten Steel",
+  "Pure Architectural White",
+  "Satin Brass Gold"
+ ],
+ "ShalikGrillSettings.BarProfileNames": [
+  "Rectangular Flat Bar / Box Tube",
+  "Square Solid / Hollow Bar",
+  "Circular Round Pipe / Rod",
+  "Rotated 45 deg Diamond Square Bar"
+ ],
+ "ShalikGrillSettings.FrameFinishNames": [
+  "Matte Jet Black Powdercoat",
+  "Architectural Charcoal Gray",
+  "Anodized Champagne Bronze",
+  "Brushed Stainless Steel",
+  "Weathering Corten Rust",
+  "Pure Architectural White",
+  "Warm Woodgrain Aluminum"
+ ],
+ "ShalikGrillSettings.FrameStyleNames": [
+  "Full 4-Sided Perimeter Box Frame",
+  "Top & Bottom Rails Only (Frameless Sides)",
+  "Left & Right Jambs Only (Frameless Top/Bot)",
+  "Frameless (Direct Wall-Mounted Bars)"
+ ],
+ "ShalikGrillSettings.GrillTypeNames": [
+  "Vertical Fluted Slat / Baffle Grill (Modern Linear)",
+  "Horizontal Angled Louver Grill (Sun-Shading Blades)",
+  "Minimalist Square Grid / Eggcrate Matrix Grill",
+  "Offset Brick-Bond Rectangular Security Grill",
+  "Diamond / Diagrid Intersecting Lattice Grill",
+  "Chevron / Herringbone V-Pattern Feature Grill",
+  "Asymmetric Mondrian Modern Window/Balcony Grill",
+  "Double-Rail Architectural Picket & Spear Gate Grill",
+  "Woven / Interlaced Double-Layer Flat-Bar Grill",
+  "Geometric Hexagonal Honeycomb Screen Grill",
+  "Modern Ring & Tangential Bar Accent Grill",
+  "CNC Laser-Cut Perforated Architectural Panel",
+  "Classic Horizontal Security Bar Grill (Residential Window)",
+  "Staggered Rectangular Slot / Modern Jaali Grill",
+  "Concentric Nested Square / Framed Box Grill",
+  "Classic Cross-X / St. Andrew's Panel Grill",
+  "Moroccan / Islamic 8-Point Star Mashrabiya Grill",
+  "Arched Cathedral / Roman Mullion Window Grill",
+  "Radial Sunburst / Art Deco Fan Grill",
+  "CNC Laser-Cut Diamond Jaali Perforated Panel"
+ ],
+ "ShalikGrillSettings.HwFinishNames": [
+  "Matte Black Steel",
+  "Brushed Stainless Chrome",
+  "Satin Brass Accent"
+ ],
+ "ShalikGrillSettings.OrientModeNames": [
+  "Vertical Elevation (Window / Balcony / Gate)",
+  "Horizontal Plan (Skylight / Floor Grate / Pergola)"
+ ],
+ "ShalikLouverSettings.BladeFinishNames": [
+  "Western Red Cedar Wood",
+  "Natural Oak Timber",
+  "Dark Walnut Timber",
+  "Anodized Dark Bronze",
+  "Architectural Charcoal",
+  "Matte Jet Black Aluminum",
+  "Brushed Anodized Silver",
+  "Pure White Fluorocarbon",
+  "Champagne Gold Anodized"
+ ],
+ "ShalikLouverSettings.FrameFinishNames": [
+  "Matte Jet Black Steel",
+  "Architectural Charcoal",
+  "Anodized Dark Bronze",
+  "Brushed Stainless Silver",
+  "Matching Cedar Wood",
+  "Pure White Coating"
+ ],
+ "ShalikLouverSettings.FrameOptNames": [
+  "Perimeter Frame + Support Bars",
+  "Perimeter Outer Frame Only",
+  "Top & Bottom Rails / Sub-Frame Only",
+  "None (Floating Louver Blades Only)"
+ ],
+ "ShalikLouverSettings.OrientationNames": [
+  "Vertical Louver Blades (Mullion / Brise-Soleil)",
+  "Horizontal Louver Slats (Sunshade / Screen)"
+ ],
+ "ShalikLouverSettings.ProfileNames": [
+  "Rectangular Flat Fin",
+  "Elliptical / Airfoil Blade",
+  "Rounded / Bullnose Blade",
+  "Z-Blade Weather Louver"
+ ],
+ "ShalikLouverSettings.SpacingModeNames": [
+  "By Target Pitch / Spacing Distance",
+  "By Exact Number of Blades"
+ ],
+ "ShalikPitchRoofSettings.AssemblyModeNames": [
+  "Full",
+  "Structure",
+  "Cover"
+ ],
+ "ShalikPitchRoofSettings.CoverTypeNames": [
+  "Plain Deck",
+  "Trapezoidal Sheet",
+  "Standing Seam",
+  "Flat Roof Tiles",
+  "Spanish Barrel Tile",
+  "Batten Seam",
+  "Corrugated Sheet",
+  "Double-Lock Seam",
+  "Roman S-Tile",
+  "Mangalore Tile",
+  "French Interlocking Tile",
+  "Slate Shingles",
+  "Diamond Shingles",
+  "Fish-Scale Tiles",
+  "Cedar Wood Shake",
+  "Glass Skylight"
+ ],
+ "ShalikPitchRoofSettings.EnableOptNames": [
+  "Enabled",
+  "Disabled"
+ ],
+ "ShalikPitchRoofSettings.FasciaFinishNames": [
+  "Pure White Trim",
+  "Architectural Charcoal",
+  "Anodized Dark Bronze",
+  "Natural Cedar Wood",
+  "Matte Jet Black",
+  "Light Gray Trim",
+  "Aged Copper Trim",
+  "Anthracite Zinc Trim"
+ ],
+ "ShalikPitchRoofSettings.FasciaOptNames": [
+  "Fascia",
+  "Fascia + Soffit",
+  "Fascia + Gutter",
+  "Full Eave Trim",
+  "None"
+ ],
+ "ShalikPitchRoofSettings.RidgeOptNames": [
+  "Enabled",
+  "None"
+ ],
+ "ShalikPitchRoofSettings.RoofFinishNames": [
+  "Terracotta Clay Tile",
+  "Charcoal Slate Shingle",
+  "Standing Seam Zinc Gray",
+  "Galvanized Corrugated Silver",
+  "Dark Espresso Tile",
+  "Forest Green Metal Roof",
+  "Warm Sandstone Tile",
+  "Matte Jet Black Metal",
+  "Deep Cobalt Glazed Tile",
+  "Aged Patina Copper Green",
+  "Natural Red Cedar Shake",
+  "Matte Anthracite Standing Zinc",
+  "Translucent Frost Polycarbonate",
+  "Heritage Weathered Clay",
+  "Architectural Brick Red Metal"
+ ],
+ "ShalikPitchRoofSettings.RoofStyleNames": [
+  "Hip Roof",
+  "Gable Roof",
+  "Gable Roof (Alt)",
+  "Shed / Mono-Pitch",
+  "Half-Hip (Jerkinhead)",
+  "Mansard Roof",
+  "Gambrel Roof"
+ ],
+ "ShalikPitchRoofSettings.StructFinishNames": [
+  "Douglas Fir Structural Timber",
+  "Natural Pine / Spruce Wood",
+  "Dark Stained Oak Timber",
+  "Galvanized Cold-Formed Steel",
+  "Matte Black Structural Steel",
+  "Red Oxide Primer Steel",
+  "White Painted Timber",
+  "Warm Glulam Honey Timber",
+  "Charred Shou Sugi Ban Wood",
+  "Industrial Structural Steel Gray",
+  "Brushed Anodized Aluminum"
+ ],
+ "ShalikPitchRoofSettings.StructTypeNames": [
+  "Rafter & Purlin",
+  "King Post Truss",
+  "Queen Post Truss",
+  "Fink Truss",
+  "Scissor Truss",
+  "Pipe Truss",
+  "Howe Truss",
+  "Pratt Truss",
+  "Fan Truss",
+  "Double-Fink Truss",
+  "Attic Truss",
+  "Hammerbeam Truss",
+  "Parallel Warren Truss",
+  "Steel Portal Frame",
+  "Glulam Grid"
+ ],
+ "ShalikRailingSettings.HandrailProfiles": [
+  "Round Tube (1.5\" - 2.0\" O.D.)",
+  "Square / Flush Frame Tube (Matches Post)",
+  "Rectangular Flat Cap (2.5\" x 1.25\")",
+  "Slotted U-Channel Cap (Glass-Mounted Pocket)",
+  "Natural Hardwood Flat / Crown Profile",
+  "None (Frameless Top Edge Only)"
+ ],
+ "ShalikRailingSettings.PathAlignNames": [
+  "Center on Path Curve",
+  "Left of Path Curve",
+  "Right of Path Curve"
+ ],
+ "ShalikRailingSettings.RailingTypes": [
+  "Post-and-Clamp Glass Railing (Modern Minimalist)",
+  "Base Shoe Frameless Glass Railing (Continuous Channel)",
+  "Fascia Standoff Pin Frameless Glass (Side-Mounted)",
+  "Floor Spigot Clamps Frameless Glass (Core/Deck Mini-Posts)",
+  "Horizontal Stainless Steel Cable Railing (Turnbuckle Tensioned)",
+  "Horizontal Solid Stainless Rod / Bar Railing",
+  "Vertical Modern Architectural Pickets (Sloped & Level)",
+  "Perforated Metal Panel Railing (Laser-Cut Grid & Frame)",
+  "Industrial Pipe & Fitting Railing (Kee-Klamp / Loft)",
+  "Horizontal Flat Bar / Louver Slat Screen Railing",
+  "Offset Spider-Arm Glass & Bottom Tie-Bar Railing",
+  "Split-Clad Timber Post & Through-Rod Railing",
+  "Concrete Parapet + Alu Coping (Solid Wall)",
+  "Planter-Box Parapet (Shadow-Gap Curb & Soil)",
+  "Terracotta Breeze-Block Jali Parapet",
+  "Steel-Rod Threaded Brick Jali Parapet",
+  "Plaster Dwarf Wall + Frameless Glass + LED",
+  "Bronze-Framed Reeded / Fluted Glass Railing",
+  "Crittall Steel-Grid Laminated Glass Railing",
+  "U-Channel Profilit Structural Glass Railing",
+  "Folded Origami Steel Ribbon Balustrade",
+  "Parametric Twisting Steel Fins",
+  "Parametric Flowing Timber Rib Screen",
+  "Full-Height Vertical Tension-Rod Screen",
+  "Monolithic Travertine Stone Parapet",
+  "Cantilevered Solid Steel Plate Wing",
+  "Corten Expanded Diamond Mesh Panel",
+  "CNC Slotted Wave Sheet Guard",
+  "CNC Curved Wooden Wave Slats",
+  "Arched Bauhaus Tubular Loop Railing",
+  "Curved Bent Glass Ribbon Parapet",
+  "Solid Curved Timber Slat Ribbon",
+  "Staggered Timber Dowels + Offset Ties",
+  "Interlocking Wood Matrix Balustrade",
+  "Full-Height Wavy Fins + LED Illuminated Rail"
+ ],
+ "ShalikRailwaySettings.BallastFinishNames": [
+  "Crushed Granite",
+  "Warm Gravel",
+  "Concrete Slab"
+ ],
+ "ShalikRailwaySettings.GaugePresetNames": [
+  "Standard 1435mm (56.5 in)",
+  "Broad 1676mm BD/IN (66.0 in)",
+  "Meter 1000mm BD (39.37 in)",
+  "Narrow 1067mm (42.0 in)",
+  "Custom Gauge"
+ ],
+ "ShalikRailwaySettings.PlatformSideNames": [
+  "None",
+  "Left Side",
+  "Right Side",
+  "Both Sides"
+ ],
+ "ShalikRailwaySettings.RailFinishNames": [
+  "Brushed Steel",
+  "Weathered Steel",
+  "Dark Iron"
+ ],
+ "ShalikRailwaySettings.SleeperFinishNames": [
+  "Precast Concrete",
+  "Creosote Timber",
+  "Dark Steel"
+ ],
+ "ShalikRailwaySettings.SleeperTypeNames": [
+  "Concrete Monoblock",
+  "Hardwood Timber",
+  "Steel Channel"
+ ],
+ "ShalikRailwaySettings.TrackTypeNames": [
+  "Standard Ballasted",
+  "Concrete Slab / Metro",
+  "Elevated Viaduct / Bridge",
+  "Tram / Embedded",
+  "Heritage Timber"
+ ],
+ "ShalikRoadSettings.ClosedCurveModeNames": [
+  "Closed Outline Fill (Asphalt Inside + Outer Pavement)",
+  "Closed Loop Centerline (Ring Road Along Curve)"
+ ],
+ "ShalikRoadSettings.DetailLevelNames": [
+  "Standard Lightweight (Native Extrusions + Shared Sub-Blocks)",
+  "Ultra-Light Masterplan (Smallest .3dm File Size)",
+  "High-Detail Close-Up (Full Curbs & Street Furniture)"
+ ],
+ "ShalikRoadSettings.DividerStyleNames": [
+  "Dashed Centerline Divider (Default)",
+  "Double Centerline Divider",
+  "Raised Concrete Median Divider",
+  "None (No Divider)"
+ ],
+ "ShalikRoadSettings.LightLayoutNames": [
+  "Both Sides / Full Perimeter",
+  "Staggered Alternating Sides",
+  "Outer / Left Side Only",
+  "Inner / Right Side Only"
+ ],
+ "ShalikRoadSettings.LightStyleNames": [
+  "Modern Curved Gooseneck Cobra-Head LED",
+  "Twin-Arm Boulevard Street Light",
+  "Contemporary Minimalist L-Arm Architectural LED",
+  "Classic Heritage Post-Top Lantern",
+  "None (Disable Street Lights)"
+ ],
+ "ShalikRoadSettings.PoleLayoutNames": [
+  "Off (Disabled - Default)",
+  "Outer / Right Side (With Wires)",
+  "Inner / Left Side (With Wires)",
+  "Both Sides (With Wires)",
+  "Poles Only (No Overhead Wires)"
+ ],
+ "ShalikRoadSettings.PoleStyleNames": [
+  "Standard Double Cross-Arm Utility Pole",
+  "Single Cross-Arm + Top Ridge Pin",
+  "Heavy 3-Tier Sub-Transmission Pole",
+  "Urban Spun-Concrete + Vertical Side Rack",
+  "Dead-End / Anchor Pole with Guy-Wire"
+ ],
+ "ShalikRoadSettings.SidewalkPlacementNames": [
+  "Both Sides / Full Outer Perimeter (Auto 5 ft)",
+  "Left / Outer Edge Only",
+  "Right / Inner Edge Only",
+  "None (Asphalt Carriageway Only)"
+ ],
+ "ShalikRoadSettings.TransformerOptNames": [
+  "Every 2nd Pole (Alternating)",
+  "Single Transformer on Every Pole",
+  "Twin Transformers on Every Pole",
+  "None (No Transformers)"
+ ],
+ "ShalikSpaceTrussSettings.MemberProfileNames": [
+  "Circular Round Pipe (CHS)",
+  "Square Box / Hollow Bar (SHS)",
+  "Rectangular Box / Glulam Beam (RHS)",
+  "Diamond 45-deg Rotated Square Bar",
+  "Structural I-Section (Vertical Web Beam)",
+  "Structural H-Section (Wide Flange / Side Flanges)",
+  "Flat Architectural Steel Blade / Fin",
+  "Hexagonal Faceted Strut (6-Sided Flat-Top)"
+ ],
+ "ShalikSpaceTrussSettings.NodeStyleNames": [
+  "Auto (Flush Coplanar Match to Bar Profile)",
+  "MERO Spherical Ball Joint",
+  "Architectural Cubic Steel Hub Block (Flush Z)",
+  "Cylindrical Drum Hub (Flush Z)",
+  "Faceted Octagonal Space Node (Flush Z)"
+ ],
+ "ShalikSpaceTrussSettings.OffsetAlignNames": [
+  "Top Offset (+Normal from Surface)",
+  "Centered on Surface (+/- Half Height)",
+  "Bottom Offset (-Normal from Surface)"
+ ],
+ "ShalikSpaceTrussSettings.OutputTypeNames": [
+  "Centerline Curves Only (Fastest)",
+  "Structural Bars / Pipes Only (Clean Frame)",
+  "Structural Bars / Pipes + Node Joints",
+  "Smooth SubD MultiPipe (Joined Round Hubs)"
+ ],
+ "ShalikSpaceTrussSettings.SystemModeNames": [
+  "3D Spaceframe (Half-Bay Offset Pyramid Grid)",
+  "3D Spaceframe (Direct Orthogonal + 3D Diagonals)",
+  "3D Parallel Rib Trusses + Lateral Purlins",
+  "In-Surface Shell Bracing (2D Surface Iso-Truss)"
+ ],
+ "ShalikSpaceTrussSettings.TrussTypeNames": [
+  "Pratt Bracing",
+  "Howe Bracing",
+  "Warren (Zigzag) Bracing",
+  "Double Warren (Cross / X-Bracing)"
+ ],
+ "ShalikSpaceTrussSettings.WebProfileNames": [
+  "Match Chord Profile (Same)",
+  "Circular Round Pipe (CHS)",
+  "Square Box / Hollow Bar (SHS)",
+  "Rectangular Box / Glulam Beam (RHS)",
+  "Diamond 45-deg Rotated Square Bar",
+  "Structural I-Section (Vertical Web Beam)",
+  "Structural H-Section (Wide Flange / Side Flanges)",
+  "Flat Architectural Steel Blade / Fin",
+  "Hexagonal Faceted Strut (6-Sided Flat-Top)"
+ ],
+ "ShalikStairSettings.HandrailProfNames": [
+  "Round (1.5 in Pipe)",
+  "Square (1.5 in Tube)",
+  "Rectangular (2x1 in Tube)",
+  "Oval Aerofoil",
+  "Ergonomic Wood (Carved Timber)"
+ ],
+ "ShalikStairSettings.RailingSideNames": [
+  "Both Sides (Left & Right)",
+  "Right Side Only (Outer Edge)",
+  "Left Side Only (Wall / Inner)"
+ ],
+ "ShalikStairSettings.RailingTypeNames": [
+  "Post-and-Clamp Glass Railing (Modern Minimalist)",
+  "Base Shoe Frameless Glass Railing (Continuous Channel)",
+  "Fascia Standoff Pin Frameless Glass (Side-Mounted)",
+  "Floor Spigot Clamps Frameless Glass (Core/Deck Mini-Posts)",
+  "Horizontal Stainless Steel Cable Railing (Turnbuckle Tensioned)",
+  "Horizontal Solid Stainless Rod / Bar Railing",
+  "Vertical Modern Architectural Pickets (Sloped & Level)",
+  "Perforated Metal Panel Railing (Laser-Cut Grid & Frame)",
+  "Industrial Pipe & Fitting Railing (Kee-Klamp / Loft)",
+  "Horizontal Flat Bar / Louver Slat Screen Railing",
+  "Offset Spider-Arm Glass & Bottom Tie-Bar Railing",
+  "Split-Clad Timber Post & Through-Rod Railing",
+  "Concrete Parapet + Alu Coping (Solid Wall)",
+  "Planter-Box Parapet (Shadow-Gap Curb & Soil)",
+  "Terracotta Breeze-Block Jali Parapet",
+  "Steel-Rod Threaded Brick Jali Parapet",
+  "Plaster Dwarf Wall + Frameless Glass + LED",
+  "Bronze-Framed Reeded / Fluted Glass Railing",
+  "Crittall Steel-Grid Laminated Glass Railing",
+  "U-Channel Profilit Structural Glass Railing",
+  "Folded Origami Steel Ribbon Balustrade",
+  "Parametric Twisting Steel Fins",
+  "Parametric Flowing Timber Rib Screen",
+  "Full-Height Vertical Tension-Rod Screen",
+  "Monolithic Travertine Stone Parapet",
+  "Cantilevered Solid Steel Plate Wing",
+  "Corten Expanded Diamond Mesh Panel",
+  "CNC Slotted Wave Sheet Guard",
+  "CNC Curved Wooden Wave Slats",
+  "Arched Bauhaus Tubular Loop Railing",
+  "Curved Bent Glass Ribbon Parapet",
+  "Solid Curved Timber Slat Ribbon",
+  "Staggered Timber Dowels + Offset Ties",
+  "Interlocking Wood Matrix Balustrade",
+  "Full-Height Wavy Fins + LED Illuminated Rail"
+ ],
+ "ShalikStairSettings.StairTypes": [
+  "Straight Flight Stair (Monolithic Concrete + Wood Topper)",
+  "Straight Flight with Mid-Landing (2-Flight Straight Run)",
+  "Dog-Leg Stair (180 deg Flush Half-Turn + Landing)",
+  "Half-Turn Open-Well Stair (180 deg U-Stair with Well)",
+  "Quarter-Turn Stair (90 deg L-Shape with Landing)",
+  "Steel C-Channel Stair (Industrial Pan Treads)",
+  "Steel Twin-Plate Stringer Stair (Laser-Cut Side Plates)",
+  "Central Mono-Stringer Steel Spine (I-Beam Floating)",
+  "Open Sawtooth Stringer Stair (Modern Straight Flight)",
+  "Closed Housed Stringer Stair (Traditional Straight)",
+  "Cantilevered Floating Wall Stair (Concealed I-Beam)",
+  "Quarter-Turn 90 deg Radiating Winder Stair",
+  "Monolithic Folded Plate Concrete Stair",
+  "Spiral / Helical Steel Stair (Center Column & Ribbon)",
+  "Curved / Helical Architectural Ribbon Stair (Open-Well Sweep)",
+  "Half-Turn 180 deg U-Shape Winder Stair (Compact Modern Duplex)",
+  "Double-Turn 3-Flight Open-Well Stair (Atrium / Gallery U-Stair)",
+  "Bifurcated / Imperial Grand Stair (Y-Split Twin Upper Wings)",
+  "Suspended Cable / Rod-Hung Floating Stair (Minimalist Tension Screen)",
+  "Alternating-Tread Space-Saver Stair (Contemporary Loft / Mezzanine)",
+  "L-Shape Mono-Spine Stair (Zigzag Box Beam + Landing)",
+  "U-Shape Mono-Spine Stair (Zigzag Box Beam + Landing)",
+  "Landing Mono-Spine Stair (Straight 2-Flight Box Beam)",
+  "Twin-Spine Stair (Two Box Beams, Floating Treads)",
+  "L-Shape Steel Plate Stair (Flat Side Stringers)",
+  "U-Shape Steel Plate Stair (Flat Side Stringers)",
+  "3-Flight Steel Plate Stair (Open Well)",
+  "Landing Steel Plate Stair (Straight 2-Flight)",
+  "L-Shape Sawtooth Stair (Cut Stringers under Treads)",
+  "U-Shape Sawtooth Stair (Cut Stringers under Treads)",
+  "L-Shape Floating Stair (Cantilevered from Walls)",
+  "U-Shape Floating Stair (Cantilevered from Walls)",
+  "Folded Steel Plate Stair (Thin Ribbon, Straight)",
+  "L-Shape Folded Concrete (Zigzag Slab + Landing)",
+  "U-Shape Folded Concrete (Zigzag Slab + Landing)",
+  "Glass Stringer Stair (Structural Glass Sides)",
+  "Fire-Escape Stair (Steel U-Shape, Slotted Treads)",
+  "L-Shape Concrete Winder (Stepped Soffit)",
+  "U-Shape Concrete Winder (Stepped Soffit)",
+  "Spine Wall U Stair (Concrete Around Central Wall)",
+  "4-Flight Well Stair (Square Well / Around Lift)",
+  "Scissor Egress Stair (Two Flights + Fire Wall)",
+  "Helical Concrete Stair (Curved Slab)",
+  "Helical Mono-Spine Stair (Curved Box Beam)",
+  "Square Spiral Stair (Center Column, Square Plan)",
+  "Entrance Steps (Solid, with Cheek Walls)",
+  "Three-Sided Steps (Open Entrance Podium)",
+  "Social Seating Stair (Steps + Seating Tiers)",
+  "Storage Stair (Cabinet Fronts under Steps)",
+  "Ship Ladder Stair (Steep Steel, Pipe Rails)"
+ ],
+ "ShalikStairSettings.TurnDirNames": [
+  "Right Turn (+X / Clockwise)",
+  "Left Turn (-X / Counter-Clockwise)"
+ ],
+ "ShalikTreeSettings.ArrangementNames": [
+  "Single Row (Along Centerline)",
+  "Double Avenue (Offset Both Sides)",
+  "Staggered Zig-Zag (Alternating Sides)"
+ ],
+ "ShalikTreeSettings.SurfaceDistNames": [
+  "Poisson-Disk Random Scatter",
+  "Uniform Orthogonal Grid",
+  "Iso-Parametric UV Grid"
+ ],
+ "ShalikTrussSettings.BarProfileNames": [
+  "Classic Plate / Fillet Extrusion (Default)",
+  "Circular Round Pipe (CHS)",
+  "Square Box Bar (SHS)",
+  "Rectangular Box / Glulam Beam (RHS)",
+  "Structural I-Section (Flat Top/Bot Flanges)",
+  "Structural H-Section (Wide Flange / Flush Sides)",
+  "Diamond 45-deg Rotated Square Bar",
+  "Structural C-Channel (U-Profile)"
+ ],
+ "ShalikTrussSettings.PatternTypeNames": [
+  "Pratt / N-Truss (One-Way Diagonal)",
+  "Cross / X-Braced Truss (Clean Diamonds)",
+  "Warren / V-Zigzag Truss",
+  "Cross / X-Braced + Verticals"
+ ],
+ "ShalikTrussSettings.ResultTypeNames": [
+  "Solid Truss (Unified Single Body)",
+  "Joint Divided (Straight Cut Nodes & Members)",
+  "Fillet Joint (Divided Nodes + Angle-Proportional Fillets)",
+  "2D Planar Truss (Unified Flat Surface)",
+  "2D Planar Truss (Divided Nodes & Members)",
+  "2D Centerline Wireframe (Axial Curves Only)",
+  "2D Detailed (Planar Surfaces + Centerline Curves)"
+ ],
+ "ShalikTrussSettings.WebProfileNames": [
+  "Match Chord Profile (Same)",
+  "Circular Round Pipe (CHS)",
+  "Square Box Bar (SHS)",
+  "Rectangular Box / Glulam Beam (RHS)",
+  "Structural I-Section (Flat Top/Bot Flanges)",
+  "Structural H-Section (Wide Flange / Flush Sides)",
+  "Diamond 45-deg Rotated Square Bar",
+  "Structural C-Channel (U-Profile)"
+ ],
+ "ShalikWindowSettings.AlignNames": [
+  "Center (Centered in Wall)",
+  "Inside (-Y Interior)",
+  "Outside (+Y Exterior)"
+ ],
+ "ShalikWindowSettings.ArchLowerModeNames": [
+  "Fixed (Full Arch Sash)",
+  "Single Casement Lower + Arch Transom",
+  "Double Casement Lower + Arch Transom",
+  "Double-Hung Lower + Arch Transom"
+ ],
+ "ShalikWindowSettings.ArchMuntinNames": [
+  "Sunburst / Radial",
+  "Cross (4-Lite)",
+  "Cathedral / Tracery",
+  "None (Clear Glass)"
+ ],
+ "ShalikWindowSettings.BayFlankerNames": [
+  "Casement Flankers",
+  "Double-Hung Flankers",
+  "Sliding Flankers",
+  "Fixed Flankers"
+ ],
+ "ShalikWindowSettings.BayPartsNames": [
+  "3-Part Bay (Fixed + 2 Angled Flankers)",
+  "5-Part Bay (3-Lite Center + 2 Flankers)"
+ ],
+ "ShalikWindowSettings.CasementLeafNames": [
+  "Single leaf (1-Part)",
+  "Double leaf (2-Part / French)"
+ ],
+ "ShalikWindowSettings.CurtainStyleNames": [
+  "Pair (Double Drapes)",
+  "Single Left Drape",
+  "Single Right Drape",
+  "Full Closed Sheer"
+ ],
+ "ShalikWindowSettings.FoldDirNames": [
+  "Fold to Left",
+  "Fold to Right",
+  "Split (Left & Right)"
+ ],
+ "ShalikWindowSettings.FoldPanelNames": [
+  "2 Panels",
+  "3 Panels",
+  "4 Panels",
+  "5 Panels",
+  "6 Panels"
+ ],
+ "ShalikWindowSettings.FoldStyleNames": [
+  "Bi-Fold (2-Leaf Pair)",
+  "Split Bi-Fold (2 + 2 Center Meeting)",
+  "3-Panel Fold (Left Stack)",
+  "3-Panel Fold (Right Stack)",
+  "Custom Concertina (N Panels Stack)"
+ ],
+ "ShalikWindowSettings.FrameMatTypeNames": [
+  "Wood / Timber",
+  "Metal / Aluminum"
+ ],
+ "ShalikWindowSettings.GableStyleNames": [
+  "Peaked Gable (Symmetric)",
+  "Left-High Slope (Trapezoid)",
+  "Right-High Slope (Trapezoid)"
+ ],
+ "ShalikWindowSettings.HandleNames": [
+  "Modern Cockspur / Espagnolette Lever",
+  "Lever + Rectangular Backplate",
+  "Lever + Round Rose",
+  "Architectural Round Knob",
+  "Minimalist T-Bar Handle",
+  "Architectural D-Pull Handle",
+  "Flush / Recessed Sliding Pull",
+  "None (No Handles)"
+ ],
+ "ShalikWindowSettings.HingeSideNames": [
+  "Left hinge",
+  "Right hinge"
+ ],
+ "ShalikWindowSettings.HwNames": [
+  "Matte Black",
+  "Brushed Steel",
+  "Satin Brass",
+  "Polished Chrome",
+  "Oil-Rubbed Bronze"
+ ],
+ "ShalikWindowSettings.LouverMatNames": [
+  "Wood (Timber)",
+  "Glass",
+  "Aluminum / Metal"
+ ],
+ "ShalikWindowSettings.MetalNames": [
+  "Anodized Black",
+  "Brushed Aluminum",
+  "Dark Bronze",
+  "Champagne Gold",
+  "Anthracite Gray",
+  "Pure White Powder"
+ ],
+ "ShalikWindowSettings.OpenDirNames": [
+  "Outdoor (+Y Exterior)",
+  "Indoor (-Y Interior)"
+ ],
+ "ShalikWindowSettings.PanelInfillNames": [
+  "Glass Glazing",
+  "Wood Louver Blades",
+  "Aluminum Louver Blades",
+  "Glass Louver Blades",
+  "Solid Wood Panel"
+ ],
+ "ShalikWindowSettings.PivotAxisNames": [
+  "Horizontal Center Pivot",
+  "Vertical Center Pivot"
+ ],
+ "ShalikWindowSettings.RoundOpModeNames": [
+  "Fixed Porthole",
+  "Horizontal Center Pivot",
+  "Vertical Center Pivot"
+ ],
+ "ShalikWindowSettings.ShadeProfileNames": [
+  "Sharp Minimalist (90 deg Straight)",
+  "Tapered / Knife-Edge Modern"
+ ],
+ "ShalikWindowSettings.ShadingMatNames": [
+  "Match Window Frame",
+  "Fair-Faced Concrete / Plaster",
+  "Matte Black / Charcoal Metal",
+  "Warm Timber / Wood Cladding",
+  "Pure White Architectural Stucco",
+  "Brushed Aluminum / Bronze"
+ ],
+ "ShalikWindowSettings.ShadingTypeNames": [
+  "Modern Top Plate (Overhead Fin)",
+  "Modern U-Shape Hood (3-Side Surround)",
+  "Modern Full Box Frame (4-Side Surround)",
+  "Modern Egg-Crate (4-Side Box + Grid)"
+ ],
+ "ShalikWindowSettings.SlidingPanelNames": [
+  "2 panels",
+  "3 panels",
+  "4 panels"
+ ],
+ "ShalikWindowSettings.TtModeNames": [
+  "Inward Tilt (Ventilation)",
+  "Full Side Turn (Inward Swing)"
+ ],
+ "ShalikWindowSettings.WinTypeNames": [
+  "Fixed",
+  "Casement",
+  "Sliding",
+  "Awning",
+  "Louver / Jalousie",
+  "Double-Hung",
+  "Folding / Bi-fold",
+  "Double Casement (2-Part / French)",
+  "Full Arch / Round-Top",
+  "Segmental / Eyebrow Arch",
+  "Pointed / Gothic / Islamic Arch",
+  "Circular / Round / Porthole",
+  "Gable / Trapezoid / Sloped-Top",
+  "Bay Window (3-Part / 5-Part Angled)",
+  "Modern Box / Oriel Projecting",
+  "Bow Window (Curved Multi-Segment)",
+  "Picture + Side Flankers / Transom Combo",
+  "Center Pivot (Horizontal / Vertical)",
+  "Hopper (Bottom-Hinged Inward Tilt)",
+  "Tilt & Turn (European Dual-Mode)"
+ ],
+ "ShalikWindowSettings.WoodNames": [
+  "Oak",
+  "Walnut",
+  "Natural Pine",
+  "White-Painted Wood",
+  "Dark-Stained Wood",
+  "Teak",
+  "Mahogany"
+ ],
+ "ShalikWindowTypeRegistry": [
+  "Fixed",
+  "Casement",
+  "Sliding",
+  "Awning",
+  "Louver / Jalousie",
+  "Double-Hung",
+  "Folding / Bi-fold",
+  "Double Casement (2-Part / French)",
+  "Full Arch / Round-Top",
+  "Segmental / Eyebrow Arch",
+  "Pointed / Gothic / Islamic Arch",
+  "Circular / Round / Porthole",
+  "Gable / Trapezoid / Sloped-Top",
+  "Bay Window (3-Part / 5-Part Angled)",
+  "Modern Box / Oriel Projecting",
+  "Bow Window (Curved Multi-Segment)",
+  "Picture + Side Flankers / Transom Combo",
+  "Center Pivot (Horizontal / Vertical)",
+  "Hopper (Bottom-Hinged Inward Tilt)",
+  "Tilt & Turn (European Dual-Mode)"
+ ],
+ "tree": {
+  "Simple": [
+   "SimpleWood_03",
+   "SimpleWood_04",
+   "SimpleWood_05",
+   "SimpleWood_06",
+   "SimpleWood_07",
+   "SimpleWood_08",
+   "SimpleWood_09",
+   "SimpleWood_10",
+   "SimpleWood_11",
+   "SimpleWood_12",
+   "SimpleWood_13",
+   "SimpleWood_14",
+   "SimpleWood_15",
+   "SimpleWood_16",
+   "SimpleWood_17"
+  ],
+  "HardWood": [
+   "HardWood_01",
+   "HardWood_02",
+   "HardWood_03",
+   "HardWood_04",
+   "HardWood_05",
+   "HardWood_06"
+  ],
+  "SoftWood": [
+   "SoftWood_01",
+   "SoftWood_02",
+   "SoftWood_03"
+  ]
+ },
+ "STAIRTREAD": [
+  "White Oak Natural",
+  "Walnut Rich Dark",
+  "Teak Golden Warm",
+  "Ash Light Blond",
+  "Honed Dark Basalt",
+  "Polished Terrazzo",
+  "Galvanized Steel Pan",
+  "Matte Black Steel"
+ ],
+ "STAIRSTR": [
+  "Matte Charcoal Black",
+  "Architectural Concrete",
+  "Brushed Stainless Steel",
+  "Natural Matching Timber",
+  "Architectural White",
+  "Raw Weathered Corten"
+ ],
+ "STAIRHW": [
+  "Matte Black Anodized",
+  "Satin Brushed Chrome",
+  "Warm Satin Brass"
+ ],
+ "RAILMETAL": [
+  "Architectural Matte White Powdercoat",
+  "Matte Architectural Black Powdercoat",
+  "Brushed Satin Stainless Steel 316",
+  "Warm Satin Architectural Brass",
+  "Clear Anodized Architectural Aluminum",
+  "Industrial Galvanized Steel",
+  "Architectural Dark Bronze",
+  "Weathered Corten Steel"
+ ],
+ "RAILWOOD": [
+  "Golden Teak / Warm Cedar",
+  "Natural White Oak",
+  "American Walnut",
+  "Blond Hard Maple"
+ ],
+ "RAILMAS": [
+  "Fair-Faced Architectural Concrete",
+  "Matte White Stucco Plaster",
+  "Warm Terracotta Clay Brick",
+  "Honed Roman Travertine Stone",
+  "Charcoal Basalt Stone",
+  "Weathered Corten Architectural"
+ ],
+ "RAILGLASS": [
+  "Shalik Glass (Unified)",
+  "Fluted Frosted Clear",
+  "Bronze Architectural Tint",
+  "Charcoal Smoke Glass"
+ ],
+ "ESCTREAD": [
+  "Dark Anodized Titanium",
+  "Natural Cast Aluminum",
+  "Matte Jet Black",
+  "Safety Yellow Border Gray"
+ ],
+ "ESCBODY": [
+  "Brushed Stainless Steel",
+  "Architectural Charcoal",
+  "Pure White Cladding",
+  "Champagne Bronze",
+  "Matte Black Steel"
+ ],
+ "ESCHW": [
+  "Black Elastomer Rubber",
+  "Slate Gray Rubber",
+  "Deep Navy Blue",
+  "Crimson Accent"
+ ],
+ "TRMEM": [
+  "Light Steel Blue",
+  "Galvanized Structural Steel",
+  "Architectural Charcoal",
+  "Matte Black Steel",
+  "Pure White Coating",
+  "Weathering Corten Steel",
+  "Champagne Bronze"
+ ],
+ "TRJOINT": [
+  "Dark Slate Gray",
+  "Cast Iron Charcoal",
+  "Brushed Stainless Steel",
+  "Safety Crimson Accent",
+  "Industrial Gold / Brass",
+  "Matte Jet Black"
+ ],
+ "SPCH": [
+  "Galvanized Structural Steel",
+  "Architectural Charcoal",
+  "Light Steel Blue",
+  "Pure White Spaceframe",
+  "Matte Jet Black",
+  "Champagne Bronze"
+ ],
+ "SPWEB": [
+  "Light Steel Blue",
+  "Brushed Stainless Steel",
+  "Dark Slate Gray",
+  "Pure White Coating",
+  "Safety Crimson Accent",
+  "Weathering Corten Steel"
+ ],
+ "SPNODE": [
+  "MERO Crimson Red",
+  "Cast Iron Charcoal",
+  "Industrial Brass / Gold",
+  "Brushed Chrome Steel",
+  "Matte Black Node"
+ ],
+ "RDASP": [
+  "Dark Hot-Mix Asphalt",
+  "Weathered Gray Tarmac",
+  "Brushed Concrete Roadway",
+  "Warm Reddish Brick Paver"
+ ],
+ "RDPAV": [
+  "Light Broom-Finish Concrete",
+  "Warm Sandstone / Travertine",
+  "Charcoal Slate Paver Tiles",
+  "Terracotta Clay Sidewalk"
+ ],
+ "RDCURB": [
+  "Architectural Granite Gray",
+  "Light Precast Concrete",
+  "Dark Basalt Curbstone"
+ ],
+ "RDPOLE": [
+  "Galvanized Structural Steel",
+  "Matte Charcoal Black Metal",
+  "Spun Precast Concrete Pole",
+  "Dark Bronze Anodized",
+  "Creosote Treated Utility Wood"
+ ],
+ "RDMARK": [
+  "Reflective Thermoplastic White",
+  "Highway Safety Yellow"
+ ],
+ "EPPOLE": [
+  "Spun Precast Concrete Gray",
+  "Creosote Treated Utility Wood",
+  "Galvanized Structural Steel",
+  "Matte Charcoal Black Steel",
+  "Weathered Cedar Timber"
+ ],
+ "EPARM": [
+  "Galvanized Steel Cross-Arm",
+  "Treated Douglas Fir Timber",
+  "Dark Charcoal Painted Steel",
+  "Precast Concrete Cross-Arm"
+ ],
+ "EPINS": [
+  "Porcelain Glazed Brown",
+  "Polymer Composite Sky-Gray",
+  "High-Voltage Toughened Glass",
+  "Ceramic Pure White"
+ ],
+ "EPTR": [
+  "Utility Light Industrial Gray",
+  "Dark Slate Transformer Gray",
+  "Olive Utility Green"
+ ],
+ "SLABREF": [
+  "Top (TOS / FFL)",
+  "Bottom (BOS / Soffit)",
+  "Center"
+ ],
+ "SLABMAT": [
+  "Cast Concrete",
+  "Polished Concrete",
+  "Warm Wood Floor",
+  "Ceramic Tile",
+  "Marble Stone",
+  "Terracotta Finish",
+  "Roof Waterproofing",
+  "Dark Architectural Slate"
+ ],
+ "TREETHEME": [
+  "Vibrant Forest Green",
+  "Autumn Maple Crimson",
+  "Spring Cherry Blossom Pink",
+  "Deep Mediterranean Olive",
+  "Golden Birch Yellow",
+  "Minimalist Charcoal Gray"
+ ]
+}
